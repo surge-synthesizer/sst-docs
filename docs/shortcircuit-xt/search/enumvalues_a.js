@@ -59,12 +59,14 @@ var searchData=
   ['loop_5fwhile_5fgated_56',['LOOP_WHILE_GATED',['../structscxt_1_1engine_1_1Zone.html#a709fa80256a74e684b52b7190b5087a3a382bf3b1040a3a6914de140805268fbf',1,'scxt::engine::Zone']]],
   ['loopend_57',['LoopEnd',['../structscxt_1_1ui_1_1app_1_1edit__screen_1_1VariantDisplay.html#a0eeca3ef82bf064e8450b48e167ad555ad6333bed4738db832fff33c70ae64908',1,'scxt::ui::app::edit_screen::VariantDisplay']]],
   ['loopstart_58',['LoopStart',['../structscxt_1_1ui_1_1app_1_1edit__screen_1_1VariantDisplay.html#a0eeca3ef82bf064e8450b48e167ad555a37bcbc334bac4d0ffab178a84ed8d3cd',1,'scxt::ui::app::edit_screen::VariantDisplay']]],
-  ['lowest_59',['LOWEST',['../structscxt_1_1engine_1_1Group.html#ad5bb3254b9d07a988804d84d028ba691ae321c2eb4e64b32d51da602bc6352f1d',1,'scxt::engine::Group']]],
-  ['lp12_60',['LP12',['../namespacescxt_1_1import__support.html#a7ef0ab496f57e183b484e62e2053c94fad06ebe42e97d3ba20627b561f110ecee',1,'scxt::import_support']]],
-  ['lp18_61',['LP18',['../namespacescxt_1_1import__support.html#a7ef0ab496f57e183b484e62e2053c94faf01af40e06e2cb4b7a934fce0b760e7d',1,'scxt::import_support']]],
-  ['lp24_62',['LP24',['../namespacescxt_1_1import__support.html#a7ef0ab496f57e183b484e62e2053c94fa2a2cd4072178a8a3ff18bc8da661b4a4',1,'scxt::import_support']]],
-  ['lp36_63',['LP36',['../namespacescxt_1_1import__support.html#a7ef0ab496f57e183b484e62e2053c94fa1e7244ffa80497a90958d77d39168219',1,'scxt::import_support']]],
-  ['lp48_64',['LP48',['../namespacescxt_1_1import__support.html#a7ef0ab496f57e183b484e62e2053c94fa56c110454132ec4ce90ca4422ed6a0b1',1,'scxt::import_support']]],
-  ['lp6_65',['LP6',['../namespacescxt_1_1import__support.html#a7ef0ab496f57e183b484e62e2053c94fa7d77c9b00e37e56b18e6ce8022990256',1,'scxt::import_support']]],
-  ['lux2_66',['LUX2',['../structscxt_1_1ui_1_1theme_1_1ColorMap.html#aae0e12934c548e8ba6d37fe3a62182a5a5838b5a5d16edbb50fce5c804e0f0e8b',1,'scxt::ui::theme::ColorMap']]]
+  ['low_5fkey_59',['LOW_KEY',['../namespacescxt_1_1engine_1_1automap.html#a9088ec40781e1675c682be635c19c2fcacddf8cbb8eba3c8abdd9c43cab1bcea2',1,'scxt::engine::automap']]],
+  ['low_5fvelocity_60',['LOW_VELOCITY',['../namespacescxt_1_1engine_1_1automap.html#a9088ec40781e1675c682be635c19c2fcad534cf4203acdf2a538d4e3924136229',1,'scxt::engine::automap']]],
+  ['lowest_61',['LOWEST',['../structscxt_1_1engine_1_1Group.html#ad5bb3254b9d07a988804d84d028ba691ae321c2eb4e64b32d51da602bc6352f1d',1,'scxt::engine::Group']]],
+  ['lp12_62',['LP12',['../namespacescxt_1_1import__support.html#a7ef0ab496f57e183b484e62e2053c94fad06ebe42e97d3ba20627b561f110ecee',1,'scxt::import_support']]],
+  ['lp18_63',['LP18',['../namespacescxt_1_1import__support.html#a7ef0ab496f57e183b484e62e2053c94faf01af40e06e2cb4b7a934fce0b760e7d',1,'scxt::import_support']]],
+  ['lp24_64',['LP24',['../namespacescxt_1_1import__support.html#a7ef0ab496f57e183b484e62e2053c94fa2a2cd4072178a8a3ff18bc8da661b4a4',1,'scxt::import_support']]],
+  ['lp36_65',['LP36',['../namespacescxt_1_1import__support.html#a7ef0ab496f57e183b484e62e2053c94fa1e7244ffa80497a90958d77d39168219',1,'scxt::import_support']]],
+  ['lp48_66',['LP48',['../namespacescxt_1_1import__support.html#a7ef0ab496f57e183b484e62e2053c94fa56c110454132ec4ce90ca4422ed6a0b1',1,'scxt::import_support']]],
+  ['lp6_67',['LP6',['../namespacescxt_1_1import__support.html#a7ef0ab496f57e183b484e62e2053c94fa7d77c9b00e37e56b18e6ce8022990256',1,'scxt::import_support']]],
+  ['lux2_68',['LUX2',['../structscxt_1_1ui_1_1theme_1_1ColorMap.html#aae0e12934c548e8ba6d37fe3a62182a5a5838b5a5d16edbb50fce5c804e0f0e8b',1,'scxt::ui::theme::ColorMap']]]
 ];

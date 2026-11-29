@@ -224,7 +224,7 @@ var searchData=
   ['equalnotetopitch_221',['equalNoteToPitch',['../structscxt_1_1dsp_1_1processor_1_1SCXTVFXConfig.html#a7ebee5f1ebe63296362c3da47986bd15',1,'scxt::dsp::processor::SCXTVFXConfig::equalNoteToPitch()'],['../structscxt_1_1ui_1_1app_1_1edit__screen_1_1fxAdapter.html#a5d7d742cdef531129eb4d53d75e9495e',1,'scxt::ui::app::edit_screen::fxAdapter::equalNoteToPitch()']]],
   ['equaltuning_222',['equalTuning',['../namespacescxt_1_1tuning.html#ac8cbe86b3c537de9185840488db5fffd',1,'scxt::tuning']]],
   ['errmsg_223',['errMsg',['../structscxt_1_1patch__io_1_1riffwav_1_1RIFFWavWriter.html#acddbf4e14e61a6e39c9834b2a7111e4a',1,'scxt::patch_io::riffwav::RIFFWavWriter']]],
-  ['error_224',['error',['../structscxt_1_1perf_1_1LoadResult.html#a8c94119e5bd6fbde0680ef83f01c9685',1,'scxt::perf::LoadResult']]],
+  ['error_224',['error',['../structscxt_1_1perf_1_1LoadResult.html#a8c94119e5bd6fbde0680ef83f01c9685',1,'scxt::perf::LoadResult::error'],['../structscxt_1_1engine_1_1automap_1_1Tokens.html#a8c94119e5bd6fbde0680ef83f01c9685',1,'scxt::engine::automap::Tokens::error'],['../structscxt_1_1engine_1_1automap_1_1Result.html#a8c94119e5bd6fbde0680ef83f01c9685',1,'scxt::engine::automap::Result::error']]],
   ['error_5fbus_225',['ERROR_BUS',['../namespacescxt_1_1engine.html#abda9c7d4255cb9369a2cc3208fb3dec8abc5f80341be466fd1044ceb745d8d9f8',1,'scxt::engine']]],
   ['error_5fsentinel_226',['ERROR_SENTINEL',['../structscxt_1_1sample_1_1compound_1_1CompoundElement.html#a532fdb47187a0d41d4d837074705c18aaf3ff67fee2b9111b01f3533e31b86fc0',1,'scxt::sample::compound::CompoundElement']]],
   ['errorreporter_227',['errorReporter',['../structscxt_1_1browser_1_1Browser.html#a0306286bae69366edc90320214db7a1e',1,'scxt::browser::Browser']]],

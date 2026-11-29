@@ -16,5 +16,8 @@ var searchData=
   ['audiosourcestorage_13',['AudioSourceStorage',['../structscxt_1_1modulation_1_1AudioSourceStorage.html',1,'scxt::modulation']]],
   ['audiothreadcallback_14',['AudioThreadCallback',['../structscxt_1_1messaging_1_1MessageController_1_1AudioThreadCallback.html',1,'scxt::messaging::MessageController']]],
   ['audiothreadprovider_15',['AudioThreadProvider',['../structscxt_1_1clients_1_1console__ui_1_1AudioThreadProvider.html',1,'scxt::clients::console_ui']]],
-  ['audiotoserialization_16',['AudioToSerialization',['../structscxt_1_1messaging_1_1audio_1_1AudioToSerialization.html',1,'scxt::messaging::audio']]]
+  ['audiotoserialization_16',['AudioToSerialization',['../structscxt_1_1messaging_1_1audio_1_1AudioToSerialization.html',1,'scxt::messaging::audio']]],
+  ['automapcontents_17',['AutomapContents',['../structscxt_1_1ui_1_1app_1_1automap_1_1AutomapContents.html',1,'scxt::ui::app::automap']]],
+  ['automapdropbutton_18',['AutomapDropButton',['../structscxt_1_1ui_1_1app_1_1edit__screen_1_1AutomapDropButton.html',1,'scxt::ui::app::edit_screen']]],
+  ['automapscreen_19',['AutomapScreen',['../structscxt_1_1ui_1_1app_1_1automap_1_1AutomapScreen.html',1,'scxt::ui::app::automap']]]
 ];

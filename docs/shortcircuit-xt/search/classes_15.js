@@ -36,7 +36,9 @@ var searchData=
   ['zonesdeleteonundoitem_33',['ZonesDeleteOnUndoItem',['../structscxt_1_1undo_1_1ZonesDeleteOnUndoItem.html',1,'scxt::undo']]],
   ['zonesidebar_34',['ZoneSidebar',['../structscxt_1_1ui_1_1app_1_1edit__screen_1_1ZoneSidebar.html',1,'scxt::ui::app::edit_screen']]],
   ['zonesrestoreitem_35',['ZonesRestoreItem',['../structscxt_1_1undo_1_1ZonesRestoreItem.html',1,'scxt::undo']]],
-  ['zonetraits_36',['ZoneTraits',['../structscxt_1_1ui_1_1app_1_1edit__screen_1_1EditScreen_1_1ZoneTraits.html',1,'scxt::ui::app::edit_screen::EditScreen']]],
-  ['zonevariantsspec_37',['ZoneVariantsSpec',['../structscxt_1_1undo_1_1ZoneVariantsSpec.html',1,'scxt::undo']]],
-  ['zoomablewaveform_38',['ZoomableWaveform',['../structscxt_1_1ui_1_1app_1_1edit__screen_1_1VariantDisplay_1_1ZoomableWaveform.html',1,'scxt::ui::app::edit_screen::VariantDisplay']]]
+  ['zonetable_36',['ZoneTable',['../structscxt_1_1ui_1_1app_1_1shared_1_1ZoneTable.html',1,'scxt::ui::app::shared']]],
+  ['zonetablerow_37',['ZoneTableRow',['../structscxt_1_1ui_1_1app_1_1shared_1_1ZoneTableRow.html',1,'scxt::ui::app::shared']]],
+  ['zonetraits_38',['ZoneTraits',['../structscxt_1_1ui_1_1app_1_1edit__screen_1_1EditScreen_1_1ZoneTraits.html',1,'scxt::ui::app::edit_screen::EditScreen']]],
+  ['zonevariantsspec_39',['ZoneVariantsSpec',['../structscxt_1_1undo_1_1ZoneVariantsSpec.html',1,'scxt::undo']]],
+  ['zoomablewaveform_40',['ZoomableWaveform',['../structscxt_1_1ui_1_1app_1_1edit__screen_1_1VariantDisplay_1_1ZoomableWaveform.html',1,'scxt::ui::app::edit_screen::VariantDisplay']]]
 ];

@@ -135,6 +135,11 @@ Functions</h2></td></tr>
 <tr class="memitem:a1fc9c670c05d0731254ebd4983354e71 template"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a1fc9c670c05d0731254ebd4983354e71">splitPartialOverlapEitherWay</a> (<a class="el" href="structscxt_1_1engine_1_1Zone_1_1ZoneMappingData.html">Zone::ZoneMappingData</a> &amp;a, <a class="el" href="structscxt_1_1engine_1_1Zone_1_1ZoneMappingData.html">Zone::ZoneMappingData</a> &amp;b)</td></tr>
 <tr class="memitem:af801c69b7055e78881b685d16e4219af" id="r_af801c69b7055e78881b685d16e4219af"><td class="memTemplParams" colspan="2">template&lt;typename P&gt; </td></tr>
 <tr class="memitem:af801c69b7055e78881b685d16e4219af template"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af801c69b7055e78881b685d16e4219af">fixOverlaps</a> (std::vector&lt; <a class="el" href="structscxt_1_1engine_1_1Zone_1_1ZoneMappingData.html">Zone::ZoneMappingData</a> &gt; &amp;m, std::vector&lt; bool &gt; &amp;touched, P pairs)</td></tr>
+<tr class="memitem:a46d9d20bb842ce3c5a0716194cf59b9f" id="r_a46d9d20bb842ce3c5a0716194cf59b9f"><td class="memItemLeft" align="right" valign="top"><a class="el" href="structscxt_1_1engine_1_1Zone.html">Zone</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a46d9d20bb842ce3c5a0716194cf59b9f">zoneWithID</a> (<a class="el" href="structscxt_1_1engine_1_1Part.html">Part</a> &amp;p, const <a class="el" href="namespacescxt.html#a8d628dbcbcc81f552ff36618d1e5b494">ZoneID</a> &amp;id)</td></tr>
+<tr class="memitem:a17ca6b38cb765423767e9804791f74b1" id="r_a17ca6b38cb765423767e9804791f74b1"><td class="memItemLeft" align="right" valign="top"><a class="el" href="structscxt_1_1engine_1_1Group.html">Group</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a17ca6b38cb765423767e9804791f74b1">groupHolding</a> (<a class="el" href="structscxt_1_1engine_1_1Part.html">Part</a> &amp;p, const <a class="el" href="namespacescxt.html#a8d628dbcbcc81f552ff36618d1e5b494">ZoneID</a> &amp;id)</td></tr>
+<tr class="memitem:a817dc586eab1882ed0cf760b11f8a1ef" id="r_a817dc586eab1882ed0cf760b11f8a1ef"><td class="memTemplParams" colspan="2">template&lt;typename R&gt; </td></tr>
+<tr class="memitem:a817dc586eab1882ed0cf760b11f8a1ef template"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a817dc586eab1882ed0cf760b11f8a1ef">setRange</a> (R &amp;r, int16_t lo, int16_t hi, int16_t R::*s, int16_t R::*e)</td></tr>
+<tr class="memitem:a79299ff8306d74164ee8765a6127e9e7" id="r_a79299ff8306d74164ee8765a6127e9e7"><td class="memItemLeft" align="right" valign="top">std::vector&lt; <a class="el" href="namespacescxt.html#a8d628dbcbcc81f552ff36618d1e5b494">ZoneID</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a79299ff8306d74164ee8765a6127e9e7">applyAutomapResult</a> (<a class="el" href="structscxt_1_1engine_1_1Engine.html">Engine</a> &amp;e, int16_t part, const std::vector&lt; <a class="el" href="structscxt_1_1engine_1_1automap_1_1Source.html">automap::Source</a> &gt; &amp;sources, const <a class="el" href="structscxt_1_1engine_1_1automap_1_1Result.html">automap::Result</a> &amp;res)</td></tr>
 </table>
 <a name="doc-typedef-members" id="doc-typedef-members"></a><h2 id="header-doc-typedef-members" class="groupheader">Typedef Documentation</h2>
 <a id="a231b75a3abf0d444813ae0977fe1f4f0" name="a231b75a3abf0d444813ae0977fe1f4f0"></a>
@@ -176,7 +181,7 @@ Functions</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="structscxt_1_1engine_1_1Engine.html#aba0218fa05bb6fb9501a4c7dabe4acdf">Engine::moveGroupsTo()</a>, <a class="el" href="structscxt_1_1engine_1_1Engine.html#a579f1669a682d4f8c09fd549ce2f0b80">Engine::moveZonesTo()</a>, and <a class="el" href="structscxt_1_1engine_1_1Engine.html#aaf392824a283ee8d499f30dc13afd837">Engine::moveZonesToNewGroups()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="structscxt_1_1engine_1_1Engine.html#a9dfbd746ed78c6170c23ba1233d6f89e">Engine::loadSamplesForAutomap()</a>, <a class="el" href="structscxt_1_1engine_1_1Engine.html#aba0218fa05bb6fb9501a4c7dabe4acdf">Engine::moveGroupsTo()</a>, <a class="el" href="structscxt_1_1engine_1_1Engine.html#a579f1669a682d4f8c09fd549ce2f0b80">Engine::moveZonesTo()</a>, and <a class="el" href="structscxt_1_1engine_1_1Engine.html#aaf392824a283ee8d499f30dc13afd837">Engine::moveZonesToNewGroups()</a>.</p>
 
 </div>
 </div>
@@ -197,7 +202,7 @@ Functions</h2></td></tr>
 
 <p class="reference">References <a class="el" href="structscxt_1_1engine_1_1Part.html#a0a0b4c9ad259f7b3417e429a9fbb19b5">Part::getGroups()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="structscxt_1_1engine_1_1Engine.html#aba0218fa05bb6fb9501a4c7dabe4acdf">Engine::moveGroupsTo()</a>, <a class="el" href="structscxt_1_1engine_1_1Engine.html#a579f1669a682d4f8c09fd549ce2f0b80">Engine::moveZonesTo()</a>, <a class="el" href="structscxt_1_1engine_1_1Engine.html#aaf392824a283ee8d499f30dc13afd837">Engine::moveZonesToNewGroups()</a>, and <a class="el" href="structscxt_1_1engine_1_1Engine.html#a6eb29c40cac02bbaf7b91bf7b3909dcd">Engine::pasteGroup()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="structscxt_1_1engine_1_1Engine.html#a9dfbd746ed78c6170c23ba1233d6f89e">Engine::loadSamplesForAutomap()</a>, <a class="el" href="structscxt_1_1engine_1_1Engine.html#aba0218fa05bb6fb9501a4c7dabe4acdf">Engine::moveGroupsTo()</a>, <a class="el" href="structscxt_1_1engine_1_1Engine.html#a579f1669a682d4f8c09fd549ce2f0b80">Engine::moveZonesTo()</a>, <a class="el" href="structscxt_1_1engine_1_1Engine.html#aaf392824a283ee8d499f30dc13afd837">Engine::moveZonesToNewGroups()</a>, and <a class="el" href="structscxt_1_1engine_1_1Engine.html#a6eb29c40cac02bbaf7b91bf7b3909dcd">Engine::pasteGroup()</a>.</p>
 
 </div>
 </div>
@@ -341,7 +346,7 @@ Functions</h2></td></tr>
 
 <p class="reference">References <a class="el" href="structscxt_1_1SampleRateSupport.html#ab6597e05f5085eb723517723e5c5bbed">SampleRateSupport::getSampleRate()</a>, <a class="el" href="structscxt_1_1engine_1_1Engine.html#a517e3a5ba16b52ffd3c63fc55ae1feea">Engine::rng</a>, and <a class="el" href="structscxt_1_1SampleRateSupport.html#a01c502bd437d80506bb1232a14f12c27">SampleRateSupport::setSampleRate()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="structscxt_1_1engine_1_1Engine.html#a579f1669a682d4f8c09fd549ce2f0b80">Engine::moveZonesTo()</a>, and <a class="el" href="structscxt_1_1engine_1_1Engine.html#aaf392824a283ee8d499f30dc13afd837">Engine::moveZonesToNewGroups()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="#a79299ff8306d74164ee8765a6127e9e7">applyAutomapResult()</a>, <a class="el" href="structscxt_1_1engine_1_1Engine.html#a9dfbd746ed78c6170c23ba1233d6f89e">Engine::loadSamplesForAutomap()</a>, <a class="el" href="structscxt_1_1engine_1_1Engine.html#a579f1669a682d4f8c09fd549ce2f0b80">Engine::moveZonesTo()</a>, and <a class="el" href="structscxt_1_1engine_1_1Engine.html#aaf392824a283ee8d499f30dc13afd837">Engine::moveZonesToNewGroups()</a>.</p>
 
 </div>
 </div>
@@ -396,7 +401,7 @@ Functions</h2></td></tr>
 
 <p class="reference">References <a class="el" href="structscxt_1_1engine_1_1Engine.html#a201f8f892fe45f0740e390389ce5030f">Engine::terminateVoicesForZone()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="structscxt_1_1engine_1_1Engine.html#a27acaf31c7d061dc069a7b511cea61f2">Engine::deleteZonesWithMissingSamples()</a>, <a class="el" href="structscxt_1_1engine_1_1Engine.html#a579f1669a682d4f8c09fd549ce2f0b80">Engine::moveZonesTo()</a>, and <a class="el" href="structscxt_1_1engine_1_1Engine.html#aaf392824a283ee8d499f30dc13afd837">Engine::moveZonesToNewGroups()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="#a79299ff8306d74164ee8765a6127e9e7">applyAutomapResult()</a>, <a class="el" href="structscxt_1_1engine_1_1Engine.html#a27acaf31c7d061dc069a7b511cea61f2">Engine::deleteZonesWithMissingSamples()</a>, <a class="el" href="structscxt_1_1engine_1_1Engine.html#a579f1669a682d4f8c09fd549ce2f0b80">Engine::moveZonesTo()</a>, and <a class="el" href="structscxt_1_1engine_1_1Engine.html#aaf392824a283ee8d499f30dc13afd837">Engine::moveZonesToNewGroups()</a>.</p>
 
 </div>
 </div>
@@ -421,7 +426,7 @@ Functions</h2></td></tr>
 
 <p class="reference">References <a class="el" href="structscxt_1_1engine_1_1Engine.html#af948c5aaceac9e2092ca05c1a62df6b1">Engine::getMessageController()</a>, <a class="el" href="structscxt_1_1engine_1_1Engine.html#a6fdf332d7f46bbf1ff77118ddbc6f622">Engine::getPartGroupZoneStructure()</a>, <a class="el" href="structscxt_1_1engine_1_1Engine.html#a940e98e3eaf72895735e033c95f4e440">Engine::getPatch()</a>, and <a class="el" href="namespacescxt_1_1messaging_1_1client.html#a9b738f10f78e4aea13b1b5bb2e89d9b7">scxt::messaging::client::serializationSendToClient()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="structscxt_1_1engine_1_1Engine.html#a27acaf31c7d061dc069a7b511cea61f2">Engine::deleteZonesWithMissingSamples()</a>, <a class="el" href="structscxt_1_1engine_1_1Engine.html#a81196e1abcf093663bf2fb5a4a84ce95">Engine::loadSampleIntoSelectedPartAndGroup()</a>, <a class="el" href="structscxt_1_1engine_1_1Engine.html#aba0218fa05bb6fb9501a4c7dabe4acdf">Engine::moveGroupsTo()</a>, <a class="el" href="structscxt_1_1engine_1_1Engine.html#a579f1669a682d4f8c09fd549ce2f0b80">Engine::moveZonesTo()</a>, and <a class="el" href="structscxt_1_1engine_1_1Engine.html#aaf392824a283ee8d499f30dc13afd837">Engine::moveZonesToNewGroups()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="structscxt_1_1engine_1_1Engine.html#a0f10c4d60a990e481b6b9fa8b9891b9b">Engine::applyAutomap()</a>, <a class="el" href="structscxt_1_1engine_1_1Engine.html#a27acaf31c7d061dc069a7b511cea61f2">Engine::deleteZonesWithMissingSamples()</a>, <a class="el" href="structscxt_1_1engine_1_1Engine.html#a81196e1abcf093663bf2fb5a4a84ce95">Engine::loadSampleIntoSelectedPartAndGroup()</a>, <a class="el" href="structscxt_1_1engine_1_1Engine.html#a9dfbd746ed78c6170c23ba1233d6f89e">Engine::loadSamplesForAutomap()</a>, <a class="el" href="structscxt_1_1engine_1_1Engine.html#aba0218fa05bb6fb9501a4c7dabe4acdf">Engine::moveGroupsTo()</a>, <a class="el" href="structscxt_1_1engine_1_1Engine.html#a579f1669a682d4f8c09fd549ce2f0b80">Engine::moveZonesTo()</a>, and <a class="el" href="structscxt_1_1engine_1_1Engine.html#aaf392824a283ee8d499f30dc13afd837">Engine::moveZonesToNewGroups()</a>.</p>
 
 </div>
 </div>
@@ -456,7 +461,7 @@ Functions</h2></td></tr>
 
 <p class="reference">References <a class="el" href="structscxt_1_1engine_1_1Engine.html#a940e98e3eaf72895735e033c95f4e440">Engine::getPatch()</a>, and <a class="el" href="structscxt_1_1engine_1_1Engine.html#a53968220fade2ffd5370ea337085a0ad">Engine::getSelectionManager()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="structscxt_1_1engine_1_1Engine.html#aba0218fa05bb6fb9501a4c7dabe4acdf">Engine::moveGroupsTo()</a>, and <a class="el" href="structscxt_1_1engine_1_1Engine.html#a579f1669a682d4f8c09fd549ce2f0b80">Engine::moveZonesTo()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="structscxt_1_1engine_1_1Engine.html#a0f10c4d60a990e481b6b9fa8b9891b9b">Engine::applyAutomap()</a>, <a class="el" href="structscxt_1_1engine_1_1Engine.html#aba0218fa05bb6fb9501a4c7dabe4acdf">Engine::moveGroupsTo()</a>, and <a class="el" href="structscxt_1_1engine_1_1Engine.html#a579f1669a682d4f8c09fd549ce2f0b80">Engine::moveZonesTo()</a>.</p>
 
 </div>
 </div>
@@ -606,6 +611,127 @@ template&lt;typename P&gt; </div>
 <p class="reference">References <a class="el" href="#a5dc550e34302feafe6ff4325dc9edee8">fitFades()</a>, and <a class="el" href="#a1fc9c670c05d0731254ebd4983354e71">splitPartialOverlapEitherWay()</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="structscxt_1_1engine_1_1Engine.html#a00188cdbea00a8d36316ab17025e1b2e">Engine::applyZoneBatchOp()</a>.</p>
+
+</div>
+</div>
+<a id="a46d9d20bb842ce3c5a0716194cf59b9f" name="a46d9d20bb842ce3c5a0716194cf59b9f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a46d9d20bb842ce3c5a0716194cf59b9f">&#9670;&#160;</a></span>zoneWithID()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="structscxt_1_1engine_1_1Zone.html">Zone</a> * zoneWithID </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="structscxt_1_1engine_1_1Part.html">Part</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>p</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="namespacescxt.html#a8d628dbcbcc81f552ff36618d1e5b494">ZoneID</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>id</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="reference">Referenced by <a class="el" href="#a79299ff8306d74164ee8765a6127e9e7">applyAutomapResult()</a>.</p>
+
+</div>
+</div>
+<a id="a17ca6b38cb765423767e9804791f74b1" name="a17ca6b38cb765423767e9804791f74b1"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a17ca6b38cb765423767e9804791f74b1">&#9670;&#160;</a></span>groupHolding()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="structscxt_1_1engine_1_1Group.html">Group</a> * groupHolding </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="structscxt_1_1engine_1_1Part.html">Part</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>p</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="namespacescxt.html#a8d628dbcbcc81f552ff36618d1e5b494">ZoneID</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>id</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="reference">Referenced by <a class="el" href="#a79299ff8306d74164ee8765a6127e9e7">applyAutomapResult()</a>.</p>
+
+</div>
+</div>
+<a id="a817dc586eab1882ed0cf760b11f8a1ef" name="a817dc586eab1882ed0cf760b11f8a1ef"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a817dc586eab1882ed0cf760b11f8a1ef">&#9670;&#160;</a></span>setRange()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename R&gt; </div>
+      <table class="memname">
+        <tr>
+          <td class="memname">void setRange </td>
+          <td>(</td>
+          <td class="paramtype">R &amp;</td>          <td class="paramname"><span class="paramname"><em>r</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int16_t</td>          <td class="paramname"><span class="paramname"><em>lo</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int16_t</td>          <td class="paramname"><span class="paramname"><em>hi</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int16_t R::*</td>          <td class="paramname"><span class="paramname"><em>s</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int16_t R::*</td>          <td class="paramname"><span class="paramname"><em>e</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="reference">Referenced by <a class="el" href="#a79299ff8306d74164ee8765a6127e9e7">applyAutomapResult()</a>.</p>
+
+</div>
+</div>
+<a id="a79299ff8306d74164ee8765a6127e9e7" name="a79299ff8306d74164ee8765a6127e9e7"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a79299ff8306d74164ee8765a6127e9e7">&#9670;&#160;</a></span>applyAutomapResult()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::vector&lt; <a class="el" href="namespacescxt.html#a8d628dbcbcc81f552ff36618d1e5b494">ZoneID</a> &gt; applyAutomapResult </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="structscxt_1_1engine_1_1Engine.html">Engine</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>e</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int16_t</td>          <td class="paramname"><span class="paramname"><em>part</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const std::vector&lt; <a class="el" href="structscxt_1_1engine_1_1automap_1_1Source.html">automap::Source</a> &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>sources</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="structscxt_1_1engine_1_1automap_1_1Result.html">automap::Result</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>res</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="reference">References <a class="el" href="structscxt_1_1engine_1_1Group.html#a827de47baab70396291f8336f759e350">Group::addZone()</a>, <a class="el" href="#a37cf724275e9c927a6826da564bb902a">freshGroup()</a>, <a class="el" href="structscxt_1_1engine_1_1Engine.html#a940e98e3eaf72895735e033c95f4e440">Engine::getPatch()</a>, <a class="el" href="structscxt_1_1engine_1_1Engine.html#af9973caeaa85cc50b2fb0f00626b40c4">Engine::getSampleManager()</a>, <a class="el" href="#a17ca6b38cb765423767e9804791f74b1">groupHolding()</a>, <a class="el" href="structscxt_1_1engine_1_1KeyboardRange.html#a35ace404aa7ccc6d69cef60dbed0db00">KeyboardRange::keyEnd</a>, <a class="el" href="structscxt_1_1engine_1_1KeyboardRange.html#ad845463090e55df5626f0a700c31f49f">KeyboardRange::keyStart</a>, <a class="el" href="structscxt_1_1engine_1_1Zone.html#a102a252ae2c383d786df8136d4af2a48ac157bdf0b85a40d2619cbc8bc1ae5fe2">Zone::NONE</a>, <a class="el" href="#a817dc586eab1882ed0cf760b11f8a1ef">setRange()</a>, <a class="el" href="#a73aa25df546784e81943e2a712fb79c0">takeZone()</a>, <a class="el" href="structscxt_1_1engine_1_1Engine.html#a7086fa33f5d464a4b8951efb527e3262">Engine::terminateVoicesForGroup()</a>, <a class="el" href="structscxt_1_1engine_1_1VelocityRange.html#a73ef1ddb7c0abd7188ecb5e87d82c375">VelocityRange::velEnd</a>, <a class="el" href="structscxt_1_1engine_1_1VelocityRange.html#a537ffb9fb59eed2d45e57fee7203a096">VelocityRange::velStart</a>, <a class="el" href="structscxt_1_1engine_1_1automap_1_1Result.html#a80320ab0b35f84e0ac29798afe4978c8">Result::zones</a>, and <a class="el" href="#a46d9d20bb842ce3c5a0716194cf59b9f">zoneWithID()</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="structscxt_1_1engine_1_1Engine.html#a0f10c4d60a990e481b6b9fa8b9891b9b">Engine::applyAutomap()</a>.</p>
 
 </div>
 </div>

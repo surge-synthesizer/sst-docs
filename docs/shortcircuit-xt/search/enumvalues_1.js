@@ -17,10 +17,12 @@ var searchData=
   ['bp12_14',['BP12',['../namespacescxt_1_1import__support.html#a7ef0ab496f57e183b484e62e2053c94fabb408d8bbb455c3c0343bde980710642',1,'scxt::import_support']]],
   ['bp24_15',['BP24',['../namespacescxt_1_1import__support.html#a7ef0ab496f57e183b484e62e2053c94fa85c2032881e1ea801fe940671648bd53',1,'scxt::import_support']]],
   ['bp6_16',['BP6',['../namespacescxt_1_1import__support.html#a7ef0ab496f57e183b484e62e2053c94fa3c92b737d8192b22da0b2854a916ff2b',1,'scxt::import_support']]],
-  ['brightness_17',['BRIGHTNESS',['../structscxt_1_1voice_1_1Voice.html#a9f6182ae4bcf0e9884551120d9efcef9a3a8a0aeb55d2886191dee8a5e0d07cc9',1,'scxt::voice::Voice']]],
-  ['browserautoloadenabled_18',['browserAutoLoadEnabled',['../namespacescxt_1_1infrastructure.html#a4028cef548b8de808e09d66ff5d004f4a4c614190e7ec89a99d8cd544bdec82bf',1,'scxt::infrastructure']]],
-  ['browserautopreviewenabled_19',['browserAutoPreviewEnabled',['../namespacescxt_1_1infrastructure.html#a4028cef548b8de808e09d66ff5d004f4afc43963602ac63f719e0109c2f533576',1,'scxt::infrastructure']]],
-  ['browserpreviewamplitude_20',['browserPreviewAmplitude',['../namespacescxt_1_1infrastructure.html#a4028cef548b8de808e09d66ff5d004f4a01c973f9a6e10581872a3d6f1d436f5a',1,'scxt::infrastructure']]],
-  ['bus_5feffect_21',['bus_effect',['../namespacescxt_1_1messaging_1_1client.html#a2d1e2f23fe578da23e2809d174b8cb38a78f9eb716a47219f61b1eb6e931f365c',1,'scxt::messaging::client']]],
-  ['bus_5fsend_22',['bus_send',['../namespacescxt_1_1messaging_1_1client.html#a2d1e2f23fe578da23e2809d174b8cb38a272af27cf73aa56db49aff0db0dc55b6',1,'scxt::messaging::client']]]
+  ['braces_17',['BRACES',['../namespacescxt_1_1engine_1_1automap.html#a5ca328f84ff9a1762d0cdf0a7846412fa372ab8988b2b6771eee65570d30fbee3',1,'scxt::engine::automap']]],
+  ['brackets_18',['BRACKETS',['../namespacescxt_1_1engine_1_1automap.html#a5ca328f84ff9a1762d0cdf0a7846412fab4c6476aec5e27fe13ba2641b34076a5',1,'scxt::engine::automap']]],
+  ['brightness_19',['BRIGHTNESS',['../structscxt_1_1voice_1_1Voice.html#a9f6182ae4bcf0e9884551120d9efcef9a3a8a0aeb55d2886191dee8a5e0d07cc9',1,'scxt::voice::Voice']]],
+  ['browserautoloadenabled_20',['browserAutoLoadEnabled',['../namespacescxt_1_1infrastructure.html#a4028cef548b8de808e09d66ff5d004f4a4c614190e7ec89a99d8cd544bdec82bf',1,'scxt::infrastructure']]],
+  ['browserautopreviewenabled_21',['browserAutoPreviewEnabled',['../namespacescxt_1_1infrastructure.html#a4028cef548b8de808e09d66ff5d004f4afc43963602ac63f719e0109c2f533576',1,'scxt::infrastructure']]],
+  ['browserpreviewamplitude_22',['browserPreviewAmplitude',['../namespacescxt_1_1infrastructure.html#a4028cef548b8de808e09d66ff5d004f4a01c973f9a6e10581872a3d6f1d436f5a',1,'scxt::infrastructure']]],
+  ['bus_5feffect_23',['bus_effect',['../namespacescxt_1_1messaging_1_1client.html#a2d1e2f23fe578da23e2809d174b8cb38a78f9eb716a47219f61b1eb6e931f365c',1,'scxt::messaging::client']]],
+  ['bus_5fsend_24',['bus_send',['../namespacescxt_1_1messaging_1_1client.html#a2d1e2f23fe578da23e2809d174b8cb38a272af27cf73aa56db49aff0db0dc55b6',1,'scxt::messaging::client']]]
 ];

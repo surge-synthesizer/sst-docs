@@ -23,5 +23,7 @@ var searchData=
   ['zoneplayback_20',['zonePlayback',['../namespacescxt_1_1sfz__support.html#a416ce2461a9559313e08dd18fc26d596',1,'scxt::sfz_support']]],
   ['zonerandslice_21',['zoneRandSlice',['../namespacescxt_1_1sfz__support.html#a4b6c03b1dea64ae86d10276ee2ff9fc1',1,'scxt::sfz_support']]],
   ['zonesidebar_22',['ZoneSidebar',['../structscxt_1_1ui_1_1app_1_1edit__screen_1_1ZoneSidebar.html#af26eb7e7e4df20755a33f103712a5170',1,'scxt::ui::app::edit_screen::ZoneSidebar']]],
-  ['zonespanat_23',['zoneSpanAt',['../namespacescxt_1_1engine.html#a42349c8c5e16f1bd5a2eb67a6ab82f56',1,'scxt::engine']]]
+  ['zonespanat_23',['zoneSpanAt',['../namespacescxt_1_1engine.html#a42349c8c5e16f1bd5a2eb67a6ab82f56',1,'scxt::engine']]],
+  ['zonetable_24',['ZoneTable',['../structscxt_1_1ui_1_1app_1_1shared_1_1ZoneTable.html#a62c353f5bb975c5bb3d485f071d48536',1,'scxt::ui::app::shared::ZoneTable']]],
+  ['zonewithid_25',['zoneWithID',['../namespacescxt_1_1engine_1_1structure__edit__detail.html#a46d9d20bb842ce3c5a0716194cf59b9f',1,'scxt::engine::structure_edit_detail']]]
 ];

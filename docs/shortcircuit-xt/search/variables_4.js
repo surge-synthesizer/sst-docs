@@ -97,7 +97,7 @@ var searchData=
   ['eqdisplays_94',['eqDisplays',['../structscxt_1_1ui_1_1app_1_1edit__screen_1_1ProcessorPane.html#ac40b777655c6bf3c436ae8d8a23f6430',1,'scxt::ui::app::edit_screen::ProcessorPane']]],
   ['equaltuning_95',['equalTuning',['../namespacescxt_1_1tuning.html#ac8cbe86b3c537de9185840488db5fffd',1,'scxt::tuning']]],
   ['errmsg_96',['errMsg',['../structscxt_1_1patch__io_1_1riffwav_1_1RIFFWavWriter.html#acddbf4e14e61a6e39c9834b2a7111e4a',1,'scxt::patch_io::riffwav::RIFFWavWriter']]],
-  ['error_97',['error',['../structscxt_1_1perf_1_1LoadResult.html#a8c94119e5bd6fbde0680ef83f01c9685',1,'scxt::perf::LoadResult']]],
+  ['error_97',['error',['../structscxt_1_1perf_1_1LoadResult.html#a8c94119e5bd6fbde0680ef83f01c9685',1,'scxt::perf::LoadResult::error'],['../structscxt_1_1engine_1_1automap_1_1Tokens.html#a8c94119e5bd6fbde0680ef83f01c9685',1,'scxt::engine::automap::Tokens::error'],['../structscxt_1_1engine_1_1automap_1_1Result.html#a8c94119e5bd6fbde0680ef83f01c9685',1,'scxt::engine::automap::Result::error']]],
   ['errorreporter_98',['errorReporter',['../structscxt_1_1browser_1_1Browser.html#a0306286bae69366edc90320214db7a1e',1,'scxt::browser::Browser']]],
   ['errstack_99',['errStack',['../structscxt_1_1sample_1_1Sample.html#aa9b791cde5afbcc2df65824e50de752d',1,'scxt::sample::Sample']]],
   ['events_100',['events',['../structscxt_1_1perf_1_1BakedSequence.html#ab4d5f72266b76a345978455771834921',1,'scxt::perf::BakedSequence']]],

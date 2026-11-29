@@ -10,5 +10,11 @@ var searchData=
   ['audio_5fmessages_2ecpp_7',['audio_messages.cpp',['../audio__messages_8cpp.html',1,'']]],
   ['audio_5fmessages_2eh_8',['audio_messages.h',['../audio__messages_8h.html',1,'']]],
   ['audio_5fserial_2eh_9',['audio_serial.h',['../audio__serial_8h.html',1,'']]],
-  ['audio_5fthread_5fprovider_2eh_10',['audio_thread_provider.h',['../audio__thread__provider_8h.html',1,'']]]
+  ['audio_5fthread_5fprovider_2eh_10',['audio_thread_provider.h',['../audio__thread__provider_8h.html',1,'']]],
+  ['automap_2ecpp_11',['automap.cpp',['../automap_8cpp.html',1,'']]],
+  ['automap_2eh_12',['automap.h',['../automap_8h.html',1,'']]],
+  ['automap_5fmessages_2eh_13',['automap_messages.h',['../automap__messages_8h.html',1,'']]],
+  ['automap_5ftraits_2eh_14',['automap_traits.h',['../automap__traits_8h.html',1,'']]],
+  ['automapscreen_2ecpp_15',['AutomapScreen.cpp',['../AutomapScreen_8cpp.html',1,'']]],
+  ['automapscreen_2eh_16',['AutomapScreen.h',['../AutomapScreen_8h.html',1,'']]]
 ];
