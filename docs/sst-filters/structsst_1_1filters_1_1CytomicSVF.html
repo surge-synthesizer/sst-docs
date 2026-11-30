@@ -130,6 +130,7 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:a9feae4105792d054e7a2a69e9ac7f20b" id="r_a9feae4105792d054e7a2a69e9ac7f20b"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a9feae4105792d054e7a2a69e9ac7f20b">setCoeff</a> (<a class="el" href="#ac3069308e72d6f1e5125beab34db42dd">Mode</a> mode, float freqL, float freqR, float resL, float resR, float srInv, float bellShelfAmpL, float bellShelfAmpR)</td></tr>
 <tr class="memitem:a89721f9426ed5435fd266609dbcf7a60" id="r_a89721f9426ed5435fd266609dbcf7a60"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a89721f9426ed5435fd266609dbcf7a60">setCoeff</a> (std::array&lt; <a class="el" href="#ac3069308e72d6f1e5125beab34db42dd">Mode</a>, 4 &gt; mode, float freq, float res, float srInv, float bellShelfAmp=1.f)</td></tr>
 <tr class="memitem:a8fc3a39ae49be002675bd47f31b642b5" id="r_a8fc3a39ae49be002675bd47f31b642b5"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a8fc3a39ae49be002675bd47f31b642b5">setCoeffQuadBandpass</a> (float *freq, float res, float srInv)</td></tr>
+<tr class="memitem:a8df255a231c4d06c760c2ef637cf64c3" id="r_a8df255a231c4d06c760c2ef637cf64c3"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a8df255a231c4d06c760c2ef637cf64c3">setCoeffGK</a> (<a class="el" href="#ac3069308e72d6f1e5125beab34db42dd">Mode</a> mode, const float *gLanes, const float *kLanes, float bellShelfAmp=1.f)</td></tr>
 <tr class="memitem:abe90fc085cff34b94203c4d9473f33a9" id="r_abe90fc085cff34b94203c4d9473f33a9"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#abe90fc085cff34b94203c4d9473f33a9">setCoeffPostGK</a> (<a class="el" href="#ac3069308e72d6f1e5125beab34db42dd">Mode</a> mode, SIMD_M128 bellShelfSSE)</td></tr>
 <tr class="memitem:a11854923d17eea704bd4d13cf3aa236d" id="r_a11854923d17eea704bd4d13cf3aa236d"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a11854923d17eea704bd4d13cf3aa236d">setCoeffPostGK</a> (std::array&lt; <a class="el" href="#ac3069308e72d6f1e5125beab34db42dd">Mode</a>, 4 &gt; mode, SIMD_M128 bellShelfSSE)</td></tr>
 <tr class="memitem:a63fa8fb82792672dd9b3f2f4ea54aabd" id="r_a63fa8fb82792672dd9b3f2f4ea54aabd"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a63fa8fb82792672dd9b3f2f4ea54aabd">fetchCoeffs</a> (const <a class="el" href="structsst_1_1filters_1_1CytomicSVF.html">CytomicSVF</a> &amp;that)</td></tr>
@@ -139,6 +140,8 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:a2242bf7c429dbf80aafe0386456aff5c template"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a2242bf7c429dbf80aafe0386456aff5c">setCoeffForBlock</a> (<a class="el" href="#ac3069308e72d6f1e5125beab34db42dd">Mode</a> mode, float freqL, float freqR, float resL, float resR, float srInv, float bellShelfAmpL, float bellShelfAmpR)</td></tr>
 <tr class="memitem:a42a664f041bc7557de9785a315a8e20b" id="r_a42a664f041bc7557de9785a315a8e20b"><td class="memTemplParams" colspan="2">template&lt;int blockSize&gt; </td></tr>
 <tr class="memitem:a42a664f041bc7557de9785a315a8e20b template"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a42a664f041bc7557de9785a315a8e20b">setCoeffForBlockQuadBandpass</a> (float *freq, float res, float srInv)</td></tr>
+<tr class="memitem:adc3b85d7f67f77d679c1bac03df18b5e" id="r_adc3b85d7f67f77d679c1bac03df18b5e"><td class="memTemplParams" colspan="2">template&lt;int blockSize&gt; </td></tr>
+<tr class="memitem:adc3b85d7f67f77d679c1bac03df18b5e template"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#adc3b85d7f67f77d679c1bac03df18b5e">setCoeffForBlockGK</a> (<a class="el" href="#ac3069308e72d6f1e5125beab34db42dd">Mode</a> mode, const float *gLanes, const float *kLanes, float bellShelfAmp=1.f)</td></tr>
 <tr class="memitem:ac19497adc72e61b0dd443a79b3e656e4" id="r_ac19497adc72e61b0dd443a79b3e656e4"><td class="memTemplParams" colspan="2">template&lt;int blockSize&gt; </td></tr>
 <tr class="memitem:ac19497adc72e61b0dd443a79b3e656e4 template"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac19497adc72e61b0dd443a79b3e656e4">retainCoeffForBlock</a> ()</td></tr>
 <tr class="memitem:a715883e2f99db3e45e1f0ef5bc40933c" id="r_a715883e2f99db3e45e1f0ef5bc40933c"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a715883e2f99db3e45e1f0ef5bc40933c">processBlockStep</a> (float &amp;<a class="el" href="filters_2CutoffWarp_8h.html#a42b2ebd385e21f96a9663ad9f6c5e481">A</a>, float &amp;B, float &amp;C, float &amp;<a class="el" href="filters_2DiodeLadder_8h.html#aa5e973f0ad08438b86334cf6e94fa16a">D</a>)</td></tr>
@@ -380,6 +383,41 @@ Public Attributes</h2></td></tr>
 
 </div>
 </div>
+<a id="a8df255a231c4d06c760c2ef637cf64c3" name="a8df255a231c4d06c760c2ef637cf64c3"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8df255a231c4d06c760c2ef637cf64c3">&#9670;&#160;</a></span>setCoeffGK()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void setCoeffGK </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="#ac3069308e72d6f1e5125beab34db42dd">Mode</a></td>          <td class="paramname"><span class="paramname"><em>mode</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const float *</td>          <td class="paramname"><span class="paramname"><em>gLanes</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const float *</td>          <td class="paramname"><span class="paramname"><em>kLanes</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>bellShelfAmp</em></span><span class="paramdefsep"> = </span><span class="paramdefval">1.f</span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="reference">References <a class="el" href="#a09bda21e497999f5218b992d76a68429">g</a>, <a class="el" href="#a1800773962d7df3b088f801792cde9ba">k</a>, <a class="el" href="filters_2CytomicSVF_8h.html#a24945dfd73b918c244cfaa0ce54f5cbb">SETALL</a>, and <a class="el" href="#abe90fc085cff34b94203c4d9473f33a9">setCoeffPostGK()</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="#adc3b85d7f67f77d679c1bac03df18b5e">setCoeffForBlockGK()</a>.</p>
+
+</div>
+</div>
 <a id="abe90fc085cff34b94203c4d9473f33a9" name="abe90fc085cff34b94203c4d9473f33a9"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#abe90fc085cff34b94203c4d9473f33a9">&#9670;&#160;</a></span>setCoeffPostGK() <span class="overload">[1/2]</span></h2>
 
@@ -401,7 +439,7 @@ Public Attributes</h2></td></tr>
 
 <p class="reference">References <a class="el" href="#a60810a988829769ab598f1cbdbb4c96c">a1</a>, <a class="el" href="#a7d373c0e268f6941a206fc3dc3be7046">a2</a>, <a class="el" href="#a33f43e0987db6180e13e1faebdb0ce9b">a3</a>, <a class="el" href="filters_2CytomicSVF_8h.html#ad5439a21111fdc8227864eba3b98c661">ADD</a>, <a class="el" href="#ac3069308e72d6f1e5125beab34db42ddafdb07e27e5265677979dddb0d7ed948e">Allpass</a>, <a class="el" href="#ac3069308e72d6f1e5125beab34db42dda1771d664e02aa0feb7877f1b8beca36c">Bandpass</a>, <a class="el" href="#ac3069308e72d6f1e5125beab34db42dda999a06f28346262ef9e1699d9fc1ab56">Bell</a>, <a class="el" href="filters_2CytomicSVF_8h.html#a5ceda26a59b995f39bf22eb1061c781a">DIV</a>, <a class="el" href="#a09bda21e497999f5218b992d76a68429">g</a>, <a class="el" href="#a4939c12a79d1037550d538936016763b">gk</a>, <a class="el" href="#ac3069308e72d6f1e5125beab34db42dda124600c5e81d846f402aab6727296cd5">Highpass</a>, <a class="el" href="#ac3069308e72d6f1e5125beab34db42ddaaafe3de5c829706a2fda73dd43fd740e">HighShelf</a>, <a class="el" href="#a1800773962d7df3b088f801792cde9ba">k</a>, <a class="el" href="#ac3069308e72d6f1e5125beab34db42dda97ed1c13cd79855adc19c2b8a96dfa41">Lowpass</a>, <a class="el" href="#ac3069308e72d6f1e5125beab34db42dda04efcd6f392567e252822d1247d8c875">LowShelf</a>, <a class="el" href="#af2dd74ccee4e3ab6686635bceed1a1ff">m0</a>, <a class="el" href="#afe53110804bf774f50a7261a7484385f">m1</a>, <a class="el" href="#ae74ef83de6d0e81fb79f77e2a3b35a6d">m2</a>, <a class="el" href="filters_2CytomicSVF_8h.html#a460cb170cf4b55887298cdaaca1ee72c">MUL</a>, <a class="el" href="#ae733a40c0fc23556e3a82e1ca5408bc3">negoneSSE</a>, <a class="el" href="#a6b32aa361405898008818b598c19ad17">negtwoSSE</a>, <a class="el" href="#ac3069308e72d6f1e5125beab34db42ddaa70ec028ca3f03d3bf0f8016f8c072a3">Notch</a>, <a class="el" href="#aa356e5cdb7d2c56ef427ef772e2f067b">oneSSE</a>, <a class="el" href="#ac3069308e72d6f1e5125beab34db42ddaa21e600ebbe2eab6697e3087ee1fdb9f">Peak</a>, and <a class="el" href="filters_2CytomicSVF_8h.html#afd1fa61640f82472385908c74860f792">SUB</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="#aed4c0c1714f7307dba86404d61209b35">setCoeff()</a>, <a class="el" href="#a9feae4105792d054e7a2a69e9ac7f20b">setCoeff()</a>, and <a class="el" href="#a89721f9426ed5435fd266609dbcf7a60">setCoeff()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="#aed4c0c1714f7307dba86404d61209b35">setCoeff()</a>, <a class="el" href="#a9feae4105792d054e7a2a69e9ac7f20b">setCoeff()</a>, <a class="el" href="#a89721f9426ed5435fd266609dbcf7a60">setCoeff()</a>, and <a class="el" href="#a8df255a231c4d06c760c2ef637cf64c3">setCoeffGK()</a>.</p>
 
 </div>
 </div>
@@ -720,6 +758,41 @@ template&lt;int blockSize&gt; </div>
 
 </div>
 </div>
+<a id="adc3b85d7f67f77d679c1bac03df18b5e" name="adc3b85d7f67f77d679c1bac03df18b5e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#adc3b85d7f67f77d679c1bac03df18b5e">&#9670;&#160;</a></span>setCoeffForBlockGK()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;int blockSize&gt; </div>
+      <table class="memname">
+        <tr>
+          <td class="memname">void setCoeffForBlockGK </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="#ac3069308e72d6f1e5125beab34db42dd">Mode</a></td>          <td class="paramname"><span class="paramname"><em>mode</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const float *</td>          <td class="paramname"><span class="paramname"><em>gLanes</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const float *</td>          <td class="paramname"><span class="paramname"><em>kLanes</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>bellShelfAmp</em></span><span class="paramdefsep"> = </span><span class="paramdefval">1.f</span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="reference">References <a class="el" href="#a60810a988829769ab598f1cbdbb4c96c">a1</a>, <a class="el" href="#a7d373c0e268f6941a206fc3dc3be7046">a2</a>, <a class="el" href="#a33f43e0987db6180e13e1faebdb0ce9b">a3</a>, <a class="el" href="#a0496aa6b8c50224ecefa2fbaeff756cc">da1</a>, <a class="el" href="#a8bcdf32cb8feae7afea3dfe1ab72f7a9">da2</a>, <a class="el" href="#ab85a2899083d2b2009d08c5e79452691">da3</a>, <a class="el" href="#a1d2e146c08209e4a411406f8e4a64741">dm0</a>, <a class="el" href="#a9dea15996ce0995f7e96fe2a11744303">dm1</a>, <a class="el" href="#aa001edad32bc1f55c16534b14a4072db">dm2</a>, <a class="el" href="#a60299141280d12a48c0bbcbe513beee2">firstBlock</a>, <a class="el" href="#af2dd74ccee4e3ab6686635bceed1a1ff">m0</a>, <a class="el" href="#afe53110804bf774f50a7261a7484385f">m1</a>, <a class="el" href="#ae74ef83de6d0e81fb79f77e2a3b35a6d">m2</a>, <a class="el" href="filters_2CytomicSVF_8h.html#a460cb170cf4b55887298cdaaca1ee72c">MUL</a>, <a class="el" href="filters_2CytomicSVF_8h.html#a24945dfd73b918c244cfaa0ce54f5cbb">SETALL</a>, <a class="el" href="#a8df255a231c4d06c760c2ef637cf64c3">setCoeffGK()</a>, and <a class="el" href="filters_2CytomicSVF_8h.html#afd1fa61640f82472385908c74860f792">SUB</a>.</p>
+
+</div>
+</div>
 <a id="ac19497adc72e61b0dd443a79b3e656e4" name="ac19497adc72e61b0dd443a79b3e656e4"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#ac19497adc72e61b0dd443a79b3e656e4">&#9670;&#160;</a></span>retainCoeffForBlock()</h2>
 
@@ -982,7 +1055,7 @@ template&lt;int blockSize&gt; </div>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="#a63fa8fb82792672dd9b3f2f4ea54aabd">fetchCoeffs()</a>, <a class="el" href="#aed4c0c1714f7307dba86404d61209b35">setCoeff()</a>, <a class="el" href="#a9feae4105792d054e7a2a69e9ac7f20b">setCoeff()</a>, <a class="el" href="#a89721f9426ed5435fd266609dbcf7a60">setCoeff()</a>, <a class="el" href="#abe90fc085cff34b94203c4d9473f33a9">setCoeffPostGK()</a>, <a class="el" href="#a11854923d17eea704bd4d13cf3aa236d">setCoeffPostGK()</a>, and <a class="el" href="#a8fc3a39ae49be002675bd47f31b642b5">setCoeffQuadBandpass()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="#a63fa8fb82792672dd9b3f2f4ea54aabd">fetchCoeffs()</a>, <a class="el" href="#aed4c0c1714f7307dba86404d61209b35">setCoeff()</a>, <a class="el" href="#a9feae4105792d054e7a2a69e9ac7f20b">setCoeff()</a>, <a class="el" href="#a89721f9426ed5435fd266609dbcf7a60">setCoeff()</a>, <a class="el" href="#a8df255a231c4d06c760c2ef637cf64c3">setCoeffGK()</a>, <a class="el" href="#abe90fc085cff34b94203c4d9473f33a9">setCoeffPostGK()</a>, <a class="el" href="#a11854923d17eea704bd4d13cf3aa236d">setCoeffPostGK()</a>, and <a class="el" href="#a8fc3a39ae49be002675bd47f31b642b5">setCoeffQuadBandpass()</a>.</p>
 
 </div>
 </div>
@@ -998,7 +1071,7 @@ template&lt;int blockSize&gt; </div>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="#a63fa8fb82792672dd9b3f2f4ea54aabd">fetchCoeffs()</a>, <a class="el" href="#aed4c0c1714f7307dba86404d61209b35">setCoeff()</a>, <a class="el" href="#a9feae4105792d054e7a2a69e9ac7f20b">setCoeff()</a>, <a class="el" href="#a89721f9426ed5435fd266609dbcf7a60">setCoeff()</a>, <a class="el" href="#abe90fc085cff34b94203c4d9473f33a9">setCoeffPostGK()</a>, <a class="el" href="#a11854923d17eea704bd4d13cf3aa236d">setCoeffPostGK()</a>, and <a class="el" href="#a8fc3a39ae49be002675bd47f31b642b5">setCoeffQuadBandpass()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="#a63fa8fb82792672dd9b3f2f4ea54aabd">fetchCoeffs()</a>, <a class="el" href="#aed4c0c1714f7307dba86404d61209b35">setCoeff()</a>, <a class="el" href="#a9feae4105792d054e7a2a69e9ac7f20b">setCoeff()</a>, <a class="el" href="#a89721f9426ed5435fd266609dbcf7a60">setCoeff()</a>, <a class="el" href="#a8df255a231c4d06c760c2ef637cf64c3">setCoeffGK()</a>, <a class="el" href="#abe90fc085cff34b94203c4d9473f33a9">setCoeffPostGK()</a>, <a class="el" href="#a11854923d17eea704bd4d13cf3aa236d">setCoeffPostGK()</a>, and <a class="el" href="#a8fc3a39ae49be002675bd47f31b642b5">setCoeffQuadBandpass()</a>.</p>
 
 </div>
 </div>
@@ -1030,7 +1103,7 @@ template&lt;int blockSize&gt; </div>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="#a63fa8fb82792672dd9b3f2f4ea54aabd">fetchCoeffs()</a>, <a class="el" href="#a715883e2f99db3e45e1f0ef5bc40933c">processBlockStep()</a>, <a class="el" href="#ad4fc3de0332c39fddb1abfba5abb25a8">processBlockStep()</a>, <a class="el" href="#aad7081ca7198fea7c228d2836cb6b66c">processBlockStep()</a>, <a class="el" href="#a59648d79e47566834cb48376fb059bda">setCoeffForBlock()</a>, <a class="el" href="#a2242bf7c429dbf80aafe0386456aff5c">setCoeffForBlock()</a>, <a class="el" href="#a42a664f041bc7557de9785a315a8e20b">setCoeffForBlockQuadBandpass()</a>, <a class="el" href="#abe90fc085cff34b94203c4d9473f33a9">setCoeffPostGK()</a>, <a class="el" href="#a11854923d17eea704bd4d13cf3aa236d">setCoeffPostGK()</a>, <a class="el" href="#a8fc3a39ae49be002675bd47f31b642b5">setCoeffQuadBandpass()</a>, and <a class="el" href="#a7bfd44bc46fb90153e58a3d4a2cbac9d">stepSSE()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="#a63fa8fb82792672dd9b3f2f4ea54aabd">fetchCoeffs()</a>, <a class="el" href="#a715883e2f99db3e45e1f0ef5bc40933c">processBlockStep()</a>, <a class="el" href="#ad4fc3de0332c39fddb1abfba5abb25a8">processBlockStep()</a>, <a class="el" href="#aad7081ca7198fea7c228d2836cb6b66c">processBlockStep()</a>, <a class="el" href="#a59648d79e47566834cb48376fb059bda">setCoeffForBlock()</a>, <a class="el" href="#a2242bf7c429dbf80aafe0386456aff5c">setCoeffForBlock()</a>, <a class="el" href="#adc3b85d7f67f77d679c1bac03df18b5e">setCoeffForBlockGK()</a>, <a class="el" href="#a42a664f041bc7557de9785a315a8e20b">setCoeffForBlockQuadBandpass()</a>, <a class="el" href="#abe90fc085cff34b94203c4d9473f33a9">setCoeffPostGK()</a>, <a class="el" href="#a11854923d17eea704bd4d13cf3aa236d">setCoeffPostGK()</a>, <a class="el" href="#a8fc3a39ae49be002675bd47f31b642b5">setCoeffQuadBandpass()</a>, and <a class="el" href="#a7bfd44bc46fb90153e58a3d4a2cbac9d">stepSSE()</a>.</p>
 
 </div>
 </div>
@@ -1046,7 +1119,7 @@ template&lt;int blockSize&gt; </div>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="#a63fa8fb82792672dd9b3f2f4ea54aabd">fetchCoeffs()</a>, <a class="el" href="#a715883e2f99db3e45e1f0ef5bc40933c">processBlockStep()</a>, <a class="el" href="#ad4fc3de0332c39fddb1abfba5abb25a8">processBlockStep()</a>, <a class="el" href="#aad7081ca7198fea7c228d2836cb6b66c">processBlockStep()</a>, <a class="el" href="#a59648d79e47566834cb48376fb059bda">setCoeffForBlock()</a>, <a class="el" href="#a2242bf7c429dbf80aafe0386456aff5c">setCoeffForBlock()</a>, <a class="el" href="#a42a664f041bc7557de9785a315a8e20b">setCoeffForBlockQuadBandpass()</a>, <a class="el" href="#abe90fc085cff34b94203c4d9473f33a9">setCoeffPostGK()</a>, <a class="el" href="#a11854923d17eea704bd4d13cf3aa236d">setCoeffPostGK()</a>, <a class="el" href="#a8fc3a39ae49be002675bd47f31b642b5">setCoeffQuadBandpass()</a>, and <a class="el" href="#a7bfd44bc46fb90153e58a3d4a2cbac9d">stepSSE()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="#a63fa8fb82792672dd9b3f2f4ea54aabd">fetchCoeffs()</a>, <a class="el" href="#a715883e2f99db3e45e1f0ef5bc40933c">processBlockStep()</a>, <a class="el" href="#ad4fc3de0332c39fddb1abfba5abb25a8">processBlockStep()</a>, <a class="el" href="#aad7081ca7198fea7c228d2836cb6b66c">processBlockStep()</a>, <a class="el" href="#a59648d79e47566834cb48376fb059bda">setCoeffForBlock()</a>, <a class="el" href="#a2242bf7c429dbf80aafe0386456aff5c">setCoeffForBlock()</a>, <a class="el" href="#adc3b85d7f67f77d679c1bac03df18b5e">setCoeffForBlockGK()</a>, <a class="el" href="#a42a664f041bc7557de9785a315a8e20b">setCoeffForBlockQuadBandpass()</a>, <a class="el" href="#abe90fc085cff34b94203c4d9473f33a9">setCoeffPostGK()</a>, <a class="el" href="#a11854923d17eea704bd4d13cf3aa236d">setCoeffPostGK()</a>, <a class="el" href="#a8fc3a39ae49be002675bd47f31b642b5">setCoeffQuadBandpass()</a>, and <a class="el" href="#a7bfd44bc46fb90153e58a3d4a2cbac9d">stepSSE()</a>.</p>
 
 </div>
 </div>
@@ -1062,7 +1135,7 @@ template&lt;int blockSize&gt; </div>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="#a63fa8fb82792672dd9b3f2f4ea54aabd">fetchCoeffs()</a>, <a class="el" href="#a715883e2f99db3e45e1f0ef5bc40933c">processBlockStep()</a>, <a class="el" href="#ad4fc3de0332c39fddb1abfba5abb25a8">processBlockStep()</a>, <a class="el" href="#aad7081ca7198fea7c228d2836cb6b66c">processBlockStep()</a>, <a class="el" href="#a59648d79e47566834cb48376fb059bda">setCoeffForBlock()</a>, <a class="el" href="#a2242bf7c429dbf80aafe0386456aff5c">setCoeffForBlock()</a>, <a class="el" href="#a42a664f041bc7557de9785a315a8e20b">setCoeffForBlockQuadBandpass()</a>, <a class="el" href="#abe90fc085cff34b94203c4d9473f33a9">setCoeffPostGK()</a>, <a class="el" href="#a11854923d17eea704bd4d13cf3aa236d">setCoeffPostGK()</a>, <a class="el" href="#a8fc3a39ae49be002675bd47f31b642b5">setCoeffQuadBandpass()</a>, and <a class="el" href="#a7bfd44bc46fb90153e58a3d4a2cbac9d">stepSSE()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="#a63fa8fb82792672dd9b3f2f4ea54aabd">fetchCoeffs()</a>, <a class="el" href="#a715883e2f99db3e45e1f0ef5bc40933c">processBlockStep()</a>, <a class="el" href="#ad4fc3de0332c39fddb1abfba5abb25a8">processBlockStep()</a>, <a class="el" href="#aad7081ca7198fea7c228d2836cb6b66c">processBlockStep()</a>, <a class="el" href="#a59648d79e47566834cb48376fb059bda">setCoeffForBlock()</a>, <a class="el" href="#a2242bf7c429dbf80aafe0386456aff5c">setCoeffForBlock()</a>, <a class="el" href="#adc3b85d7f67f77d679c1bac03df18b5e">setCoeffForBlockGK()</a>, <a class="el" href="#a42a664f041bc7557de9785a315a8e20b">setCoeffForBlockQuadBandpass()</a>, <a class="el" href="#abe90fc085cff34b94203c4d9473f33a9">setCoeffPostGK()</a>, <a class="el" href="#a11854923d17eea704bd4d13cf3aa236d">setCoeffPostGK()</a>, <a class="el" href="#a8fc3a39ae49be002675bd47f31b642b5">setCoeffQuadBandpass()</a>, and <a class="el" href="#a7bfd44bc46fb90153e58a3d4a2cbac9d">stepSSE()</a>.</p>
 
 </div>
 </div>
@@ -1078,7 +1151,7 @@ template&lt;int blockSize&gt; </div>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="#a63fa8fb82792672dd9b3f2f4ea54aabd">fetchCoeffs()</a>, <a class="el" href="#a715883e2f99db3e45e1f0ef5bc40933c">processBlockStep()</a>, <a class="el" href="#ad4fc3de0332c39fddb1abfba5abb25a8">processBlockStep()</a>, <a class="el" href="#aad7081ca7198fea7c228d2836cb6b66c">processBlockStep()</a>, <a class="el" href="#a59648d79e47566834cb48376fb059bda">setCoeffForBlock()</a>, <a class="el" href="#a2242bf7c429dbf80aafe0386456aff5c">setCoeffForBlock()</a>, <a class="el" href="#a42a664f041bc7557de9785a315a8e20b">setCoeffForBlockQuadBandpass()</a>, <a class="el" href="#abe90fc085cff34b94203c4d9473f33a9">setCoeffPostGK()</a>, <a class="el" href="#a11854923d17eea704bd4d13cf3aa236d">setCoeffPostGK()</a>, <a class="el" href="#a8fc3a39ae49be002675bd47f31b642b5">setCoeffQuadBandpass()</a>, and <a class="el" href="#a7bfd44bc46fb90153e58a3d4a2cbac9d">stepSSE()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="#a63fa8fb82792672dd9b3f2f4ea54aabd">fetchCoeffs()</a>, <a class="el" href="#a715883e2f99db3e45e1f0ef5bc40933c">processBlockStep()</a>, <a class="el" href="#ad4fc3de0332c39fddb1abfba5abb25a8">processBlockStep()</a>, <a class="el" href="#aad7081ca7198fea7c228d2836cb6b66c">processBlockStep()</a>, <a class="el" href="#a59648d79e47566834cb48376fb059bda">setCoeffForBlock()</a>, <a class="el" href="#a2242bf7c429dbf80aafe0386456aff5c">setCoeffForBlock()</a>, <a class="el" href="#adc3b85d7f67f77d679c1bac03df18b5e">setCoeffForBlockGK()</a>, <a class="el" href="#a42a664f041bc7557de9785a315a8e20b">setCoeffForBlockQuadBandpass()</a>, <a class="el" href="#abe90fc085cff34b94203c4d9473f33a9">setCoeffPostGK()</a>, <a class="el" href="#a11854923d17eea704bd4d13cf3aa236d">setCoeffPostGK()</a>, <a class="el" href="#a8fc3a39ae49be002675bd47f31b642b5">setCoeffQuadBandpass()</a>, and <a class="el" href="#a7bfd44bc46fb90153e58a3d4a2cbac9d">stepSSE()</a>.</p>
 
 </div>
 </div>
@@ -1094,7 +1167,7 @@ template&lt;int blockSize&gt; </div>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="#a63fa8fb82792672dd9b3f2f4ea54aabd">fetchCoeffs()</a>, <a class="el" href="#a715883e2f99db3e45e1f0ef5bc40933c">processBlockStep()</a>, <a class="el" href="#ad4fc3de0332c39fddb1abfba5abb25a8">processBlockStep()</a>, <a class="el" href="#aad7081ca7198fea7c228d2836cb6b66c">processBlockStep()</a>, <a class="el" href="#a59648d79e47566834cb48376fb059bda">setCoeffForBlock()</a>, <a class="el" href="#a2242bf7c429dbf80aafe0386456aff5c">setCoeffForBlock()</a>, <a class="el" href="#a42a664f041bc7557de9785a315a8e20b">setCoeffForBlockQuadBandpass()</a>, <a class="el" href="#abe90fc085cff34b94203c4d9473f33a9">setCoeffPostGK()</a>, <a class="el" href="#a11854923d17eea704bd4d13cf3aa236d">setCoeffPostGK()</a>, <a class="el" href="#a8fc3a39ae49be002675bd47f31b642b5">setCoeffQuadBandpass()</a>, and <a class="el" href="#a7bfd44bc46fb90153e58a3d4a2cbac9d">stepSSE()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="#a63fa8fb82792672dd9b3f2f4ea54aabd">fetchCoeffs()</a>, <a class="el" href="#a715883e2f99db3e45e1f0ef5bc40933c">processBlockStep()</a>, <a class="el" href="#ad4fc3de0332c39fddb1abfba5abb25a8">processBlockStep()</a>, <a class="el" href="#aad7081ca7198fea7c228d2836cb6b66c">processBlockStep()</a>, <a class="el" href="#a59648d79e47566834cb48376fb059bda">setCoeffForBlock()</a>, <a class="el" href="#a2242bf7c429dbf80aafe0386456aff5c">setCoeffForBlock()</a>, <a class="el" href="#adc3b85d7f67f77d679c1bac03df18b5e">setCoeffForBlockGK()</a>, <a class="el" href="#a42a664f041bc7557de9785a315a8e20b">setCoeffForBlockQuadBandpass()</a>, <a class="el" href="#abe90fc085cff34b94203c4d9473f33a9">setCoeffPostGK()</a>, <a class="el" href="#a11854923d17eea704bd4d13cf3aa236d">setCoeffPostGK()</a>, <a class="el" href="#a8fc3a39ae49be002675bd47f31b642b5">setCoeffQuadBandpass()</a>, and <a class="el" href="#a7bfd44bc46fb90153e58a3d4a2cbac9d">stepSSE()</a>.</p>
 
 </div>
 </div>
@@ -1110,7 +1183,7 @@ template&lt;int blockSize&gt; </div>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="#a63fa8fb82792672dd9b3f2f4ea54aabd">fetchCoeffs()</a>, <a class="el" href="#a715883e2f99db3e45e1f0ef5bc40933c">processBlockStep()</a>, <a class="el" href="#ad4fc3de0332c39fddb1abfba5abb25a8">processBlockStep()</a>, <a class="el" href="#aad7081ca7198fea7c228d2836cb6b66c">processBlockStep()</a>, <a class="el" href="#a59648d79e47566834cb48376fb059bda">setCoeffForBlock()</a>, <a class="el" href="#a2242bf7c429dbf80aafe0386456aff5c">setCoeffForBlock()</a>, <a class="el" href="#a42a664f041bc7557de9785a315a8e20b">setCoeffForBlockQuadBandpass()</a>, <a class="el" href="#abe90fc085cff34b94203c4d9473f33a9">setCoeffPostGK()</a>, <a class="el" href="#a11854923d17eea704bd4d13cf3aa236d">setCoeffPostGK()</a>, <a class="el" href="#a8fc3a39ae49be002675bd47f31b642b5">setCoeffQuadBandpass()</a>, and <a class="el" href="#a7bfd44bc46fb90153e58a3d4a2cbac9d">stepSSE()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="#a63fa8fb82792672dd9b3f2f4ea54aabd">fetchCoeffs()</a>, <a class="el" href="#a715883e2f99db3e45e1f0ef5bc40933c">processBlockStep()</a>, <a class="el" href="#ad4fc3de0332c39fddb1abfba5abb25a8">processBlockStep()</a>, <a class="el" href="#aad7081ca7198fea7c228d2836cb6b66c">processBlockStep()</a>, <a class="el" href="#a59648d79e47566834cb48376fb059bda">setCoeffForBlock()</a>, <a class="el" href="#a2242bf7c429dbf80aafe0386456aff5c">setCoeffForBlock()</a>, <a class="el" href="#adc3b85d7f67f77d679c1bac03df18b5e">setCoeffForBlockGK()</a>, <a class="el" href="#a42a664f041bc7557de9785a315a8e20b">setCoeffForBlockQuadBandpass()</a>, <a class="el" href="#abe90fc085cff34b94203c4d9473f33a9">setCoeffPostGK()</a>, <a class="el" href="#a11854923d17eea704bd4d13cf3aa236d">setCoeffPostGK()</a>, <a class="el" href="#a8fc3a39ae49be002675bd47f31b642b5">setCoeffQuadBandpass()</a>, and <a class="el" href="#a7bfd44bc46fb90153e58a3d4a2cbac9d">stepSSE()</a>.</p>
 
 </div>
 </div>
@@ -1190,7 +1263,7 @@ template&lt;int blockSize&gt; </div>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="#a63fa8fb82792672dd9b3f2f4ea54aabd">fetchCoeffs()</a>, <a class="el" href="#a715883e2f99db3e45e1f0ef5bc40933c">processBlockStep()</a>, <a class="el" href="#ad4fc3de0332c39fddb1abfba5abb25a8">processBlockStep()</a>, <a class="el" href="#aad7081ca7198fea7c228d2836cb6b66c">processBlockStep()</a>, <a class="el" href="#ac19497adc72e61b0dd443a79b3e656e4">retainCoeffForBlock()</a>, <a class="el" href="#a59648d79e47566834cb48376fb059bda">setCoeffForBlock()</a>, <a class="el" href="#a2242bf7c429dbf80aafe0386456aff5c">setCoeffForBlock()</a>, and <a class="el" href="#a42a664f041bc7557de9785a315a8e20b">setCoeffForBlockQuadBandpass()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="#a63fa8fb82792672dd9b3f2f4ea54aabd">fetchCoeffs()</a>, <a class="el" href="#a715883e2f99db3e45e1f0ef5bc40933c">processBlockStep()</a>, <a class="el" href="#ad4fc3de0332c39fddb1abfba5abb25a8">processBlockStep()</a>, <a class="el" href="#aad7081ca7198fea7c228d2836cb6b66c">processBlockStep()</a>, <a class="el" href="#ac19497adc72e61b0dd443a79b3e656e4">retainCoeffForBlock()</a>, <a class="el" href="#a59648d79e47566834cb48376fb059bda">setCoeffForBlock()</a>, <a class="el" href="#a2242bf7c429dbf80aafe0386456aff5c">setCoeffForBlock()</a>, <a class="el" href="#adc3b85d7f67f77d679c1bac03df18b5e">setCoeffForBlockGK()</a>, and <a class="el" href="#a42a664f041bc7557de9785a315a8e20b">setCoeffForBlockQuadBandpass()</a>.</p>
 
 </div>
 </div>
@@ -1206,7 +1279,7 @@ template&lt;int blockSize&gt; </div>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="#a63fa8fb82792672dd9b3f2f4ea54aabd">fetchCoeffs()</a>, <a class="el" href="#a715883e2f99db3e45e1f0ef5bc40933c">processBlockStep()</a>, <a class="el" href="#ad4fc3de0332c39fddb1abfba5abb25a8">processBlockStep()</a>, <a class="el" href="#aad7081ca7198fea7c228d2836cb6b66c">processBlockStep()</a>, <a class="el" href="#ac19497adc72e61b0dd443a79b3e656e4">retainCoeffForBlock()</a>, <a class="el" href="#a59648d79e47566834cb48376fb059bda">setCoeffForBlock()</a>, <a class="el" href="#a2242bf7c429dbf80aafe0386456aff5c">setCoeffForBlock()</a>, and <a class="el" href="#a42a664f041bc7557de9785a315a8e20b">setCoeffForBlockQuadBandpass()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="#a63fa8fb82792672dd9b3f2f4ea54aabd">fetchCoeffs()</a>, <a class="el" href="#a715883e2f99db3e45e1f0ef5bc40933c">processBlockStep()</a>, <a class="el" href="#ad4fc3de0332c39fddb1abfba5abb25a8">processBlockStep()</a>, <a class="el" href="#aad7081ca7198fea7c228d2836cb6b66c">processBlockStep()</a>, <a class="el" href="#ac19497adc72e61b0dd443a79b3e656e4">retainCoeffForBlock()</a>, <a class="el" href="#a59648d79e47566834cb48376fb059bda">setCoeffForBlock()</a>, <a class="el" href="#a2242bf7c429dbf80aafe0386456aff5c">setCoeffForBlock()</a>, <a class="el" href="#adc3b85d7f67f77d679c1bac03df18b5e">setCoeffForBlockGK()</a>, and <a class="el" href="#a42a664f041bc7557de9785a315a8e20b">setCoeffForBlockQuadBandpass()</a>.</p>
 
 </div>
 </div>
@@ -1222,7 +1295,7 @@ template&lt;int blockSize&gt; </div>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="#a63fa8fb82792672dd9b3f2f4ea54aabd">fetchCoeffs()</a>, <a class="el" href="#a715883e2f99db3e45e1f0ef5bc40933c">processBlockStep()</a>, <a class="el" href="#ad4fc3de0332c39fddb1abfba5abb25a8">processBlockStep()</a>, <a class="el" href="#aad7081ca7198fea7c228d2836cb6b66c">processBlockStep()</a>, <a class="el" href="#ac19497adc72e61b0dd443a79b3e656e4">retainCoeffForBlock()</a>, <a class="el" href="#a59648d79e47566834cb48376fb059bda">setCoeffForBlock()</a>, <a class="el" href="#a2242bf7c429dbf80aafe0386456aff5c">setCoeffForBlock()</a>, and <a class="el" href="#a42a664f041bc7557de9785a315a8e20b">setCoeffForBlockQuadBandpass()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="#a63fa8fb82792672dd9b3f2f4ea54aabd">fetchCoeffs()</a>, <a class="el" href="#a715883e2f99db3e45e1f0ef5bc40933c">processBlockStep()</a>, <a class="el" href="#ad4fc3de0332c39fddb1abfba5abb25a8">processBlockStep()</a>, <a class="el" href="#aad7081ca7198fea7c228d2836cb6b66c">processBlockStep()</a>, <a class="el" href="#ac19497adc72e61b0dd443a79b3e656e4">retainCoeffForBlock()</a>, <a class="el" href="#a59648d79e47566834cb48376fb059bda">setCoeffForBlock()</a>, <a class="el" href="#a2242bf7c429dbf80aafe0386456aff5c">setCoeffForBlock()</a>, <a class="el" href="#adc3b85d7f67f77d679c1bac03df18b5e">setCoeffForBlockGK()</a>, and <a class="el" href="#a42a664f041bc7557de9785a315a8e20b">setCoeffForBlockQuadBandpass()</a>.</p>
 
 </div>
 </div>
@@ -1238,7 +1311,7 @@ template&lt;int blockSize&gt; </div>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="#a715883e2f99db3e45e1f0ef5bc40933c">processBlockStep()</a>, <a class="el" href="#ad4fc3de0332c39fddb1abfba5abb25a8">processBlockStep()</a>, <a class="el" href="#aad7081ca7198fea7c228d2836cb6b66c">processBlockStep()</a>, <a class="el" href="#ac19497adc72e61b0dd443a79b3e656e4">retainCoeffForBlock()</a>, <a class="el" href="#a59648d79e47566834cb48376fb059bda">setCoeffForBlock()</a>, <a class="el" href="#a2242bf7c429dbf80aafe0386456aff5c">setCoeffForBlock()</a>, and <a class="el" href="#a42a664f041bc7557de9785a315a8e20b">setCoeffForBlockQuadBandpass()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="#a715883e2f99db3e45e1f0ef5bc40933c">processBlockStep()</a>, <a class="el" href="#ad4fc3de0332c39fddb1abfba5abb25a8">processBlockStep()</a>, <a class="el" href="#aad7081ca7198fea7c228d2836cb6b66c">processBlockStep()</a>, <a class="el" href="#ac19497adc72e61b0dd443a79b3e656e4">retainCoeffForBlock()</a>, <a class="el" href="#a59648d79e47566834cb48376fb059bda">setCoeffForBlock()</a>, <a class="el" href="#a2242bf7c429dbf80aafe0386456aff5c">setCoeffForBlock()</a>, <a class="el" href="#adc3b85d7f67f77d679c1bac03df18b5e">setCoeffForBlockGK()</a>, and <a class="el" href="#a42a664f041bc7557de9785a315a8e20b">setCoeffForBlockQuadBandpass()</a>.</p>
 
 </div>
 </div>
@@ -1254,7 +1327,7 @@ template&lt;int blockSize&gt; </div>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="#a715883e2f99db3e45e1f0ef5bc40933c">processBlockStep()</a>, <a class="el" href="#ad4fc3de0332c39fddb1abfba5abb25a8">processBlockStep()</a>, <a class="el" href="#aad7081ca7198fea7c228d2836cb6b66c">processBlockStep()</a>, <a class="el" href="#ac19497adc72e61b0dd443a79b3e656e4">retainCoeffForBlock()</a>, <a class="el" href="#a59648d79e47566834cb48376fb059bda">setCoeffForBlock()</a>, <a class="el" href="#a2242bf7c429dbf80aafe0386456aff5c">setCoeffForBlock()</a>, and <a class="el" href="#a42a664f041bc7557de9785a315a8e20b">setCoeffForBlockQuadBandpass()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="#a715883e2f99db3e45e1f0ef5bc40933c">processBlockStep()</a>, <a class="el" href="#ad4fc3de0332c39fddb1abfba5abb25a8">processBlockStep()</a>, <a class="el" href="#aad7081ca7198fea7c228d2836cb6b66c">processBlockStep()</a>, <a class="el" href="#ac19497adc72e61b0dd443a79b3e656e4">retainCoeffForBlock()</a>, <a class="el" href="#a59648d79e47566834cb48376fb059bda">setCoeffForBlock()</a>, <a class="el" href="#a2242bf7c429dbf80aafe0386456aff5c">setCoeffForBlock()</a>, <a class="el" href="#adc3b85d7f67f77d679c1bac03df18b5e">setCoeffForBlockGK()</a>, and <a class="el" href="#a42a664f041bc7557de9785a315a8e20b">setCoeffForBlockQuadBandpass()</a>.</p>
 
 </div>
 </div>
@@ -1270,7 +1343,7 @@ template&lt;int blockSize&gt; </div>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="#a715883e2f99db3e45e1f0ef5bc40933c">processBlockStep()</a>, <a class="el" href="#ad4fc3de0332c39fddb1abfba5abb25a8">processBlockStep()</a>, <a class="el" href="#aad7081ca7198fea7c228d2836cb6b66c">processBlockStep()</a>, <a class="el" href="#ac19497adc72e61b0dd443a79b3e656e4">retainCoeffForBlock()</a>, <a class="el" href="#a59648d79e47566834cb48376fb059bda">setCoeffForBlock()</a>, <a class="el" href="#a2242bf7c429dbf80aafe0386456aff5c">setCoeffForBlock()</a>, and <a class="el" href="#a42a664f041bc7557de9785a315a8e20b">setCoeffForBlockQuadBandpass()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="#a715883e2f99db3e45e1f0ef5bc40933c">processBlockStep()</a>, <a class="el" href="#ad4fc3de0332c39fddb1abfba5abb25a8">processBlockStep()</a>, <a class="el" href="#aad7081ca7198fea7c228d2836cb6b66c">processBlockStep()</a>, <a class="el" href="#ac19497adc72e61b0dd443a79b3e656e4">retainCoeffForBlock()</a>, <a class="el" href="#a59648d79e47566834cb48376fb059bda">setCoeffForBlock()</a>, <a class="el" href="#a2242bf7c429dbf80aafe0386456aff5c">setCoeffForBlock()</a>, <a class="el" href="#adc3b85d7f67f77d679c1bac03df18b5e">setCoeffForBlockGK()</a>, and <a class="el" href="#a42a664f041bc7557de9785a315a8e20b">setCoeffForBlockQuadBandpass()</a>.</p>
 
 </div>
 </div>
@@ -1286,7 +1359,7 @@ template&lt;int blockSize&gt; </div>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="#a59648d79e47566834cb48376fb059bda">setCoeffForBlock()</a>, <a class="el" href="#a2242bf7c429dbf80aafe0386456aff5c">setCoeffForBlock()</a>, and <a class="el" href="#a42a664f041bc7557de9785a315a8e20b">setCoeffForBlockQuadBandpass()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="#a59648d79e47566834cb48376fb059bda">setCoeffForBlock()</a>, <a class="el" href="#a2242bf7c429dbf80aafe0386456aff5c">setCoeffForBlock()</a>, <a class="el" href="#adc3b85d7f67f77d679c1bac03df18b5e">setCoeffForBlockGK()</a>, and <a class="el" href="#a42a664f041bc7557de9785a315a8e20b">setCoeffForBlockQuadBandpass()</a>.</p>
 
 </div>
 </div>
