@@ -127,7 +127,7 @@ var searchData=
   ['initializeprocessors_124',['initializeProcessors',['../structscxt_1_1voice_1_1Voice.html#a00362513949c830014ef34e1eb207412',1,'scxt::voice::Voice']]],
   ['initiallfophase_125',['initialLFOPhase',['../structscxt_1_1modulation_1_1shared_1_1HasModulators.html#a7f0e039353d801caebb62f8edb29a951',1,'scxt::modulation::shared::HasModulators']]],
   ['initiategd_126',['initiateGD',['../structscxt_1_1voice_1_1PreviewVoice_1_1Details.html#a1b19b73b565c67041f1379b29f4c4209',1,'scxt::voice::PreviewVoice::Details']]],
-  ['initiateglide_127',['initiateGlide',['../structscxt_1_1voice_1_1Voice.html#a807a6d9b51b8ad352e2591e82dfa2bdc',1,'scxt::voice::Voice']]],
+  ['initiateglide_127',['initiateGlide',['../structscxt_1_1voice_1_1Voice.html#a11ab6a725f8d458b29ad0977701acd50',1,'scxt::voice::Voice']]],
   ['initiatemidizoneaction_128',['initiateMidiZoneAction',['../structscxt_1_1ui_1_1app_1_1edit__screen_1_1MappingZoneHeader.html#ac335c83284821b96afcdabb12dbfd391',1,'scxt::ui::app::edit_screen::MappingZoneHeader']]],
   ['initiatemidizoneaction_5ft_129',['initiateMidiZoneAction_t',['../namespacescxt_1_1messaging_1_1client.html#a7abacde4080bef25986a267341abaf9e',1,'scxt::messaging::client']]],
   ['initiatevoice_130',['initiateVoice',['../structscxt_1_1engine_1_1Engine.html#ac1e6ca1c2d67b1f62347d6ab9b0a52eb',1,'scxt::engine::Engine']]],

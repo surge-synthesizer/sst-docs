@@ -123,6 +123,7 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:ad09f787c26af7097177d25afa975f56a" id="r_ad09f787c26af7097177d25afa975f56a"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ad09f787c26af7097177d25afa975f56a">MidikeyRetuner</a> ()</td></tr>
 <tr class="memitem:a9e12c406d3b6e44aab01a44c6ef919dd" id="r_a9e12c406d3b6e44aab01a44c6ef919dd"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a9e12c406d3b6e44aab01a44c6ef919dd">~MidikeyRetuner</a> ()</td></tr>
 <tr class="memitem:a7b398bdf227611585fc8219d7582dc1c" id="r_a7b398bdf227611585fc8219d7582dc1c"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a7b398bdf227611585fc8219d7582dc1c">setTuningMode</a> (<a class="el" href="#a63674c70cc3037c6ac5a8b4ec8424278">TuningMode</a>)</td></tr>
+<tr class="memitem:ad28f5ad7443a2b2c89b46689e2033416" id="r_ad28f5ad7443a2b2c89b46689e2033416"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ad28f5ad7443a2b2c89b46689e2033416">setResolveZonesByKey</a> (bool b)</td></tr>
 <tr class="memitem:a611c4c7e53f4dcc1402384bada9b6efa" id="r_a611c4c7e53f4dcc1402384bada9b6efa"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a611c4c7e53f4dcc1402384bada9b6efa">setSCLKBMTable</a> (const <a class="el" href="structscxt_1_1tuning_1_1MidikeyRetuner_1_1RetuneTable.html">RetuneTable</a> &amp;)</td></tr>
 <tr class="memitem:aa5f46d635138d3595de35d9daab61b34" id="r_aa5f46d635138d3595de35d9daab61b34"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aa5f46d635138d3595de35d9daab61b34">clearSCLKBM</a> ()</td></tr>
 <tr class="memitem:ab2f350f9a6aa76df88652deeffb1140e" id="r_ab2f350f9a6aa76df88652deeffb1140e"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ab2f350f9a6aa76df88652deeffb1140e">hasSCLKBM</a> () const</td></tr>
@@ -136,6 +137,7 @@ Public Member Functions</h2></td></tr>
 <tr class="heading"><td colspan="2"><h2 id="header-pub-attribs" class="groupheader"><a id="pub-attribs" name="pub-attribs"></a>
 Public Attributes</h2></td></tr>
 <tr class="memitem:acf393807c60c6b869975dd12366d3225" id="r_acf393807c60c6b869975dd12366d3225"><td class="memItemLeft" align="right" valign="top">enum <a class="el" href="#a63674c70cc3037c6ac5a8b4ec8424278">scxt::tuning::MidikeyRetuner::TuningMode</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#acf393807c60c6b869975dd12366d3225">TWELVE_TET</a></td></tr>
+<tr class="memitem:ac72081f6bb2160326828c29ae35ec8bb" id="r_ac72081f6bb2160326828c29ae35ec8bb"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac72081f6bb2160326828c29ae35ec8bb">resolveZonesByKey</a> {false}</td></tr>
 </table>
 <a name="doc-enum-members" id="doc-enum-members"></a><h2 id="header-doc-enum-members" class="groupheader">Member Enumeration Documentation</h2>
 <a id="a63674c70cc3037c6ac5a8b4ec8424278" name="a63674c70cc3037c6ac5a8b4ec8424278"></a>
@@ -209,6 +211,25 @@ Public Attributes</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
+
+</div>
+</div>
+<a id="ad28f5ad7443a2b2c89b46689e2033416" name="ad28f5ad7443a2b2c89b46689e2033416"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad28f5ad7443a2b2c89b46689e2033416">&#9670;&#160;</a></span>setResolveZonesByKey()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void setResolveZonesByKey </td>
+          <td>(</td>
+          <td class="paramtype">bool</td>          <td class="paramname"><span class="paramname"><em>b</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="reference">References <a class="el" href="#ac72081f6bb2160326828c29ae35ec8bb">resolveZonesByKey</a>.</p>
 
 </div>
 </div>
@@ -357,7 +378,7 @@ Public Attributes</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">References <a class="el" href="#a72ff75fab3440c0a2f3e609810cedd51">offsetKeyBy()</a>.</p>
+<p class="reference">References <a class="el" href="#a72ff75fab3440c0a2f3e609810cedd51">offsetKeyBy()</a>, and <a class="el" href="#ac72081f6bb2160326828c29ae35ec8bb">resolveZonesByKey</a>.</p>
 
 </div>
 </div>
@@ -446,6 +467,22 @@ Public Attributes</h2></td></tr>
 </div><div class="memdoc">
 
 <p class="reference">Referenced by <a class="el" href="#aa5e3fc2fb167769b0e1c63bcac1d5026">getRepetitionInterval()</a>, <a class="el" href="render-zone_8cpp.html#a3c04138a5bfe5d72780bb7e82a18e627">main()</a>, <a class="el" href="#a72ff75fab3440c0a2f3e609810cedd51">offsetKeyBy()</a>, and <a class="el" href="structscxt_1_1engine_1_1Engine.html#a7113afc11c2bfdae54e7720b21477243">Engine::resetTuningFromRuntimeConfig()</a>.</p>
+
+</div>
+</div>
+<a id="ac72081f6bb2160326828c29ae35ec8bb" name="ac72081f6bb2160326828c29ae35ec8bb"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac72081f6bb2160326828c29ae35ec8bb">&#9670;&#160;</a></span>resolveZonesByKey</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool resolveZonesByKey {false}</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="reference">Referenced by <a class="el" href="#a7e72f60395d6dbce389ce1e5633aa005">remapKeyTo()</a>, and <a class="el" href="#ad28f5ad7443a2b2c89b46689e2033416">setResolveZonesByKey()</a>.</p>
 
 </div>
 </div>
