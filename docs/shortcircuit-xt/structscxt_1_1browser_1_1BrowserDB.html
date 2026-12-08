@@ -110,12 +110,14 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:a2afc05fad183c5636fe4cffdbbe87082" id="r_a2afc05fad183c5636fe4cffdbbe87082"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a2afc05fad183c5636fe4cffdbbe87082">~BrowserDB</a> ()</td></tr>
 <tr class="memitem:aec866111e323071d6e69c5e43db68e75" id="r_aec866111e323071d6e69c5e43db68e75"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aec866111e323071d6e69c5e43db68e75">writeDebugMessage</a> (const std::string &amp;)</td></tr>
 <tr class="memitem:a8dde26db4bd445d54a7aa5cb2b1b16ab" id="r_a8dde26db4bd445d54a7aa5cb2b1b16ab"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a8dde26db4bd445d54a7aa5cb2b1b16ab">addRemoveBrowserLocation</a> (const fs::path &amp;, bool index, bool add)</td></tr>
+<tr class="memitem:a7ab2753c4446421f833332b0a928fc03" id="r_a7ab2753c4446421f833332b0a928fc03"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a7ab2753c4446421f833332b0a928fc03">reorderBrowserLocations</a> (const std::vector&lt; fs::path &gt; &amp;)</td></tr>
 <tr class="memitem:aa8a7f7fea77087412d9c8522cd382601" id="r_aa8a7f7fea77087412d9c8522cd382601"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aa8a7f7fea77087412d9c8522cd382601">reindexLocation</a> (const fs::path &amp;)</td></tr>
 <tr class="memitem:a80d8582f6cd99f2f626f52ba76a99fe7" id="r_a80d8582f6cd99f2f626f52ba76a99fe7"><td class="memTemplParams" colspan="2">template&lt;typename T&gt; </td></tr>
 <tr class="memitem:a80d8582f6cd99f2f626f52ba76a99fe7 template"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a80d8582f6cd99f2f626f52ba76a99fe7">addClientToSerialCallback</a> (const T &amp;)</td></tr>
 <tr class="memitem:a19a143153aec6a614f6a300d45129061" id="r_a19a143153aec6a614f6a300d45129061"><td class="memItemLeft" align="right" valign="top">std::vector&lt; std::pair&lt; fs::path, bool &gt; &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a19a143153aec6a614f6a300d45129061">getBrowserLocations</a> ()</td></tr>
 <tr class="memitem:a2562f2aa425bd8d657ee1a42ce557d8f" id="r_a2562f2aa425bd8d657ee1a42ce557d8f"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a2562f2aa425bd8d657ee1a42ce557d8f">numberOfJobsOutstanding</a> () const</td></tr>
 <tr class="memitem:a4dcf028d138751f68edd2fee9197982a" id="r_a4dcf028d138751f68edd2fee9197982a"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a4dcf028d138751f68edd2fee9197982a">waitForJobsOutstandingComplete</a> (int maxWaitInMS) const</td></tr>
+<tr class="memitem:abb64cac513f6c3b88747ca926ab81af0" id="r_abb64cac513f6c3b88747ca926ab81af0"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#abb64cac513f6c3b88747ca926ab81af0">waitUntilIdle</a> ()</td></tr>
 <tr class="memitem:a228901cc1b0f189f6dad736f4e4c0d91" id="r_a228901cc1b0f189f6dad736f4e4c0d91"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a228901cc1b0f189f6dad736f4e4c0d91">scanToUpdateSamples</a> ()</td></tr>
 </table>
 <a name="doc-constructors" id="doc-constructors"></a><h2 id="header-doc-constructors" class="groupheader">Constructor &amp; Destructor Documentation</h2>
@@ -195,6 +197,23 @@ Public Member Functions</h2></td></tr>
           <td class="paramkey"></td>
           <td></td>
           <td class="paramtype">bool</td>          <td class="paramname"><span class="paramname"><em>add</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a7ab2753c4446421f833332b0a928fc03" name="a7ab2753c4446421f833332b0a928fc03"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7ab2753c4446421f833332b0a928fc03">&#9670;&#160;</a></span>reorderBrowserLocations()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void reorderBrowserLocations </td>
+          <td>(</td>
+          <td class="paramtype">const std::vector&lt; fs::path &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>order</em></span></td><td>)</td>
+          <td></td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -291,6 +310,23 @@ template&lt;typename T&gt; </div>
 </div><div class="memdoc">
 
 <p class="reference">References <a class="el" href="#a2562f2aa425bd8d657ee1a42ce557d8f">numberOfJobsOutstanding()</a>.</p>
+
+</div>
+</div>
+<a id="abb64cac513f6c3b88747ca926ab81af0" name="abb64cac513f6c3b88747ca926ab81af0"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#abb64cac513f6c3b88747ca926ab81af0">&#9670;&#160;</a></span>waitUntilIdle()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void waitUntilIdle </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
 
 </div>
 </div>

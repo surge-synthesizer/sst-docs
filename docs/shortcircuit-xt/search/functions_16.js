@@ -2,7 +2,7 @@ var searchData=
 [
   ['waitforjobsoutstandingcomplete_0',['waitForJobsOutstandingComplete',['../structscxt_1_1browser_1_1BrowserDB.html#a4dcf028d138751f68edd2fee9197982a',1,'scxt::browser::BrowserDB']]],
   ['waitforstoppedenginework_1',['waitForStoppedEngineWork',['../structscxt_1_1engine_1_1Engine.html#a38e5ab4a458ed46586753e9f3bf578cd',1,'scxt::engine::Engine']]],
-  ['waituntilidle_2',['waitUntilIdle',['../structscxt_1_1browser_1_1WriterWorker.html#abb64cac513f6c3b88747ca926ab81af0',1,'scxt::browser::WriterWorker']]],
+  ['waituntilidle_2',['waitUntilIdle',['../structscxt_1_1browser_1_1BrowserDB.html#abb64cac513f6c3b88747ca926ab81af0',1,'scxt::browser::BrowserDB::waitUntilIdle()'],['../structscxt_1_1browser_1_1WriterWorker.html#abb64cac513f6c3b88747ca926ab81af0',1,'scxt::browser::WriterWorker::waitUntilIdle()']]],
   ['wakeserialization_3',['wakeSerialization',['../structscxt_1_1messaging_1_1MessageController.html#af2c09f55935a199ff08e86455e550a85',1,'scxt::messaging::MessageController']]],
   ['warmup_4',['warmup',['../structscxt_1_1engine_1_1Group.html#a101bbfc4b8397b53f3b2709c529c8e56',1,'scxt::engine::Group::warmup()'],['../structscxt_1_1modulation_1_1GroupMatrix.html#aabc730702a0b46406c0e57646802c917',1,'scxt::modulation::GroupMatrix::warmup()'],['../structscxt_1_1voice_1_1modulation_1_1Matrix.html#aabc730702a0b46406c0e57646802c917',1,'scxt::voice::modulation::Matrix::warmup()']]],
   ['warmupallprocessors_5',['warmUpAllProcessors',['../namespacescxt_1_1dsp_1_1processor.html#ae77fdbda6bac4c14ffc9c628321cde2a',1,'scxt::dsp::processor']]],

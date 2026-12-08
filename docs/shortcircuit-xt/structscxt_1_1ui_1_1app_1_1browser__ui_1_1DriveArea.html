@@ -124,6 +124,15 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:a81fb73eeaa9203a7522e3a33d44b5e8a" id="r_a81fb73eeaa9203a7522e3a33d44b5e8a"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a81fb73eeaa9203a7522e3a33d44b5e8a">DriveArea</a> (<a class="el" href="structscxt_1_1ui_1_1app_1_1browser__ui_1_1BrowserPane.html">BrowserPane</a> *b, <a class="el" href="structscxt_1_1ui_1_1app_1_1SCXTEditor.html">SCXTEditor</a> *e)</td></tr>
 <tr class="memitem:a58a7e8baa27c0618652f17e3c17e4284" id="r_a58a7e8baa27c0618652f17e3c17e4284"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a58a7e8baa27c0618652f17e3c17e4284">setFilterMode</a> (int m)</td></tr>
 <tr class="memitem:aa6096f32175bc17b7f0e303e0d2c3c26" id="r_aa6096f32175bc17b7f0e303e0d2c3c26"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aa6096f32175bc17b7f0e303e0d2c3c26">refreshRows</a> ()</td></tr>
+<tr class="memitem:a59d116c8865fd94a66ca57c8d8fa72ac" id="r_a59d116c8865fd94a66ca57c8d8fa72ac"><td class="memItemLeft" align="right" valign="top">std::pair&lt; uint32_t, uint32_t &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a59d116c8865fd94a66ca57c8d8fa72ac">favoriteRows</a> () const</td></tr>
+<tr class="memitem:a0820b802e09896544ac157fa3201c485" id="r_a0820b802e09896544ac157fa3201c485"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a0820b802e09896544ac157fa3201c485">updateDragSlot</a> (juce::Point&lt; int &gt; pos)</td></tr>
+<tr class="memitem:a1244d6474600b55a6aa52383ff126819" id="r_a1244d6474600b55a6aa52383ff126819"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a1244d6474600b55a6aa52383ff126819">dropFavorite</a> (uint32_t fromRow)</td></tr>
+<tr class="memitem:a9086f21dd031681b1dffd1a903e3b740" id="r_a9086f21dd031681b1dffd1a903e3b740"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a9086f21dd031681b1dffd1a903e3b740">paintOverChildren</a> (juce::Graphics &amp;g) override</td></tr>
+<tr class="memitem:a757cdbaa9b11d3f65720bd4b9ff67c2b" id="r_a757cdbaa9b11d3f65720bd4b9ff67c2b"><td class="memItemLeft" align="right" valign="top"><a class="el" href="structscxt_1_1ui_1_1app_1_1browser__ui_1_1DriveArea_1_1DriveAreaRow.html">DriveAreaRow</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a757cdbaa9b11d3f65720bd4b9ff67c2b">favoriteRowFrom</a> (const SourceDetails &amp;sd) const</td></tr>
+<tr class="memitem:a023a97a61b7d174c91a5986dc595d9f4" id="r_a023a97a61b7d174c91a5986dc595d9f4"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a023a97a61b7d174c91a5986dc595d9f4">isInterestedInDragSource</a> (const SourceDetails &amp;sd) override</td></tr>
+<tr class="memitem:a7b6bcef77fe102c31144e332cfa350e1" id="r_a7b6bcef77fe102c31144e332cfa350e1"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a7b6bcef77fe102c31144e332cfa350e1">itemDragMove</a> (const SourceDetails &amp;sd) override</td></tr>
+<tr class="memitem:ae24de52850b34c5e827613aeca40075b" id="r_ae24de52850b34c5e827613aeca40075b"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae24de52850b34c5e827613aeca40075b">itemDragExit</a> (const SourceDetails &amp;) override</td></tr>
+<tr class="memitem:abe163212e042d80a552a5bc1a39abbce" id="r_abe163212e042d80a552a5bc1a39abbce"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#abe163212e042d80a552a5bc1a39abbce">itemDropped</a> (const SourceDetails &amp;sd) override</td></tr>
 <tr class="memitem:a6fb3ef5ec5e86e76be982ea1c493fbc9" id="r_a6fb3ef5ec5e86e76be982ea1c493fbc9"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a6fb3ef5ec5e86e76be982ea1c493fbc9">~DriveArea</a> ()</td></tr>
 <tr class="memitem:a4f2c219a2cbbd6b61e7c41564dac6169" id="r_a4f2c219a2cbbd6b61e7c41564dac6169"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a4f2c219a2cbbd6b61e7c41564dac6169">paint</a> (juce::Graphics &amp;g) override</td></tr>
 <tr class="memitem:a31cc081b3c77bc8855de79094fc1da42" id="r_a31cc081b3c77bc8855de79094fc1da42"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a31cc081b3c77bc8855de79094fc1da42">resized</a> () override</td></tr>
@@ -153,6 +162,7 @@ Public Attributes</h2></td></tr>
 <tr class="memitem:ac89468b272052c624c39591e7a79a97b" id="r_ac89468b272052c624c39591e7a79a97b"><td class="memItemLeft" align="right" valign="top">std::unique_ptr&lt; sst::jucegui::components::ListView &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac89468b272052c624c39591e7a79a97b">listView</a></td></tr>
 <tr class="memitem:a20054ba02a502a9e7adb676354aff1e5" id="r_a20054ba02a502a9e7adb676354aff1e5"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a20054ba02a502a9e7adb676354aff1e5">filterMode</a> {0}</td></tr>
 <tr class="memitem:a5cb245d72243d2b6b573a5ddd3611955" id="r_a5cb245d72243d2b6b573a5ddd3611955"><td class="memItemLeft" align="right" valign="top">std::vector&lt; size_t &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a5cb245d72243d2b6b573a5ddd3611955">visibleRoots</a></td></tr>
+<tr class="memitem:a833a7329a4132251b79d4bdd50bd06d4" id="r_a833a7329a4132251b79d4bdd50bd06d4"><td class="memItemLeft" align="right" valign="top">std::optional&lt; uint32_t &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a833a7329a4132251b79d4bdd50bd06d4">dragSlot</a></td></tr>
 <tr class="inherit_header pub_attribs_structscxt_1_1ui_1_1app_1_1HasEditor"><td colspan="2" onclick="javascript:dynsection.toggleInherit('pub_attribs_structscxt_1_1ui_1_1app_1_1HasEditor')"><span class="dynarrow"><span class="arrowhead closed"></span></span>Public Attributes inherited from <a class="el" href="structscxt_1_1ui_1_1app_1_1HasEditor.html">HasEditor</a></td></tr>
 <tr class="memitem:a7a92928a81039469a2ce959b39d89d2b inherit pub_attribs_structscxt_1_1ui_1_1app_1_1HasEditor" id="r_a7a92928a81039469a2ce959b39d89d2b"><td class="memItemLeft" align="right" valign="top"><a class="el" href="structscxt_1_1ui_1_1app_1_1SCXTEditor.html">SCXTEditor</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structscxt_1_1ui_1_1app_1_1HasEditor.html#a7a92928a81039469a2ce959b39d89d2b">editor</a> {nullptr}</td></tr>
 </table>
@@ -234,9 +244,230 @@ Public Attributes</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">References <a class="el" href="#aacc5f9ac436b0d2551b610780dab6918">browserPane</a>, <a class="el" href="#a20054ba02a502a9e7adb676354aff1e5">filterMode</a>, <a class="el" href="#ac89468b272052c624c39591e7a79a97b">listView</a>, <a class="el" href="#aa6096f32175bc17b7f0e303e0d2c3c26">refreshRows()</a>, and <a class="el" href="#a5cb245d72243d2b6b573a5ddd3611955">visibleRoots</a>.</p>
+<p class="reference">References <a class="el" href="#aacc5f9ac436b0d2551b610780dab6918">browserPane</a>, <a class="el" href="#a833a7329a4132251b79d4bdd50bd06d4">dragSlot</a>, <a class="el" href="#a20054ba02a502a9e7adb676354aff1e5">filterMode</a>, <a class="el" href="#ac89468b272052c624c39591e7a79a97b">listView</a>, <a class="el" href="#aa6096f32175bc17b7f0e303e0d2c3c26">refreshRows()</a>, and <a class="el" href="#a5cb245d72243d2b6b573a5ddd3611955">visibleRoots</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="#a81fb73eeaa9203a7522e3a33d44b5e8a">DriveArea()</a>, <a class="el" href="#aa6096f32175bc17b7f0e303e0d2c3c26">refreshRows()</a>, and <a class="el" href="#a58a7e8baa27c0618652f17e3c17e4284">setFilterMode()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="#a81fb73eeaa9203a7522e3a33d44b5e8a">DriveArea()</a>, <a class="el" href="#a1244d6474600b55a6aa52383ff126819">dropFavorite()</a>, <a class="el" href="#aa6096f32175bc17b7f0e303e0d2c3c26">refreshRows()</a>, and <a class="el" href="#a58a7e8baa27c0618652f17e3c17e4284">setFilterMode()</a>.</p>
+
+</div>
+</div>
+<a id="a59d116c8865fd94a66ca57c8d8fa72ac" name="a59d116c8865fd94a66ca57c8d8fa72ac"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a59d116c8865fd94a66ca57c8d8fa72ac">&#9670;&#160;</a></span>favoriteRows()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::pair&lt; uint32_t, uint32_t &gt; favoriteRows </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="reference">References <a class="el" href="#aacc5f9ac436b0d2551b610780dab6918">browserPane</a>, <a class="el" href="structscxt_1_1browser_1_1Browser.html#ae86133b3570377b07d67e67aa9ed8e86a39946cd74c5a09296f76740ad067c460">Browser::FAVORITE</a>, <a class="el" href="#a59d116c8865fd94a66ca57c8d8fa72ac">favoriteRows()</a>, and <a class="el" href="#a5cb245d72243d2b6b573a5ddd3611955">visibleRoots</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="#a1244d6474600b55a6aa52383ff126819">dropFavorite()</a>, <a class="el" href="#a59d116c8865fd94a66ca57c8d8fa72ac">favoriteRows()</a>, and <a class="el" href="#a0820b802e09896544ac157fa3201c485">updateDragSlot()</a>.</p>
+
+</div>
+</div>
+<a id="a0820b802e09896544ac157fa3201c485" name="a0820b802e09896544ac157fa3201c485"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0820b802e09896544ac157fa3201c485">&#9670;&#160;</a></span>updateDragSlot()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void updateDragSlot </td>
+          <td>(</td>
+          <td class="paramtype">juce::Point&lt; int &gt;</td>          <td class="paramname"><span class="paramname"><em>pos</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="reference">References <a class="el" href="#a833a7329a4132251b79d4bdd50bd06d4">dragSlot</a>, <a class="el" href="#a59d116c8865fd94a66ca57c8d8fa72ac">favoriteRows()</a>, <a class="el" href="#ac89468b272052c624c39591e7a79a97b">listView</a>, and <a class="el" href="#a0820b802e09896544ac157fa3201c485">updateDragSlot()</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="#a7b6bcef77fe102c31144e332cfa350e1">itemDragMove()</a>, <a class="el" href="#abe163212e042d80a552a5bc1a39abbce">itemDropped()</a>, and <a class="el" href="#a0820b802e09896544ac157fa3201c485">updateDragSlot()</a>.</p>
+
+</div>
+</div>
+<a id="a1244d6474600b55a6aa52383ff126819" name="a1244d6474600b55a6aa52383ff126819"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1244d6474600b55a6aa52383ff126819">&#9670;&#160;</a></span>dropFavorite()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void dropFavorite </td>
+          <td>(</td>
+          <td class="paramtype">uint32_t</td>          <td class="paramname"><span class="paramname"><em>fromRow</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="reference">References <a class="el" href="#aacc5f9ac436b0d2551b610780dab6918">browserPane</a>, <a class="el" href="#a833a7329a4132251b79d4bdd50bd06d4">dragSlot</a>, <a class="el" href="#a1244d6474600b55a6aa52383ff126819">dropFavorite()</a>, <a class="el" href="#a59d116c8865fd94a66ca57c8d8fa72ac">favoriteRows()</a>, <a class="el" href="#aa6096f32175bc17b7f0e303e0d2c3c26">refreshRows()</a>, <a class="el" href="structscxt_1_1ui_1_1app_1_1HasEditor.html#a3a5c220394e639a91b7a0b5f6006a339">HasEditor::sendToSerialization()</a>, and <a class="el" href="#a5cb245d72243d2b6b573a5ddd3611955">visibleRoots</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="#a1244d6474600b55a6aa52383ff126819">dropFavorite()</a>, and <a class="el" href="#abe163212e042d80a552a5bc1a39abbce">itemDropped()</a>.</p>
+
+</div>
+</div>
+<a id="a9086f21dd031681b1dffd1a903e3b740" name="a9086f21dd031681b1dffd1a903e3b740"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9086f21dd031681b1dffd1a903e3b740">&#9670;&#160;</a></span>paintOverChildren()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void paintOverChildren </td>
+          <td>(</td>
+          <td class="paramtype">juce::Graphics &amp;</td>          <td class="paramname"><span class="paramname"><em>g</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel override">override</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="reference">References <a class="el" href="structscxt_1_1ui_1_1theme_1_1ColorMap.html#a0b96022cb9768c4cfbb8c14eb2a214e6a9df8ba08a5b7f88ebf6977ffad839177">ColorMap::accent_1a</a>, <a class="el" href="#a833a7329a4132251b79d4bdd50bd06d4">dragSlot</a>, <a class="el" href="structscxt_1_1ui_1_1app_1_1HasEditor.html#a7a92928a81039469a2ce959b39d89d2b">HasEditor::editor</a>, <a class="el" href="#ac89468b272052c624c39591e7a79a97b">listView</a>, and <a class="el" href="#a9086f21dd031681b1dffd1a903e3b740">paintOverChildren()</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="#a9086f21dd031681b1dffd1a903e3b740">paintOverChildren()</a>.</p>
+
+</div>
+</div>
+<a id="a757cdbaa9b11d3f65720bd4b9ff67c2b" name="a757cdbaa9b11d3f65720bd4b9ff67c2b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a757cdbaa9b11d3f65720bd4b9ff67c2b">&#9670;&#160;</a></span>favoriteRowFrom()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="structscxt_1_1ui_1_1app_1_1browser__ui_1_1DriveArea_1_1DriveAreaRow.html">DriveAreaRow</a> * favoriteRowFrom </td>
+          <td>(</td>
+          <td class="paramtype">const SourceDetails &amp;</td>          <td class="paramname"><span class="paramname"><em>sd</em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="reference">References <a class="el" href="structscxt_1_1ui_1_1app_1_1browser__ui_1_1DriveArea_1_1DriveAreaRow.html#a1508dd865b0ddfc56c1d61a2d5be545a">DriveArea::DriveAreaRow::driveArea</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="#a023a97a61b7d174c91a5986dc595d9f4">isInterestedInDragSource()</a>, and <a class="el" href="#abe163212e042d80a552a5bc1a39abbce">itemDropped()</a>.</p>
+
+</div>
+</div>
+<a id="a023a97a61b7d174c91a5986dc595d9f4" name="a023a97a61b7d174c91a5986dc595d9f4"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a023a97a61b7d174c91a5986dc595d9f4">&#9670;&#160;</a></span>isInterestedInDragSource()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool isInterestedInDragSource </td>
+          <td>(</td>
+          <td class="paramtype">const SourceDetails &amp;</td>          <td class="paramname"><span class="paramname"><em>sd</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel override">override</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="reference">References <a class="el" href="#a757cdbaa9b11d3f65720bd4b9ff67c2b">favoriteRowFrom()</a>.</p>
+
+</div>
+</div>
+<a id="a7b6bcef77fe102c31144e332cfa350e1" name="a7b6bcef77fe102c31144e332cfa350e1"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7b6bcef77fe102c31144e332cfa350e1">&#9670;&#160;</a></span>itemDragMove()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void itemDragMove </td>
+          <td>(</td>
+          <td class="paramtype">const SourceDetails &amp;</td>          <td class="paramname"><span class="paramname"><em>sd</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel override">override</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="reference">References <a class="el" href="#a0820b802e09896544ac157fa3201c485">updateDragSlot()</a>.</p>
+
+</div>
+</div>
+<a id="ae24de52850b34c5e827613aeca40075b" name="ae24de52850b34c5e827613aeca40075b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae24de52850b34c5e827613aeca40075b">&#9670;&#160;</a></span>itemDragExit()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void itemDragExit </td>
+          <td>(</td>
+          <td class="paramtype">const SourceDetails &amp;</td>          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel override">override</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="reference">References <a class="el" href="#a833a7329a4132251b79d4bdd50bd06d4">dragSlot</a>.</p>
+
+</div>
+</div>
+<a id="abe163212e042d80a552a5bc1a39abbce" name="abe163212e042d80a552a5bc1a39abbce"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#abe163212e042d80a552a5bc1a39abbce">&#9670;&#160;</a></span>itemDropped()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void itemDropped </td>
+          <td>(</td>
+          <td class="paramtype">const SourceDetails &amp;</td>          <td class="paramname"><span class="paramname"><em>sd</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel override">override</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="reference">References <a class="el" href="#a1244d6474600b55a6aa52383ff126819">dropFavorite()</a>, <a class="el" href="#a757cdbaa9b11d3f65720bd4b9ff67c2b">favoriteRowFrom()</a>, and <a class="el" href="#a0820b802e09896544ac157fa3201c485">updateDragSlot()</a>.</p>
 
 </div>
 </div>
@@ -374,7 +605,7 @@ Public Attributes</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="#a81fb73eeaa9203a7522e3a33d44b5e8a">DriveArea()</a>, <a class="el" href="structscxt_1_1ui_1_1app_1_1browser__ui_1_1DriveArea_1_1DriveAreaRow.html#a7573082fd3086ba3775b602db61290bb">DriveArea::DriveAreaRow::mouseDown()</a>, <a class="el" href="#a4f2c219a2cbbd6b61e7c41564dac6169">paint()</a>, and <a class="el" href="#aa6096f32175bc17b7f0e303e0d2c3c26">refreshRows()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="#a81fb73eeaa9203a7522e3a33d44b5e8a">DriveArea()</a>, <a class="el" href="#a1244d6474600b55a6aa52383ff126819">dropFavorite()</a>, <a class="el" href="#a59d116c8865fd94a66ca57c8d8fa72ac">favoriteRows()</a>, <a class="el" href="structscxt_1_1ui_1_1app_1_1browser__ui_1_1DriveArea_1_1DriveAreaRow.html#a7573082fd3086ba3775b602db61290bb">DriveArea::DriveAreaRow::mouseDown()</a>, <a class="el" href="#a4f2c219a2cbbd6b61e7c41564dac6169">paint()</a>, and <a class="el" href="#aa6096f32175bc17b7f0e303e0d2c3c26">refreshRows()</a>.</p>
 
 </div>
 </div>
@@ -390,7 +621,7 @@ Public Attributes</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="#a81fb73eeaa9203a7522e3a33d44b5e8a">DriveArea()</a>, <a class="el" href="#aa6096f32175bc17b7f0e303e0d2c3c26">refreshRows()</a>, and <a class="el" href="#a31cc081b3c77bc8855de79094fc1da42">resized()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="#a81fb73eeaa9203a7522e3a33d44b5e8a">DriveArea()</a>, <a class="el" href="#a9086f21dd031681b1dffd1a903e3b740">paintOverChildren()</a>, <a class="el" href="#aa6096f32175bc17b7f0e303e0d2c3c26">refreshRows()</a>, <a class="el" href="#a31cc081b3c77bc8855de79094fc1da42">resized()</a>, and <a class="el" href="#a0820b802e09896544ac157fa3201c485">updateDragSlot()</a>.</p>
 
 </div>
 </div>
@@ -422,7 +653,23 @@ Public Attributes</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="#a8a3fb1b220155a56188545da65b83853">assignComponentToRow()</a>, <a class="el" href="#a81fb73eeaa9203a7522e3a33d44b5e8a">DriveArea()</a>, and <a class="el" href="#aa6096f32175bc17b7f0e303e0d2c3c26">refreshRows()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="#a8a3fb1b220155a56188545da65b83853">assignComponentToRow()</a>, <a class="el" href="#a81fb73eeaa9203a7522e3a33d44b5e8a">DriveArea()</a>, <a class="el" href="#a1244d6474600b55a6aa52383ff126819">dropFavorite()</a>, <a class="el" href="#a59d116c8865fd94a66ca57c8d8fa72ac">favoriteRows()</a>, and <a class="el" href="#aa6096f32175bc17b7f0e303e0d2c3c26">refreshRows()</a>.</p>
+
+</div>
+</div>
+<a id="a833a7329a4132251b79d4bdd50bd06d4" name="a833a7329a4132251b79d4bdd50bd06d4"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a833a7329a4132251b79d4bdd50bd06d4">&#9670;&#160;</a></span>dragSlot</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::optional&lt;uint32_t&gt; dragSlot</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="reference">Referenced by <a class="el" href="#a1244d6474600b55a6aa52383ff126819">dropFavorite()</a>, <a class="el" href="#ae24de52850b34c5e827613aeca40075b">itemDragExit()</a>, <a class="el" href="#a9086f21dd031681b1dffd1a903e3b740">paintOverChildren()</a>, <a class="el" href="#aa6096f32175bc17b7f0e303e0d2c3c26">refreshRows()</a>, and <a class="el" href="#a0820b802e09896544ac157fa3201c485">updateDragSlot()</a>.</p>
 
 </div>
 </div>
