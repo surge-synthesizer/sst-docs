@@ -163,8 +163,8 @@ Functions</h2></td></tr>
 <tr class="memitem:af1744602bf9f62d3fd7b6e680ae10ee0" id="r_af1744602bf9f62d3fd7b6e680ae10ee0"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af1744602bf9f62d3fd7b6e680ae10ee0">endian_read_int16LE</a> (uint16_t a)</td></tr>
 <tr class="memitem:a816f54962c06fc951fbed49421ed38cd" id="r_a816f54962c06fc951fbed49421ed38cd"><td class="memItemLeft" align="right" valign="top">uint16_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a816f54962c06fc951fbed49421ed38cd">endian_write_int16BE</a> (uint16_t t)</td></tr>
 <tr class="memitem:a72c50ada83cdcc4db25f062dba0c8148" id="r_a72c50ada83cdcc4db25f062dba0c8148"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a72c50ada83cdcc4db25f062dba0c8148">endian_read_int16BE</a> (uint16_t a)</td></tr>
-<tr class="memitem:ad89a4d3ba57fffb3902dee80321d6544" id="r_ad89a4d3ba57fffb3902dee80321d6544"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ad89a4d3ba57fffb3902dee80321d6544">endian_copyblock16LE</a> (int16_t *dst, int16_t *src, size_t count)</td></tr>
-<tr class="memitem:a2dca5f3b2fde50dabf47778ea61dd695" id="r_a2dca5f3b2fde50dabf47778ea61dd695"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a2dca5f3b2fde50dabf47778ea61dd695">endian_copyblock32LE</a> (int32_t *dst, int32_t *src, size_t count)</td></tr>
+<tr class="memitem:a2fc44cf9ddd9fe76a9983bf0ab1fa18c" id="r_a2fc44cf9ddd9fe76a9983bf0ab1fa18c"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a2fc44cf9ddd9fe76a9983bf0ab1fa18c">endian_copyblock16LE</a> (void *dst, const void *src, size_t count)</td></tr>
+<tr class="memitem:af244921708243f20b74d7ee7d416927d" id="r_af244921708243f20b74d7ee7d416927d"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af244921708243f20b74d7ee7d416927d">endian_copyblock32LE</a> (void *dst, const void *src, size_t count)</td></tr>
 <tr class="memitem:aab1f1e90be4f2606fc6f72e1c1708989" id="r_aab1f1e90be4f2606fc6f72e1c1708989"><td class="memItemLeft" align="right" valign="top"><a class="el" href="setup_8h.html#a298583abc774cf6ab0874a33658faf3a">SIMD_M128</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aab1f1e90be4f2606fc6f72e1c1708989">sum_ps_to_ss</a> (<a class="el" href="setup_8h.html#a298583abc774cf6ab0874a33658faf3a">SIMD_M128</a> x)</td></tr>
 <tr class="memitem:a4940cfede5f8a424c9c9128ba06b924d" id="r_a4940cfede5f8a424c9c9128ba06b924d"><td class="memItemLeft" align="right" valign="top">float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a4940cfede5f8a424c9c9128ba06b924d">sum_ps_to_float</a> (<a class="el" href="setup_8h.html#a298583abc774cf6ab0874a33658faf3a">SIMD_M128</a> x)</td></tr>
 <tr class="memitem:acae2b9c22e81690b000052ca6d5f3a52" id="r_acae2b9c22e81690b000052ca6d5f3a52"><td class="memItemLeft" align="right" valign="top"><a class="el" href="setup_8h.html#a298583abc774cf6ab0874a33658faf3a">SIMD_M128</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#acae2b9c22e81690b000052ca6d5f3a52">abs_ps</a> (<a class="el" href="setup_8h.html#a298583abc774cf6ab0874a33658faf3a">SIMD_M128</a> x)</td></tr>
@@ -869,8 +869,8 @@ template&lt;size_t blockSize&gt; </div>
 
 </div>
 </div>
-<a id="ad89a4d3ba57fffb3902dee80321d6544" name="ad89a4d3ba57fffb3902dee80321d6544"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ad89a4d3ba57fffb3902dee80321d6544">&#9670;&#160;</a></span>endian_copyblock16LE()</h2>
+<a id="a2fc44cf9ddd9fe76a9983bf0ab1fa18c" name="a2fc44cf9ddd9fe76a9983bf0ab1fa18c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2fc44cf9ddd9fe76a9983bf0ab1fa18c">&#9670;&#160;</a></span>endian_copyblock16LE()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -878,12 +878,12 @@ template&lt;size_t blockSize&gt; </div>
         <tr>
           <td class="memname">auto endian_copyblock16LE </td>
           <td>(</td>
-          <td class="paramtype">int16_t *</td>          <td class="paramname"><span class="paramname"><em>dst</em></span>, </td>
+          <td class="paramtype">void *</td>          <td class="paramname"><span class="paramname"><em>dst</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">int16_t *</td>          <td class="paramname"><span class="paramname"><em>src</em></span>, </td>
+          <td class="paramtype">const void *</td>          <td class="paramname"><span class="paramname"><em>src</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
@@ -895,8 +895,8 @@ template&lt;size_t blockSize&gt; </div>
 
 </div>
 </div>
-<a id="a2dca5f3b2fde50dabf47778ea61dd695" name="a2dca5f3b2fde50dabf47778ea61dd695"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a2dca5f3b2fde50dabf47778ea61dd695">&#9670;&#160;</a></span>endian_copyblock32LE()</h2>
+<a id="af244921708243f20b74d7ee7d416927d" name="af244921708243f20b74d7ee7d416927d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af244921708243f20b74d7ee7d416927d">&#9670;&#160;</a></span>endian_copyblock32LE()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -904,12 +904,12 @@ template&lt;size_t blockSize&gt; </div>
         <tr>
           <td class="memname">auto endian_copyblock32LE </td>
           <td>(</td>
-          <td class="paramtype">int32_t *</td>          <td class="paramname"><span class="paramname"><em>dst</em></span>, </td>
+          <td class="paramtype">void *</td>          <td class="paramname"><span class="paramname"><em>dst</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">int32_t *</td>          <td class="paramname"><span class="paramname"><em>src</em></span>, </td>
+          <td class="paramtype">const void *</td>          <td class="paramname"><span class="paramname"><em>src</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
