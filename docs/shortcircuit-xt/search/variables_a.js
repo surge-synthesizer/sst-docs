@@ -53,7 +53,7 @@ var searchData=
   ['kloc_50',['kloc',['../structscxt_1_1akai__support_1_1KEYGROUP.html#a8427bc403704be0825148ac214fd4703',1,'scxt::akai_support::KEYGROUP']]],
   ['knob_51',['knob',['../structscxt_1_1ui_1_1app_1_1shared_1_1SingleMacroEditor.html#ae4de66294383d2f435ed7a63a2db4c7e',1,'scxt::ui::app::shared::SingleMacroEditor']]],
   ['knobs_52',['knobs',['../structscxt_1_1ui_1_1app_1_1edit__screen_1_1AdsrPane.html#a6c429f7827a42990a821a462f6864b82',1,'scxt::ui::app::edit_screen::AdsrPane']]],
-  ['kr_53',['kr',['../structscxt_1_1engine_1_1Part_1_1ZoneMappingItem.html#a74283fc68f6ced7474cbf5d1965611fa',1,'scxt::engine::Part::ZoneMappingItem']]],
+  ['kr_53',['kr',['../structscxt_1_1engine_1_1mapping__text_1_1Bounds.html#a74283fc68f6ced7474cbf5d1965611fa',1,'scxt::engine::mapping_text::Bounds::kr'],['../structscxt_1_1engine_1_1Part_1_1ZoneMappingItem.html#a74283fc68f6ced7474cbf5d1965611fa',1,'scxt::engine::Part::ZoneMappingItem::kr']]],
   ['krange_54',['krange',['../structscxt_1_1engine_1_1Engine_1_1SampleToAdd.html#aa956d5c28e2973c8da01dbf05b101526',1,'scxt::engine::Engine::SampleToAdd']]],
   ['ksdataformat_5fsubtype_5fieee_5ffloat_55',['KSDATAFORMAT_SUBTYPE_IEEE_FLOAT',['../riff__wave_8h.html#a25780db173cd7c1cf400cf443f832bcc',1,'riff_wave.h']]],
   ['ksdataformat_5fsubtype_5fpcm_56',['KSDATAFORMAT_SUBTYPE_PCM',['../riff__wave_8h.html#a21520d68e29e700f0320e3175212843f',1,'riff_wave.h']]]

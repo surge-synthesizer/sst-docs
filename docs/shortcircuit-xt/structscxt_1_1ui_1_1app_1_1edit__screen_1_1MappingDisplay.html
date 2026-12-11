@@ -173,6 +173,11 @@ Public Types</h2></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pub-methods" class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Public Member Functions</h2></td></tr>
+<tr class="memitem:a3e7139968bf5f6cec44ad68f202c4ee4" id="r_a3e7139968bf5f6cec44ad68f202c4ee4"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a3e7139968bf5f6cec44ad68f202c4ee4">setShowZoneTable</a> (bool b, bool persist)</td></tr>
+<tr class="memitem:a721aa5f7e1234b0828ac3854ccc67578" id="r_a721aa5f7e1234b0828ac3854ccc67578"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a721aa5f7e1234b0828ac3854ccc67578">rebuildZoneTable</a> ()</td></tr>
+<tr class="memitem:a739aa0ac2cc6b12236660d91df67878c" id="r_a739aa0ac2cc6b12236660d91df67878c"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a739aa0ac2cc6b12236660d91df67878c">syncZoneTableSelection</a> (bool scrollToLead)</td></tr>
+<tr class="memitem:ab655ecc56431d9fca8e15c19904a5a17" id="r_ab655ecc56431d9fca8e15c19904a5a17"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ab655ecc56431d9fca8e15c19904a5a17">zoneTableSelectionChanged</a> (const std::vector&lt; size_t &gt; &amp;sel, std::optional&lt; size_t &gt; lead)</td></tr>
+<tr class="memitem:a64b83b7fd3baaae65f332ad3d23184d0" id="r_a64b83b7fd3baaae65f332ad3d23184d0"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a64b83b7fd3baaae65f332ad3d23184d0">zoneTableCellEdited</a> (size_t row, int column, const std::string &amp;text)</td></tr>
 <tr class="memitem:a0da54fe8b70834c8a512ee1163de115d" id="r_a0da54fe8b70834c8a512ee1163de115d"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a0da54fe8b70834c8a512ee1163de115d">endMutationGesture</a> ()</td></tr>
 <tr class="memitem:a7d312c81ba144582e10ac94f2f975d0c" id="r_a7d312c81ba144582e10ac94f2f975d0c"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a7d312c81ba144582e10ac94f2f975d0c">setShowZoneNames</a> (bool b)</td></tr>
 <tr class="memitem:aa9e7c4363457165c58560c2b489d05e6" id="r_aa9e7c4363457165c58560c2b489d05e6"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aa9e7c4363457165c58560c2b489d05e6">showHamburgerMenu</a> ()</td></tr>
@@ -228,6 +233,9 @@ Public Attributes</h2></td></tr>
 <tr class="memitem:ab30ab701d3a94912bc60cd3123ca6f4c" id="r_ab30ab701d3a94912bc60cd3123ca6f4c"><td class="memItemLeft" align="right" valign="top">std::unique_ptr&lt; sst::jucegui::components::ZoomContainer &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ab30ab701d3a94912bc60cd3123ca6f4c">zoneLayoutViewport</a></td></tr>
 <tr class="memitem:a7929a5eaa93e4e460a45940bfc087be7" id="r_a7929a5eaa93e4e460a45940bfc087be7"><td class="memItemLeft" align="right" valign="top"><a class="el" href="structscxt_1_1ui_1_1app_1_1edit__screen_1_1ZoneLayoutDisplay.html">ZoneLayoutDisplay</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a7929a5eaa93e4e460a45940bfc087be7">mappingZones</a> {nullptr}</td></tr>
 <tr class="memitem:a50c2886c79fb8d6f80ec462d896a1ca0" id="r_a50c2886c79fb8d6f80ec462d896a1ca0"><td class="memItemLeft" align="right" valign="top"><a class="el" href="structscxt_1_1ui_1_1app_1_1edit__screen_1_1ZoneLayoutKeyboard.html">ZoneLayoutKeyboard</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a50c2886c79fb8d6f80ec462d896a1ca0">keyboard</a> {nullptr}</td></tr>
+<tr class="memitem:a64934144e0c32fc89f5a07ad8160a209" id="r_a64934144e0c32fc89f5a07ad8160a209"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a64934144e0c32fc89f5a07ad8160a209">showZoneTable</a> {false}</td></tr>
+<tr class="memitem:a1f067d9afad1d05308acffdb49c77e00" id="r_a1f067d9afad1d05308acffdb49c77e00"><td class="memItemLeft" align="right" valign="top">std::unique_ptr&lt; <a class="el" href="structscxt_1_1ui_1_1app_1_1shared_1_1ZoneTable.html">shared::ZoneTable</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a1f067d9afad1d05308acffdb49c77e00">zoneTable</a></td></tr>
+<tr class="memitem:a03f81324563ff329fe870818549227bd" id="r_a03f81324563ff329fe870818549227bd"><td class="memItemLeft" align="right" valign="top">std::unique_ptr&lt; <a class="el" href="structscxt_1_1ui_1_1app_1_1edit__screen_1_1ZoneLayoutKeyboard.html">ZoneLayoutKeyboard</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a03f81324563ff329fe870818549227bd">tableKeyboard</a></td></tr>
 <tr class="memitem:a9e26978c5b66618f77d7833652e42c21" id="r_a9e26978c5b66618f77d7833652e42c21"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a9e26978c5b66618f77d7833652e42c21">isMovingKeyboard</a> {false}</td></tr>
 <tr class="memitem:af4182fe930eb6612e7e2956f6c409bb6" id="r_af4182fe930eb6612e7e2956f6c409bb6"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af4182fe930eb6612e7e2956f6c409bb6">isResizingKeyboard</a> {false}</td></tr>
 <tr class="memitem:ad33d0db190195c1910a89a6229e378d9" id="r_ad33d0db190195c1910a89a6229e378d9"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ad33d0db190195c1910a89a6229e378d9">isMovingZones</a> {false}</td></tr>
@@ -399,7 +407,7 @@ Static Public Attributes</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">References <a class="el" href="namespacescxt_1_1ui_1_1connectors.html#aa06edf37fc61297d764936452b265413">scxt::ui::connectors::addGuiStep()</a>, <a class="el" href="namespacescxt_1_1ui_1_1connectors.html#a4cdcc23a50ee74fdd8d96e156312f9e7">scxt::ui::connectors::addGuiStepBeforeSend()</a>, <a class="el" href="#a0512fee98d3cb89f0e8d301d03794ff0">applyAbsoluteToSelectedZones()</a>, <a class="el" href="#a9bffa4d2063c39185e00a354736fc704">applyDeltaToSelectedZones()</a>, <a class="el" href="#af6407c7bf1bae981f430d2b870ba76e5">discreteTextEds</a>, <a class="el" href="#a73b1e06c42d0ece81157c3ca8b8b58a1">divider</a>, <a class="el" href="structscxt_1_1ui_1_1app_1_1HasEditor.html#a7a92928a81039469a2ce959b39d89d2b">HasEditor::editor</a>, <a class="el" href="#aca7ecf19807211f20725fa1569c82e05">floatAttachments</a>, <a class="el" href="#af2ec6bae12fe8a4ac1207d65e875b973">glyphs</a>, <a class="el" href="structscxt_1_1ui_1_1app_1_1HasEditor.html#ae7c2e1db62fd864b342d056dfc91fb98">HasEditor::HasEditor()</a>, <a class="el" href="#a22eeafe06dc7135f9e94a94fa1ac23ca">intAttachments</a>, <a class="el" href="structscxt_1_1engine_1_1Zone.html#a73d22533beaf3158c34082c373082c8daf1be965f4a5c13607fd94c1ebbe84259">Zone::KEY_FADE_END</a>, <a class="el" href="structscxt_1_1engine_1_1Zone.html#a73d22533beaf3158c34082c373082c8da369124d6232d58bc87344247c54f2e87">Zone::KEY_FADE_START</a>, <a class="el" href="structscxt_1_1engine_1_1Zone.html#a73d22533beaf3158c34082c373082c8da405b0ec06abce121e66d4c0d2b5ac185">Zone::KEY_RANGE_END</a>, <a class="el" href="structscxt_1_1engine_1_1Zone.html#a73d22533beaf3158c34082c373082c8dab2e8020d6fcd02b353aa27ba5c012dbf">Zone::KEY_RANGE_START</a>, <a class="el" href="#a50c2886c79fb8d6f80ec462d896a1ca0">keyboard</a>, <a class="el" href="#aa9681d8287b7110e5223863dce73a2dcaea9d1f896ddf21f82c0425193c762411">KeyHSep</a>, <a class="el" href="#a8bb8f9831bfc4bc6cf74e441d9f0e860ac73ef72ecd852fc19b07cea8d941d3d3">KEYRANGE_CHANGED</a>, <a class="el" href="#aa9681d8287b7110e5223863dce73a2dca889facf93e8f3aa7fa6f18fdde91823b">KeyVSepHi</a>, <a class="el" href="#aa9681d8287b7110e5223863dce73a2dcab402ed9aafbb4e0a7ff284f0379b9921">KeyVSepLo</a>, <a class="el" href="#a3f870180803cdee56047c6119a24b4cc">labels</a>, <a class="el" href="#ade7f3f388c3fe53610ff35961b5b4e9e">mappingView</a>, <a class="el" href="#a7929a5eaa93e4e460a45940bfc087be7">mappingZones</a>, <a class="el" href="#a6abf3dda742904e8ec0f7b76eaa57898">mayBeAboutToMutate</a>, <a class="el" href="structscxt_1_1engine_1_1Zone.html#a73d22533beaf3158c34082c373082c8da01ac64c80a69652bf4d8b7a9d1a5e4af">Zone::MOVE_ROOTKEY</a>, <a class="el" href="#ab20a52c843a8c616583aa1e738523dfc">parentPane</a>, <a class="el" href="#aa9681d8287b7110e5223863dce73a2dca20ef24d8a93d600436c5283ce2a19b2b">PBHSep</a>, <a class="el" href="#a974acd13e354f95f2e01458ebde7f49f">pbUseGroupAttachment</a>, <a class="el" href="#a31abd388e760b71c219be0e7efeb2041">pitchBendPixelsPerSemitone</a>, <a class="el" href="namespacescxt_1_1ui_1_1connectors.html#ade48ed7d21bcaa0c2d1dcc0fc551024a">scxt::ui::connectors::quantizeDragsUnlessShift()</a>, <a class="el" href="#ac68541cdb75bbafc2154b061d13cff6b">rules</a>, <a class="el" href="utils_8h.html#a6bb31fe3727e25c507596ba7f1a9ecfd">SCLOG_IF</a>, <a class="el" href="structscxt_1_1ui_1_1app_1_1HasEditor.html#a3a5c220394e639a91b7a0b5f6006a339">HasEditor::sendToSerialization()</a>, <a class="el" href="#ade2abf9fadd0bf1d725990b3d573d210">textEds</a>, <a class="el" href="#a30ba9d27738446e66b54db61f2c1e818">updatePitchBendEnablement()</a>, <a class="el" href="structscxt_1_1engine_1_1Zone.html#a73d22533beaf3158c34082c373082c8dac69da6caad10c98efbd7ffc9f37b5938">Zone::VEL_FADE_END</a>, <a class="el" href="structscxt_1_1engine_1_1Zone.html#a73d22533beaf3158c34082c373082c8da76a540819641c9ae9cff2bb52ad1d3c1">Zone::VEL_FADE_START</a>, <a class="el" href="structscxt_1_1engine_1_1Zone.html#a73d22533beaf3158c34082c373082c8dafbe91be19570ea89c5a0d2948297164d">Zone::VEL_RANGE_END</a>, <a class="el" href="structscxt_1_1engine_1_1Zone.html#a73d22533beaf3158c34082c373082c8da9708fc5b04a039d7bf7680e4b0eebb9f">Zone::VEL_RANGE_START</a>, <a class="el" href="#aa9681d8287b7110e5223863dce73a2dcab1dcadb1adc2585dc1626c1ff5754489">VelHSep</a>, <a class="el" href="#a8bb8f9831bfc4bc6cf74e441d9f0e860a15f4a826bd3a972cf9b816ee3d342aea">VELOCITY_CHANGED</a>, <a class="el" href="#aa9681d8287b7110e5223863dce73a2dca765837c063ee92e4442f12640b7a4fc2">VelVSepHi</a>, <a class="el" href="#aa9681d8287b7110e5223863dce73a2dca071e465a8528f3dd8f30261f666b215f">VelVSepLo</a>, <a class="el" href="#a657d25b4cbbf4205ffb4df825ca8eb60">zoneHeader</a>, and <a class="el" href="#ab30ab701d3a94912bc60cd3123ca6f4c">zoneLayoutViewport</a>.</p>
+<p class="reference">References <a class="el" href="namespacescxt_1_1ui_1_1connectors.html#aa06edf37fc61297d764936452b265413">scxt::ui::connectors::addGuiStep()</a>, <a class="el" href="namespacescxt_1_1ui_1_1connectors.html#a4cdcc23a50ee74fdd8d96e156312f9e7">scxt::ui::connectors::addGuiStepBeforeSend()</a>, <a class="el" href="#a0512fee98d3cb89f0e8d301d03794ff0">applyAbsoluteToSelectedZones()</a>, <a class="el" href="#a9bffa4d2063c39185e00a354736fc704">applyDeltaToSelectedZones()</a>, <a class="el" href="#af6407c7bf1bae981f430d2b870ba76e5">discreteTextEds</a>, <a class="el" href="#a73b1e06c42d0ece81157c3ca8b8b58a1">divider</a>, <a class="el" href="structscxt_1_1ui_1_1app_1_1HasEditor.html#a7a92928a81039469a2ce959b39d89d2b">HasEditor::editor</a>, <a class="el" href="#aca7ecf19807211f20725fa1569c82e05">floatAttachments</a>, <a class="el" href="#af2ec6bae12fe8a4ac1207d65e875b973">glyphs</a>, <a class="el" href="structscxt_1_1ui_1_1app_1_1HasEditor.html#ae7c2e1db62fd864b342d056dfc91fb98">HasEditor::HasEditor()</a>, <a class="el" href="#a22eeafe06dc7135f9e94a94fa1ac23ca">intAttachments</a>, <a class="el" href="structscxt_1_1engine_1_1Zone.html#a73d22533beaf3158c34082c373082c8daf1be965f4a5c13607fd94c1ebbe84259">Zone::KEY_FADE_END</a>, <a class="el" href="structscxt_1_1engine_1_1Zone.html#a73d22533beaf3158c34082c373082c8da369124d6232d58bc87344247c54f2e87">Zone::KEY_FADE_START</a>, <a class="el" href="structscxt_1_1engine_1_1Zone.html#a73d22533beaf3158c34082c373082c8da405b0ec06abce121e66d4c0d2b5ac185">Zone::KEY_RANGE_END</a>, <a class="el" href="structscxt_1_1engine_1_1Zone.html#a73d22533beaf3158c34082c373082c8dab2e8020d6fcd02b353aa27ba5c012dbf">Zone::KEY_RANGE_START</a>, <a class="el" href="#a50c2886c79fb8d6f80ec462d896a1ca0">keyboard</a>, <a class="el" href="#aa9681d8287b7110e5223863dce73a2dcaea9d1f896ddf21f82c0425193c762411">KeyHSep</a>, <a class="el" href="#a8bb8f9831bfc4bc6cf74e441d9f0e860ac73ef72ecd852fc19b07cea8d941d3d3">KEYRANGE_CHANGED</a>, <a class="el" href="#aa9681d8287b7110e5223863dce73a2dca889facf93e8f3aa7fa6f18fdde91823b">KeyVSepHi</a>, <a class="el" href="#aa9681d8287b7110e5223863dce73a2dcab402ed9aafbb4e0a7ff284f0379b9921">KeyVSepLo</a>, <a class="el" href="#a3f870180803cdee56047c6119a24b4cc">labels</a>, <a class="el" href="#ade7f3f388c3fe53610ff35961b5b4e9e">mappingView</a>, <a class="el" href="#a7929a5eaa93e4e460a45940bfc087be7">mappingZones</a>, <a class="el" href="#a6abf3dda742904e8ec0f7b76eaa57898">mayBeAboutToMutate</a>, <a class="el" href="structscxt_1_1engine_1_1Zone.html#a73d22533beaf3158c34082c373082c8da01ac64c80a69652bf4d8b7a9d1a5e4af">Zone::MOVE_ROOTKEY</a>, <a class="el" href="#ab20a52c843a8c616583aa1e738523dfc">parentPane</a>, <a class="el" href="#aa9681d8287b7110e5223863dce73a2dca20ef24d8a93d600436c5283ce2a19b2b">PBHSep</a>, <a class="el" href="#a974acd13e354f95f2e01458ebde7f49f">pbUseGroupAttachment</a>, <a class="el" href="#a31abd388e760b71c219be0e7efeb2041">pitchBendPixelsPerSemitone</a>, <a class="el" href="namespacescxt_1_1ui_1_1connectors.html#ade48ed7d21bcaa0c2d1dcc0fc551024a">scxt::ui::connectors::quantizeDragsUnlessShift()</a>, <a class="el" href="#ac68541cdb75bbafc2154b061d13cff6b">rules</a>, <a class="el" href="utils_8h.html#a6bb31fe3727e25c507596ba7f1a9ecfd">SCLOG_IF</a>, <a class="el" href="structscxt_1_1ui_1_1app_1_1HasEditor.html#a3a5c220394e639a91b7a0b5f6006a339">HasEditor::sendToSerialization()</a>, <a class="el" href="#a3e7139968bf5f6cec44ad68f202c4ee4">setShowZoneTable()</a>, <a class="el" href="namespacescxt_1_1infrastructure.html#a4028cef548b8de808e09d66ff5d004f4a3044c450ba15b3d8723ce761b9d6771c">scxt::infrastructure::showZoneTable</a>, <a class="el" href="#a64934144e0c32fc89f5a07ad8160a209">showZoneTable</a>, <a class="el" href="#a03f81324563ff329fe870818549227bd">tableKeyboard</a>, <a class="el" href="#ade2abf9fadd0bf1d725990b3d573d210">textEds</a>, <a class="el" href="#a30ba9d27738446e66b54db61f2c1e818">updatePitchBendEnablement()</a>, <a class="el" href="structscxt_1_1engine_1_1Zone.html#a73d22533beaf3158c34082c373082c8dac69da6caad10c98efbd7ffc9f37b5938">Zone::VEL_FADE_END</a>, <a class="el" href="structscxt_1_1engine_1_1Zone.html#a73d22533beaf3158c34082c373082c8da76a540819641c9ae9cff2bb52ad1d3c1">Zone::VEL_FADE_START</a>, <a class="el" href="structscxt_1_1engine_1_1Zone.html#a73d22533beaf3158c34082c373082c8dafbe91be19570ea89c5a0d2948297164d">Zone::VEL_RANGE_END</a>, <a class="el" href="structscxt_1_1engine_1_1Zone.html#a73d22533beaf3158c34082c373082c8da9708fc5b04a039d7bf7680e4b0eebb9f">Zone::VEL_RANGE_START</a>, <a class="el" href="#aa9681d8287b7110e5223863dce73a2dcab1dcadb1adc2585dc1626c1ff5754489">VelHSep</a>, <a class="el" href="#a8bb8f9831bfc4bc6cf74e441d9f0e860a15f4a826bd3a972cf9b816ee3d342aea">VELOCITY_CHANGED</a>, <a class="el" href="#aa9681d8287b7110e5223863dce73a2dca765837c063ee92e4442f12640b7a4fc2">VelVSepHi</a>, <a class="el" href="#aa9681d8287b7110e5223863dce73a2dca071e465a8528f3dd8f30261f666b215f">VelVSepLo</a>, <a class="el" href="#a657d25b4cbbf4205ffb4df825ca8eb60">zoneHeader</a>, <a class="el" href="#ab30ab701d3a94912bc60cd3123ca6f4c">zoneLayoutViewport</a>, and <a class="el" href="#a1f067d9afad1d05308acffdb49c77e00">zoneTable</a>.</p>
 
 </div>
 </div>
@@ -429,6 +437,124 @@ Static Public Attributes</h2></td></tr>
 </div>
 </div>
 <a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Member Function Documentation</h2>
+<a id="a3e7139968bf5f6cec44ad68f202c4ee4" name="a3e7139968bf5f6cec44ad68f202c4ee4"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3e7139968bf5f6cec44ad68f202c4ee4">&#9670;&#160;</a></span>setShowZoneTable()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void setShowZoneTable </td>
+          <td>(</td>
+          <td class="paramtype">bool</td>          <td class="paramname"><span class="paramname"><em>b</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">bool</td>          <td class="paramname"><span class="paramname"><em>persist</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="reference">References <a class="el" href="structscxt_1_1ui_1_1app_1_1HasEditor.html#a7a92928a81039469a2ce959b39d89d2b">HasEditor::editor</a>, <a class="el" href="#a721aa5f7e1234b0828ac3854ccc67578">rebuildZoneTable()</a>, <a class="el" href="namespacescxt_1_1infrastructure.html#a4028cef548b8de808e09d66ff5d004f4a3044c450ba15b3d8723ce761b9d6771c">scxt::infrastructure::showZoneTable</a>, <a class="el" href="#a64934144e0c32fc89f5a07ad8160a209">showZoneTable</a>, <a class="el" href="#a03f81324563ff329fe870818549227bd">tableKeyboard</a>, <a class="el" href="#a657d25b4cbbf4205ffb4df825ca8eb60">zoneHeader</a>, <a class="el" href="#ab30ab701d3a94912bc60cd3123ca6f4c">zoneLayoutViewport</a>, and <a class="el" href="#a1f067d9afad1d05308acffdb49c77e00">zoneTable</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="#ae3ae89e871814e11941ef35658b9d0c6">MappingDisplay()</a>.</p>
+
+</div>
+</div>
+<a id="a721aa5f7e1234b0828ac3854ccc67578" name="a721aa5f7e1234b0828ac3854ccc67578"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a721aa5f7e1234b0828ac3854ccc67578">&#9670;&#160;</a></span>rebuildZoneTable()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void rebuildZoneTable </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="reference">References <a class="el" href="structscxt_1_1ui_1_1app_1_1shared_1_1ZoneTableRow.html#acb4c66c7dfc67fbd12a1e7afac873c39">ZoneTableRow::address</a>, <a class="el" href="structscxt_1_1ui_1_1app_1_1shared_1_1ZoneTableRow.html#a5ee53031ad7d76a5fa778ed3f3905e6b">ZoneTableRow::group</a>, <a class="el" href="structscxt_1_1ui_1_1app_1_1shared_1_1ZoneTableRow.html#a35ace404aa7ccc6d69cef60dbed0db00">ZoneTableRow::keyEnd</a>, <a class="el" href="structscxt_1_1ui_1_1app_1_1shared_1_1ZoneTableRow.html#ad845463090e55df5626f0a700c31f49f">ZoneTableRow::keyStart</a>, <a class="el" href="structscxt_1_1ui_1_1app_1_1shared_1_1ZoneTableRow.html#a3e0aa359403df804e342d35f13a5e8c3">ZoneTableRow::rootKey</a>, <a class="el" href="structscxt_1_1ui_1_1app_1_1shared_1_1ZoneTableRow.html#a57f90c96bc66f332847a61d1b490ecdb">ZoneTableRow::sample</a>, <a class="el" href="#a64934144e0c32fc89f5a07ad8160a209">showZoneTable</a>, <a class="el" href="#ad21003aa91956f8c56231795658a8b95">summary</a>, <a class="el" href="#a739aa0ac2cc6b12236660d91df67878c">syncZoneTableSelection()</a>, <a class="el" href="structscxt_1_1ui_1_1app_1_1shared_1_1ZoneTableRow.html#aed871cc2d7cd6f7035d204bb66c5c326">ZoneTableRow::variants</a>, <a class="el" href="structscxt_1_1ui_1_1app_1_1shared_1_1ZoneTableRow.html#a73ef1ddb7c0abd7188ecb5e87d82c375">ZoneTableRow::velEnd</a>, <a class="el" href="structscxt_1_1ui_1_1app_1_1shared_1_1ZoneTableRow.html#a537ffb9fb59eed2d45e57fee7203a096">ZoneTableRow::velStart</a>, <a class="el" href="structscxt_1_1ui_1_1app_1_1shared_1_1ZoneTableRow.html#ae6515c735a8f16dbc4a1aebecee90d2b">ZoneTableRow::zone</a>, and <a class="el" href="#a1f067d9afad1d05308acffdb49c77e00">zoneTable</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="#a4ecf6e3af74653b21c4037ecf86ecd51">setGroupZoneMappingSummary()</a>, and <a class="el" href="#a3e7139968bf5f6cec44ad68f202c4ee4">setShowZoneTable()</a>.</p>
+
+</div>
+</div>
+<a id="a739aa0ac2cc6b12236660d91df67878c" name="a739aa0ac2cc6b12236660d91df67878c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a739aa0ac2cc6b12236660d91df67878c">&#9670;&#160;</a></span>syncZoneTableSelection()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void syncZoneTableSelection </td>
+          <td>(</td>
+          <td class="paramtype">bool</td>          <td class="paramname"><span class="paramname"><em>scrollToLead</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="reference">References <a class="el" href="structscxt_1_1ui_1_1app_1_1HasEditor.html#a7a92928a81039469a2ce959b39d89d2b">HasEditor::editor</a>, <a class="el" href="#a64934144e0c32fc89f5a07ad8160a209">showZoneTable</a>, <a class="el" href="#ad21003aa91956f8c56231795658a8b95">summary</a>, and <a class="el" href="#a1f067d9afad1d05308acffdb49c77e00">zoneTable</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="#a721aa5f7e1234b0828ac3854ccc67578">rebuildZoneTable()</a>.</p>
+
+</div>
+</div>
+<a id="ab655ecc56431d9fca8e15c19904a5a17" name="ab655ecc56431d9fca8e15c19904a5a17"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab655ecc56431d9fca8e15c19904a5a17">&#9670;&#160;</a></span>zoneTableSelectionChanged()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void zoneTableSelectionChanged </td>
+          <td>(</td>
+          <td class="paramtype">const std::vector&lt; size_t &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>sel</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">std::optional&lt; size_t &gt;</td>          <td class="paramname"><span class="paramname"><em>lead</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="reference">References <a class="el" href="structscxt_1_1selection_1_1SelectionManager_1_1SelectActionContents.html#aba02cc688dc6aa7beb48b0b8194245eb">SelectionManager::SelectActionContents::deselectSentinel()</a>, <a class="el" href="structscxt_1_1ui_1_1app_1_1HasEditor.html#a7a92928a81039469a2ce959b39d89d2b">HasEditor::editor</a>, and <a class="el" href="#ad21003aa91956f8c56231795658a8b95">summary</a>.</p>
+
+</div>
+</div>
+<a id="a64b83b7fd3baaae65f332ad3d23184d0" name="a64b83b7fd3baaae65f332ad3d23184d0"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a64b83b7fd3baaae65f332ad3d23184d0">&#9670;&#160;</a></span>zoneTableCellEdited()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool zoneTableCellEdited </td>
+          <td>(</td>
+          <td class="paramtype">size_t</td>          <td class="paramname"><span class="paramname"><em>row</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>column</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const std::string &amp;</td>          <td class="paramname"><span class="paramname"><em>text</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="reference">References <a class="el" href="structscxt_1_1ui_1_1app_1_1HasEditor.html#a7a92928a81039469a2ce959b39d89d2b">HasEditor::editor</a>, <a class="el" href="structscxt_1_1ui_1_1app_1_1HasEditor.html#a3a5c220394e639a91b7a0b5f6006a339">HasEditor::sendToSerialization()</a>, <a class="el" href="#ad21003aa91956f8c56231795658a8b95">summary</a>, and <a class="el" href="namespacescxt_1_1messaging_1_1client.html#a2d1e2f23fe578da23e2809d174b8cb38a42333252942af9a455b22073c4c8ea6f">scxt::messaging::client::zone_mapping</a>.</p>
+
+</div>
+</div>
 <a id="a0da54fe8b70834c8a512ee1163de115d" name="a0da54fe8b70834c8a512ee1163de115d"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a0da54fe8b70834c8a512ee1163de115d">&#9670;&#160;</a></span>endMutationGesture()</h2>
 
@@ -578,7 +704,7 @@ Static Public Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">References <a class="el" href="#af6407c7bf1bae981f430d2b870ba76e5">discreteTextEds</a>, <a class="el" href="#a73b1e06c42d0ece81157c3ca8b8b58a1">divider</a>, <a class="el" href="#af2ec6bae12fe8a4ac1207d65e875b973">glyphs</a>, <a class="el" href="#aa9681d8287b7110e5223863dce73a2dcaea9d1f896ddf21f82c0425193c762411">KeyHSep</a>, <a class="el" href="#aa9681d8287b7110e5223863dce73a2dca889facf93e8f3aa7fa6f18fdde91823b">KeyVSepHi</a>, <a class="el" href="#aa9681d8287b7110e5223863dce73a2dcab402ed9aafbb4e0a7ff284f0379b9921">KeyVSepLo</a>, <a class="el" href="#a3f870180803cdee56047c6119a24b4cc">labels</a>, <a class="el" href="#aa9681d8287b7110e5223863dce73a2dca20ef24d8a93d600436c5283ce2a19b2b">PBHSep</a>, <a class="el" href="#ac68541cdb75bbafc2154b061d13cff6b">rules</a>, <a class="el" href="structscxt_1_1ui_1_1app_1_1edit__screen_1_1MacroMappingVariantPane.html#ac7aad5c45c80ce0a1ba009c0ef84c6bb">MacroMappingVariantPane::sideBoxDividerFor()</a>, <a class="el" href="structscxt_1_1ui_1_1app_1_1edit__screen_1_1MacroMappingVariantPane.html#a0f27a64a8979efb2579e351ecf28a161">MacroMappingVariantPane::sideBoxDividerPad</a>, <a class="el" href="structscxt_1_1ui_1_1app_1_1edit__screen_1_1MacroMappingVariantPane.html#a3e43727725d8f43f178f705ea1c1f7b3">MacroMappingVariantPane::sideBoxFor()</a>, <a class="el" href="#ade2abf9fadd0bf1d725990b3d573d210">textEds</a>, <a class="el" href="#aa9681d8287b7110e5223863dce73a2dcab1dcadb1adc2585dc1626c1ff5754489">VelHSep</a>, <a class="el" href="#aa9681d8287b7110e5223863dce73a2dca765837c063ee92e4442f12640b7a4fc2">VelVSepHi</a>, <a class="el" href="#aa9681d8287b7110e5223863dce73a2dca071e465a8528f3dd8f30261f666b215f">VelVSepLo</a>, <a class="el" href="#a657d25b4cbbf4205ffb4df825ca8eb60">zoneHeader</a>, and <a class="el" href="#ab30ab701d3a94912bc60cd3123ca6f4c">zoneLayoutViewport</a>.</p>
+<p class="reference">References <a class="el" href="#af6407c7bf1bae981f430d2b870ba76e5">discreteTextEds</a>, <a class="el" href="#a73b1e06c42d0ece81157c3ca8b8b58a1">divider</a>, <a class="el" href="#af2ec6bae12fe8a4ac1207d65e875b973">glyphs</a>, <a class="el" href="structscxt_1_1ui_1_1app_1_1edit__screen_1_1ZoneLayoutKeyboard.html#aeecc98095d081e7696811daabc698b64">ZoneLayoutKeyboard::keyboardHeight</a>, <a class="el" href="#aa9681d8287b7110e5223863dce73a2dcaea9d1f896ddf21f82c0425193c762411">KeyHSep</a>, <a class="el" href="#aa9681d8287b7110e5223863dce73a2dca889facf93e8f3aa7fa6f18fdde91823b">KeyVSepHi</a>, <a class="el" href="#aa9681d8287b7110e5223863dce73a2dcab402ed9aafbb4e0a7ff284f0379b9921">KeyVSepLo</a>, <a class="el" href="#a3f870180803cdee56047c6119a24b4cc">labels</a>, <a class="el" href="#aa9681d8287b7110e5223863dce73a2dca20ef24d8a93d600436c5283ce2a19b2b">PBHSep</a>, <a class="el" href="#ac68541cdb75bbafc2154b061d13cff6b">rules</a>, <a class="el" href="structscxt_1_1ui_1_1app_1_1edit__screen_1_1MacroMappingVariantPane.html#ac7aad5c45c80ce0a1ba009c0ef84c6bb">MacroMappingVariantPane::sideBoxDividerFor()</a>, <a class="el" href="structscxt_1_1ui_1_1app_1_1edit__screen_1_1MacroMappingVariantPane.html#a0f27a64a8979efb2579e351ecf28a161">MacroMappingVariantPane::sideBoxDividerPad</a>, <a class="el" href="structscxt_1_1ui_1_1app_1_1edit__screen_1_1MacroMappingVariantPane.html#a3e43727725d8f43f178f705ea1c1f7b3">MacroMappingVariantPane::sideBoxFor()</a>, <a class="el" href="#a03f81324563ff329fe870818549227bd">tableKeyboard</a>, <a class="el" href="#ade2abf9fadd0bf1d725990b3d573d210">textEds</a>, <a class="el" href="#aa9681d8287b7110e5223863dce73a2dcab1dcadb1adc2585dc1626c1ff5754489">VelHSep</a>, <a class="el" href="#aa9681d8287b7110e5223863dce73a2dca765837c063ee92e4442f12640b7a4fc2">VelVSepHi</a>, <a class="el" href="#aa9681d8287b7110e5223863dce73a2dca071e465a8528f3dd8f30261f666b215f">VelVSepLo</a>, <a class="el" href="#a657d25b4cbbf4205ffb4df825ca8eb60">zoneHeader</a>, <a class="el" href="#ab30ab701d3a94912bc60cd3123ca6f4c">zoneLayoutViewport</a>, and <a class="el" href="#a1f067d9afad1d05308acffdb49c77e00">zoneTable</a>.</p>
 
 </div>
 </div>
@@ -616,7 +742,7 @@ Static Public Attributes</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">References <a class="el" href="structscxt_1_1ui_1_1app_1_1HasEditor.html#a7a92928a81039469a2ce959b39d89d2b">HasEditor::editor</a>, <a class="el" href="#a7929a5eaa93e4e460a45940bfc087be7">mappingZones</a>, <a class="el" href="#aa4607f2c12da3fc89586c0c7e21d9abf">setLeadSelection()</a>, and <a class="el" href="#ad21003aa91956f8c56231795658a8b95">summary</a>.</p>
+<p class="reference">References <a class="el" href="structscxt_1_1ui_1_1app_1_1HasEditor.html#a7a92928a81039469a2ce959b39d89d2b">HasEditor::editor</a>, <a class="el" href="#a7929a5eaa93e4e460a45940bfc087be7">mappingZones</a>, <a class="el" href="#a721aa5f7e1234b0828ac3854ccc67578">rebuildZoneTable()</a>, <a class="el" href="#aa4607f2c12da3fc89586c0c7e21d9abf">setLeadSelection()</a>, and <a class="el" href="#ad21003aa91956f8c56231795658a8b95">summary</a>.</p>
 
 </div>
 </div>
@@ -683,7 +809,7 @@ Static Public Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">References <a class="el" href="#abc8c9f430ac473b56bb7689e9fcdf40e">dropElementCount</a>.</p>
+<p class="reference">References <a class="el" href="#abc8c9f430ac473b56bb7689e9fcdf40e">dropElementCount</a>, and <a class="el" href="#a64934144e0c32fc89f5a07ad8160a209">showZoneTable</a>.</p>
 
 </div>
 </div>
@@ -818,7 +944,7 @@ Static Public Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">References <a class="el" href="#abc8c9f430ac473b56bb7689e9fcdf40e">dropElementCount</a>.</p>
+<p class="reference">References <a class="el" href="#abc8c9f430ac473b56bb7689e9fcdf40e">dropElementCount</a>, and <a class="el" href="#a64934144e0c32fc89f5a07ad8160a209">showZoneTable</a>.</p>
 
 </div>
 </div>
@@ -1049,7 +1175,7 @@ Static Public Attributes</h2></td></tr>
 
 <p>Implements <a class="el" href="structscxt_1_1ui_1_1app_1_1KeyCommandTarget.html#ae07a42c822e0f716eca7e920b686c3e4">KeyCommandTarget</a>.</p>
 
-<p class="reference">References <a class="el" href="namespacescxt_1_1ui_1_1app.html#a84db4db89f72ceb0a07e95474bf5cd6aaba6788019f0f871f0aefcd5644635785">scxt::ui::app::COPY</a>, <a class="el" href="structscxt_1_1ui_1_1app_1_1HasEditor.html#a7a92928a81039469a2ce959b39d89d2b">HasEditor::editor</a>, <a class="el" href="namespacescxt_1_1ui_1_1app.html#a84db4db89f72ceb0a07e95474bf5cd6aac4f906197c73a739eeab28811ca34ee0">scxt::ui::app::PASTE</a>, <a class="el" href="structscxt_1_1ui_1_1app_1_1edit__screen_1_1EditScreen.html#a7059dfa0ed70c89facc3d317fb4138b3a1d23cac77df97a722cd2ec7767a06e06">EditScreen::ZONE</a>, and <a class="el" href="namespacescxt_1_1infrastructure.html#a4028cef548b8de808e09d66ff5d004f4aa7f9a413e4c8b4e7a507d5c5934140ce">scxt::infrastructure::zoneEditsInGroupMode</a>.</p>
+<p class="reference">References <a class="el" href="namespacescxt_1_1ui_1_1app.html#a84db4db89f72ceb0a07e95474bf5cd6aaba6788019f0f871f0aefcd5644635785">scxt::ui::app::COPY</a>, <a class="el" href="structscxt_1_1ui_1_1app_1_1HasEditor.html#a7a92928a81039469a2ce959b39d89d2b">HasEditor::editor</a>, <a class="el" href="namespacescxt_1_1ui_1_1app.html#a84db4db89f72ceb0a07e95474bf5cd6aac4f906197c73a739eeab28811ca34ee0">scxt::ui::app::PASTE</a>, <a class="el" href="namespacescxt_1_1ui_1_1app.html#a84db4db89f72ceb0a07e95474bf5cd6aae94f2c2c34d5f628a71ed4847dbd01d0">scxt::ui::app::RENAME</a>, <a class="el" href="#a64934144e0c32fc89f5a07ad8160a209">showZoneTable</a>, <a class="el" href="#ad21003aa91956f8c56231795658a8b95">summary</a>, <a class="el" href="structscxt_1_1ui_1_1app_1_1edit__screen_1_1EditScreen.html#a7059dfa0ed70c89facc3d317fb4138b3a1d23cac77df97a722cd2ec7767a06e06">EditScreen::ZONE</a>, <a class="el" href="structscxt_1_1ui_1_1app_1_1shared_1_1ZoneTable.html#aed99fd0296a7a13662fc7311ccf7b5d7aa7eaefe48c50e03076ec26780d1b8248">ZoneTable::ZONE</a>, <a class="el" href="namespacescxt_1_1infrastructure.html#a4028cef548b8de808e09d66ff5d004f4aa7f9a413e4c8b4e7a507d5c5934140ce">scxt::infrastructure::zoneEditsInGroupMode</a>, and <a class="el" href="#a1f067d9afad1d05308acffdb49c77e00">zoneTable</a>.</p>
 
 </div>
 </div>
@@ -1206,7 +1332,7 @@ Static Public Attributes</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="#aad44133087683fc11f67a262c8caeff2">fileDragEnter()</a>, <a class="el" href="#a50cdd4fc7d27bba063d10542566a993a">fileDragMove()</a>, <a class="el" href="#a04fe82c41a6246ae1e1676c4c8107b11">filesDropped()</a>, <a class="el" href="#aff3b7ed050a2fc96b1e4e2750e83fbaf">itemDragEnter()</a>, <a class="el" href="#a07c355db5c9dc7b3e5c9afde377fe17b">itemDragMove()</a>, <a class="el" href="#a94bc74bd81412cf9d6641ec73a97bdcd">itemDropped()</a>, <a class="el" href="#ae3ae89e871814e11941ef35658b9d0c6">MappingDisplay()</a>, <a class="el" href="#a9086f21dd031681b1dffd1a903e3b740">paintOverChildren()</a>, and <a class="el" href="#a31cc081b3c77bc8855de79094fc1da42">resized()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="#aad44133087683fc11f67a262c8caeff2">fileDragEnter()</a>, <a class="el" href="#a50cdd4fc7d27bba063d10542566a993a">fileDragMove()</a>, <a class="el" href="#a04fe82c41a6246ae1e1676c4c8107b11">filesDropped()</a>, <a class="el" href="#aff3b7ed050a2fc96b1e4e2750e83fbaf">itemDragEnter()</a>, <a class="el" href="#a07c355db5c9dc7b3e5c9afde377fe17b">itemDragMove()</a>, <a class="el" href="#a94bc74bd81412cf9d6641ec73a97bdcd">itemDropped()</a>, <a class="el" href="#ae3ae89e871814e11941ef35658b9d0c6">MappingDisplay()</a>, <a class="el" href="#a9086f21dd031681b1dffd1a903e3b740">paintOverChildren()</a>, <a class="el" href="#a31cc081b3c77bc8855de79094fc1da42">resized()</a>, and <a class="el" href="#a3e7139968bf5f6cec44ad68f202c4ee4">setShowZoneTable()</a>.</p>
 
 </div>
 </div>
@@ -1239,6 +1365,54 @@ Static Public Attributes</h2></td></tr>
 </div><div class="memdoc">
 
 <p class="reference">Referenced by <a class="el" href="#ae3ae89e871814e11941ef35658b9d0c6">MappingDisplay()</a>.</p>
+
+</div>
+</div>
+<a id="a64934144e0c32fc89f5a07ad8160a209" name="a64934144e0c32fc89f5a07ad8160a209"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a64934144e0c32fc89f5a07ad8160a209">&#9670;&#160;</a></span>showZoneTable</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool showZoneTable {false}</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="reference">Referenced by <a class="el" href="#a82ab722096ba358f273fea0a3241ac4d">handleKeyCommand()</a>, <a class="el" href="#ad8e3d11b28ab80532e6147590edb9c70">isInterestedInDragSource()</a>, <a class="el" href="#ae5ba61944ef6aa8f7e0f7c690915116d">isInterestedInFileDrag()</a>, <a class="el" href="#ae3ae89e871814e11941ef35658b9d0c6">MappingDisplay()</a>, <a class="el" href="structscxt_1_1ui_1_1app_1_1edit__screen_1_1MappingZoneHeader.html#aa6ab5d7e538e16777538e8252323464f">MappingZoneHeader::MappingZoneHeader()</a>, <a class="el" href="#a721aa5f7e1234b0828ac3854ccc67578">rebuildZoneTable()</a>, <a class="el" href="#a3e7139968bf5f6cec44ad68f202c4ee4">setShowZoneTable()</a>, and <a class="el" href="#a739aa0ac2cc6b12236660d91df67878c">syncZoneTableSelection()</a>.</p>
+
+</div>
+</div>
+<a id="a1f067d9afad1d05308acffdb49c77e00" name="a1f067d9afad1d05308acffdb49c77e00"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1f067d9afad1d05308acffdb49c77e00">&#9670;&#160;</a></span>zoneTable</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::unique_ptr&lt;<a class="el" href="structscxt_1_1ui_1_1app_1_1shared_1_1ZoneTable.html">shared::ZoneTable</a>&gt; zoneTable</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="reference">Referenced by <a class="el" href="#a82ab722096ba358f273fea0a3241ac4d">handleKeyCommand()</a>, <a class="el" href="#ae3ae89e871814e11941ef35658b9d0c6">MappingDisplay()</a>, <a class="el" href="#a721aa5f7e1234b0828ac3854ccc67578">rebuildZoneTable()</a>, <a class="el" href="#a31cc081b3c77bc8855de79094fc1da42">resized()</a>, <a class="el" href="#a3e7139968bf5f6cec44ad68f202c4ee4">setShowZoneTable()</a>, and <a class="el" href="#a739aa0ac2cc6b12236660d91df67878c">syncZoneTableSelection()</a>.</p>
+
+</div>
+</div>
+<a id="a03f81324563ff329fe870818549227bd" name="a03f81324563ff329fe870818549227bd"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a03f81324563ff329fe870818549227bd">&#9670;&#160;</a></span>tableKeyboard</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::unique_ptr&lt;<a class="el" href="structscxt_1_1ui_1_1app_1_1edit__screen_1_1ZoneLayoutKeyboard.html">ZoneLayoutKeyboard</a>&gt; tableKeyboard</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="reference">Referenced by <a class="el" href="#ae3ae89e871814e11941ef35658b9d0c6">MappingDisplay()</a>, <a class="el" href="#a31cc081b3c77bc8855de79094fc1da42">resized()</a>, and <a class="el" href="#a3e7139968bf5f6cec44ad68f202c4ee4">setShowZoneTable()</a>.</p>
 
 </div>
 </div>
@@ -1398,7 +1572,7 @@ Static Public Attributes</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="#ae3ae89e871814e11941ef35658b9d0c6">MappingDisplay()</a>, <a class="el" href="#a31cc081b3c77bc8855de79094fc1da42">resized()</a>, and <a class="el" href="#ae24edc30d5392498e092ab6b82282d44">setActive()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="#ae3ae89e871814e11941ef35658b9d0c6">MappingDisplay()</a>, <a class="el" href="#a31cc081b3c77bc8855de79094fc1da42">resized()</a>, <a class="el" href="#ae24edc30d5392498e092ab6b82282d44">setActive()</a>, and <a class="el" href="#a3e7139968bf5f6cec44ad68f202c4ee4">setShowZoneTable()</a>.</p>
 
 </div>
 </div>
@@ -1726,7 +1900,7 @@ Static Public Attributes</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="#a0512fee98d3cb89f0e8d301d03794ff0">applyAbsoluteToSelectedZones()</a>, <a class="el" href="#a9bffa4d2063c39185e00a354736fc704">applyDeltaToSelectedZones()</a>, <a class="el" href="#aff0ea3eabe547dc1a12799db99946217">evaluateCanApplyUISide()</a>, <a class="el" href="#a4ecf6e3af74653b21c4037ecf86ecd51">setGroupZoneMappingSummary()</a>, and <a class="el" href="#aa4607f2c12da3fc89586c0c7e21d9abf">setLeadSelection()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="#a0512fee98d3cb89f0e8d301d03794ff0">applyAbsoluteToSelectedZones()</a>, <a class="el" href="#a9bffa4d2063c39185e00a354736fc704">applyDeltaToSelectedZones()</a>, <a class="el" href="#aff0ea3eabe547dc1a12799db99946217">evaluateCanApplyUISide()</a>, <a class="el" href="#a82ab722096ba358f273fea0a3241ac4d">handleKeyCommand()</a>, <a class="el" href="#a721aa5f7e1234b0828ac3854ccc67578">rebuildZoneTable()</a>, <a class="el" href="#a4ecf6e3af74653b21c4037ecf86ecd51">setGroupZoneMappingSummary()</a>, <a class="el" href="#aa4607f2c12da3fc89586c0c7e21d9abf">setLeadSelection()</a>, <a class="el" href="#a739aa0ac2cc6b12236660d91df67878c">syncZoneTableSelection()</a>, <a class="el" href="#a64b83b7fd3baaae65f332ad3d23184d0">zoneTableCellEdited()</a>, and <a class="el" href="#ab655ecc56431d9fca8e15c19904a5a17">zoneTableSelectionChanged()</a>.</p>
 
 </div>
 </div>

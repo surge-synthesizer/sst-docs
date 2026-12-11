@@ -23,7 +23,7 @@ var searchData=
   ['reverb1_20',['reverb1',['../namespacescxt_1_1engine.html#acefc6050a5b9c5c80a81b073b07bee54a5e3e9456828447acd24ca9b2a0957412',1,'scxt::engine']]],
   ['reverb2_21',['reverb2',['../namespacescxt_1_1engine.html#acefc6050a5b9c5c80a81b073b07bee54a2db8425ceaee44c5cc8595d66fd33c0a',1,'scxt::engine']]],
   ['right_22',['RIGHT',['../structscxt_1_1ui_1_1app_1_1SCXTEditor.html#a562ab118132a9d8e45c3065490ab008baec8379af7490bb9eaaf579cf17876f38',1,'scxt::ui::app::SCXTEditor']]],
-  ['root_23',['ROOT',['../structscxt_1_1ui_1_1app_1_1shared_1_1ZoneTable.html#aed99fd0296a7a13662fc7311ccf7b5d7ad41208b99e347d1726824779b11ea11b',1,'scxt::ui::app::shared::ZoneTable']]],
+  ['root_23',['ROOT',['../structscxt_1_1ui_1_1app_1_1shared_1_1ZoneTable.html#aed99fd0296a7a13662fc7311ccf7b5d7ad41208b99e347d1726824779b11ea11b',1,'scxt::ui::app::shared::ZoneTable::ROOT'],['../namespacescxt_1_1engine_1_1mapping__text.html#a9c227051829479618e4f52c0b3642243aea2adde5c377cb5e09d14b71935c6f32',1,'scxt::engine::mapping_text::ROOT']]],
   ['root_5fkey_24',['ROOT_KEY',['../namespacescxt_1_1engine_1_1automap.html#a9088ec40781e1675c682be635c19c2fcaa5934f664cef635610914d0f05ce810d',1,'scxt::engine::automap']]],
   ['root_5fkey_5fspread_25',['ROOT_KEY_SPREAD',['../namespacescxt_1_1engine_1_1automap.html#a9088ec40781e1675c682be635c19c2fcae006d6c4545bc6ff43b3560c4e2d8518',1,'scxt::engine::automap']]],
   ['root_5fto_5fcenter_5fkey_26',['ROOT_TO_CENTER_KEY',['../structscxt_1_1engine_1_1Engine.html#a817213ca3db7e78f75b702c4c3672c9eaf3bb544581050d67d9462691128438dd',1,'scxt::engine::Engine']]],

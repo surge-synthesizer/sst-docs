@@ -117,6 +117,7 @@ Public Attributes</h2></td></tr>
 <tr class="memitem:ad07ecedeb13d198b9d938497a0cf3223" id="r_ad07ecedeb13d198b9d938497a0cf3223"><td class="memItemLeft" align="right" valign="top">sst::jucegui::components::GlyphPainter::GlyphType&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ad07ecedeb13d198b9d938497a0cf3223">glyph</a></td></tr>
 <tr class="memitem:a013bde60d89ef39ba10044212eccf47f" id="r_a013bde60d89ef39ba10044212eccf47f"><td class="memItemLeft" align="right" valign="top">std::optional&lt; sst::jucegui::components::GlyphPainter::GlyphType &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a013bde60d89ef39ba10044212eccf47f">secondGlyph</a></td></tr>
 <tr class="memitem:a31adebeaa15605a1160a6ef3872cf93c" id="r_a31adebeaa15605a1160a6ef3872cf93c"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a31adebeaa15605a1160a6ef3872cf93c">glyphZeroWidth</a> {0}</td></tr>
+<tr class="memitem:acec4031754f12ebc28ff1e2973a38584" id="r_acec4031754f12ebc28ff1e2973a38584"><td class="memItemLeft" align="right" valign="top">std::function&lt; void(juce::Graphics &amp;, const juce::Rectangle&lt; int &gt; &amp;, const juce::Colour &amp;)&gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#acec4031754f12ebc28ff1e2973a38584">customGlyph</a> {nullptr}</td></tr>
 </table>
 <a name="doc-constructors" id="doc-constructors"></a><h2 id="header-doc-constructors" class="groupheader">Constructor &amp; Destructor Documentation</h2>
 <a id="a34038aa928573ebd479681cb80f17aa3" name="a34038aa928573ebd479681cb80f17aa3"></a>
@@ -162,7 +163,7 @@ Public Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">References <a class="el" href="#ad07ecedeb13d198b9d938497a0cf3223">glyph</a>, <a class="el" href="#a31adebeaa15605a1160a6ef3872cf93c">glyphZeroWidth</a>, and <a class="el" href="#a013bde60d89ef39ba10044212eccf47f">secondGlyph</a>.</p>
+<p class="reference">References <a class="el" href="#acec4031754f12ebc28ff1e2973a38584">customGlyph</a>, <a class="el" href="#ad07ecedeb13d198b9d938497a0cf3223">glyph</a>, <a class="el" href="#a31adebeaa15605a1160a6ef3872cf93c">glyphZeroWidth</a>, and <a class="el" href="#a013bde60d89ef39ba10044212eccf47f">secondGlyph</a>.</p>
 
 </div>
 </div>
@@ -207,6 +208,22 @@ Public Attributes</h2></td></tr>
       <table class="memname">
         <tr>
           <td class="memname">int glyphZeroWidth {0}</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="reference">Referenced by <a class="el" href="#a4f2c219a2cbbd6b61e7c41564dac6169">paint()</a>.</p>
+
+</div>
+</div>
+<a id="acec4031754f12ebc28ff1e2973a38584" name="acec4031754f12ebc28ff1e2973a38584"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#acec4031754f12ebc28ff1e2973a38584">&#9670;&#160;</a></span>customGlyph</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::function&lt;void(juce::Graphics &amp;, const juce::Rectangle&lt;int&gt; &amp;, const juce::Colour &amp;)&gt; customGlyph {nullptr}</td>
         </tr>
       </table>
 </div><div class="memdoc">

@@ -122,6 +122,7 @@ $(function() {
 <tr class="heading"><td colspan="2"><h2 id="header-nested-classes" class="groupheader"><a id="nested-classes" name="nested-classes"></a>
 Classes</h2></td></tr>
 <tr class="memitem:Table" id="r_Table"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structscxt_1_1ui_1_1app_1_1shared_1_1ZoneTable_1_1Table.html">Table</a></td></tr>
+<tr class="memitem:CellEditor" id="r_CellEditor"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structscxt_1_1ui_1_1app_1_1shared_1_1ZoneTable_1_1CellEditor.html">CellEditor</a></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pub-types" class="groupheader"><a id="pub-types" name="pub-types"></a>
 Public Types</h2></td></tr>
@@ -135,6 +136,11 @@ Public Types</h2></td></tr>
 , <a class="el" href="#aed99fd0296a7a13662fc7311ccf7b5d7a06e15744a8bd69fceeeb39ab3614b3f6">VELOCITY</a>
 , <a class="el" href="#aed99fd0296a7a13662fc7311ccf7b5d7ade689e4ce234b4482c6724f7df3cff7f">VARIANTS</a>
 , <a class="el" href="#aed99fd0296a7a13662fc7311ccf7b5d7a6a1b96949fff07860f4424f8c1ee98a7">NOTES</a>
+, <br />
+&#160;&#160;<a class="el" href="#aed99fd0296a7a13662fc7311ccf7b5d7a616a1f5c4ed36080ca954453084aea3b">KEY_START</a>
+, <a class="el" href="#aed99fd0296a7a13662fc7311ccf7b5d7aa8adb6fcb92dec58fb19410eacfdd403">KEY_END</a>
+, <a class="el" href="#aed99fd0296a7a13662fc7311ccf7b5d7a4cc664ddb7c8c070fdf76659ed3d2f70">VEL_START</a>
+, <a class="el" href="#aed99fd0296a7a13662fc7311ccf7b5d7aa4ea20074ef169ac838e33f0238773d7">VEL_END</a>
 <br />
  }</td></tr>
 </table><table class="memberdecls">
@@ -144,6 +150,16 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:a13a046368136057794ba30d9b2c8a861" id="r_a13a046368136057794ba30d9b2c8a861"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a13a046368136057794ba30d9b2c8a861">~ZoneTable</a> ()</td></tr>
 <tr class="memitem:a082557ce83a729bf34211f7744046aad" id="r_a082557ce83a729bf34211f7744046aad"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a082557ce83a729bf34211f7744046aad">setRows</a> (std::vector&lt; <a class="el" href="structscxt_1_1ui_1_1app_1_1shared_1_1ZoneTableRow.html">ZoneTableRow</a> &gt; r)</td></tr>
 <tr class="memitem:a461c28f4a55a6f548550bf079fc54f7a" id="r_a461c28f4a55a6f548550bf079fc54f7a"><td class="memItemLeft" align="right" valign="top">const std::vector&lt; <a class="el" href="structscxt_1_1ui_1_1app_1_1shared_1_1ZoneTableRow.html">ZoneTableRow</a> &gt; &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a461c28f4a55a6f548550bf079fc54f7a">getRows</a> () const</td></tr>
+<tr class="memitem:a8e4c7262226790f26f9b4d0a6460c1f0" id="r_a8e4c7262226790f26f9b4d0a6460c1f0"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a8e4c7262226790f26f9b4d0a6460c1f0">setMultipleSelectionEnabled</a> (bool b)</td></tr>
+<tr class="memitem:aba14c18ee8b6a4e74cf538284d9e5253" id="r_aba14c18ee8b6a4e74cf538284d9e5253"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aba14c18ee8b6a4e74cf538284d9e5253">setSelection</a> (const std::vector&lt; size_t &gt; &amp;sel, std::optional&lt; size_t &gt; lead, bool scrollToLead)</td></tr>
+<tr class="memitem:ab3b19ce01401454a47211aaab8833e3f" id="r_ab3b19ce01401454a47211aaab8833e3f"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ab3b19ce01401454a47211aaab8833e3f">setColumnVisible</a> (<a class="el" href="#aed99fd0296a7a13662fc7311ccf7b5d7">Column</a> c, bool v)</td></tr>
+<tr class="memitem:af3ead1d7ae8c8d91eeaf1191af04fa17" id="r_af3ead1d7ae8c8d91eeaf1191af04fa17"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af3ead1d7ae8c8d91eeaf1191af04fa17">setColumnName</a> (<a class="el" href="#aed99fd0296a7a13662fc7311ccf7b5d7">Column</a> c, const std::string &amp;name)</td></tr>
+<tr class="memitem:ab58edc955b0f0c6845daccee10c74f67" id="r_ab58edc955b0f0c6845daccee10c74f67"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ab58edc955b0f0c6845daccee10c74f67">setColumnWidth</a> (<a class="el" href="#aed99fd0296a7a13662fc7311ccf7b5d7">Column</a> c, int w)</td></tr>
+<tr class="memitem:afe820b51a372d98c2182af6e76d86ac5" id="r_afe820b51a372d98c2182af6e76d86ac5"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#afe820b51a372d98c2182af6e76d86ac5">setFitColumnsToWidth</a> (bool b)</td></tr>
+<tr class="memitem:ae4bb524e3445dbc2dab495d0330587eb" id="r_ae4bb524e3445dbc2dab495d0330587eb"><td class="memItemLeft" align="right" valign="top">juce::ScrollBar *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae4bb524e3445dbc2dab495d0330587eb">getDetachedHorizontalScrollBar</a> ()</td></tr>
+<tr class="memitem:ae995154bd7d45cc3683c89d5a6508a2c" id="r_ae995154bd7d45cc3683c89d5a6508a2c"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae995154bd7d45cc3683c89d5a6508a2c">beginEdit</a> (int sortedRow, int col)</td></tr>
+<tr class="memitem:ae5bc1dbf3a4040ecd33bbf4b0317b0e4" id="r_ae5bc1dbf3a4040ecd33bbf4b0317b0e4"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae5bc1dbf3a4040ecd33bbf4b0317b0e4">beginEditOfGivenRow</a> (size_t given, int col)</td></tr>
+<tr class="memitem:a02826cf4d3f179a97f7fda4771c61007" id="r_a02826cf4d3f179a97f7fda4771c61007"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a02826cf4d3f179a97f7fda4771c61007">isEditing</a> () const</td></tr>
 <tr class="memitem:a31cc081b3c77bc8855de79094fc1da42" id="r_a31cc081b3c77bc8855de79094fc1da42"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a31cc081b3c77bc8855de79094fc1da42">resized</a> () override</td></tr>
 <tr class="memitem:a4f2c219a2cbbd6b61e7c41564dac6169" id="r_a4f2c219a2cbbd6b61e7c41564dac6169"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a4f2c219a2cbbd6b61e7c41564dac6169">paint</a> (juce::Graphics &amp;g) override</td></tr>
 <tr class="memitem:a6eee857b90882fe279043a8e85ea7ad5" id="r_a6eee857b90882fe279043a8e85ea7ad5"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a6eee857b90882fe279043a8e85ea7ad5">onThemeChanged</a> ()</td></tr>
@@ -154,6 +170,12 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:aeb239bdfb2614fbc7a5d8a20356c80e7" id="r_aeb239bdfb2614fbc7a5d8a20356c80e7"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aeb239bdfb2614fbc7a5d8a20356c80e7">paintCell</a> (juce::Graphics &amp;, int row, int col, int w, int h, bool selected) override</td></tr>
 <tr class="memitem:a973060a768830a14e2bae2aac2c2070e" id="r_a973060a768830a14e2bae2aac2c2070e"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a973060a768830a14e2bae2aac2c2070e">sortOrderChanged</a> (int col, bool forwards) override</td></tr>
 <tr class="memitem:afb5ba64d0e305eb8899ccb5b61b576af" id="r_afb5ba64d0e305eb8899ccb5b61b576af"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#afb5ba64d0e305eb8899ccb5b61b576af">cellClicked</a> (int row, int col, const juce::MouseEvent &amp;) override</td></tr>
+<tr class="memitem:a2f805d20bb4503ce3634edb9c4fb6741" id="r_a2f805d20bb4503ce3634edb9c4fb6741"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a2f805d20bb4503ce3634edb9c4fb6741">cellDoubleClicked</a> (int row, int col, const juce::MouseEvent &amp;) override</td></tr>
+<tr class="memitem:a5d17f1d0542e8d80ebd993866d57207d" id="r_a5d17f1d0542e8d80ebd993866d57207d"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a5d17f1d0542e8d80ebd993866d57207d">returnKeyPressed</a> (int lastRowSelected) override</td></tr>
+<tr class="memitem:a8d73e69332e7accc7e6fb18417e32d61" id="r_a8d73e69332e7accc7e6fb18417e32d61"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a8d73e69332e7accc7e6fb18417e32d61">listWasScrolled</a> () override</td></tr>
+<tr class="memitem:a6c5cf5e20ef9a46156e7aa0d5aac5df3" id="r_a6c5cf5e20ef9a46156e7aa0d5aac5df3"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a6c5cf5e20ef9a46156e7aa0d5aac5df3">scrollBarMoved</a> (juce::ScrollBar *bar, double newRangeStart) override</td></tr>
+<tr class="memitem:a8a7a7c4b4d8e5aaf17e8258cefd9dbb4" id="r_a8a7a7c4b4d8e5aaf17e8258cefd9dbb4"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a8a7a7c4b4d8e5aaf17e8258cefd9dbb4">componentMovedOrResized</a> (juce::Component &amp;c, bool wasMoved, bool wasResized) override</td></tr>
+<tr class="memitem:a6350b4b84e9c1b258f017551ad94697b" id="r_a6350b4b84e9c1b258f017551ad94697b"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a6350b4b84e9c1b258f017551ad94697b">selectedRowsChanged</a> (int lastRowSelected) override</td></tr>
 <tr class="memitem:a3fa4becd9ae027bd7b28418d474f8542" id="r_a3fa4becd9ae027bd7b28418d474f8542"><td class="memItemLeft" align="right" valign="top">juce::String&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a3fa4becd9ae027bd7b28418d474f8542">getCellTooltip</a> (int row, int col) override</td></tr>
 <tr class="memitem:ae1f59a25b1d91f7388673e2246529708" id="r_ae1f59a25b1d91f7388673e2246529708"><td class="memItemLeft" align="right" valign="top">juce::String&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae1f59a25b1d91f7388673e2246529708">rowName</a> (int row)</td></tr>
 <tr class="memitem:a135f31f3d704aeefd1e55fca1233a5ff" id="r_a135f31f3d704aeefd1e55fca1233a5ff"><td class="memItemLeft" align="right" valign="top">std::string&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a135f31f3d704aeefd1e55fca1233a5ff">cellText</a> (const <a class="el" href="structscxt_1_1ui_1_1app_1_1shared_1_1ZoneTableRow.html">ZoneTableRow</a> &amp;r, int col) const</td></tr>
@@ -181,6 +203,10 @@ Static Public Member Functions</h2></td></tr>
 <tr class="heading"><td colspan="2"><h2 id="header-pub-attribs" class="groupheader"><a id="pub-attribs" name="pub-attribs"></a>
 Public Attributes</h2></td></tr>
 <tr class="memitem:aa75e8a6883a45e7b111c5b5f190fc3a9" id="r_aa75e8a6883a45e7b111c5b5f190fc3a9"><td class="memItemLeft" align="right" valign="top">std::function&lt; void(size_t)&gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aa75e8a6883a45e7b111c5b5f190fc3a9">onRowClicked</a> {nullptr}</td></tr>
+<tr class="memitem:a089566655669e9a9ae69882f994b72e3" id="r_a089566655669e9a9ae69882f994b72e3"><td class="memItemLeft" align="right" valign="top">std::function&lt; void(const std::vector&lt; size_t &gt; &amp;, std::optional&lt; size_t &gt; lead)&gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a089566655669e9a9ae69882f994b72e3">onSelectionChanged</a></td></tr>
+<tr class="memitem:a9e9eb70d8bb5e0b9c5bfe37c2218c38f" id="r_a9e9eb70d8bb5e0b9c5bfe37c2218c38f"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a9e9eb70d8bb5e0b9c5bfe37c2218c38f">passDeleteKeyToParent</a> {false}</td></tr>
+<tr class="memitem:aa0eb6a1baafe8ed77602aec5a71067ca" id="r_aa0eb6a1baafe8ed77602aec5a71067ca"><td class="memItemLeft" align="right" valign="top">std::set&lt; int &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aa0eb6a1baafe8ed77602aec5a71067ca">editableColumns</a></td></tr>
+<tr class="memitem:a4f356887677040118a4bd947d7d8d664" id="r_a4f356887677040118a4bd947d7d8d664"><td class="memItemLeft" align="right" valign="top">std::function&lt; bool(size_t, <a class="el" href="#aed99fd0296a7a13662fc7311ccf7b5d7">Column</a>, const std::string &amp;)&gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a4f356887677040118a4bd947d7d8d664">onCellEdited</a> {nullptr}</td></tr>
 <tr class="inherit_header pub_attribs_structscxt_1_1ui_1_1app_1_1HasEditor"><td colspan="2" onclick="javascript:dynsection.toggleInherit('pub_attribs_structscxt_1_1ui_1_1app_1_1HasEditor')"><span class="dynarrow"><span class="arrowhead closed"></span></span>Public Attributes inherited from <a class="el" href="structscxt_1_1ui_1_1app_1_1HasEditor.html">HasEditor</a></td></tr>
 <tr class="memitem:a7a92928a81039469a2ce959b39d89d2b inherit pub_attribs_structscxt_1_1ui_1_1app_1_1HasEditor" id="r_a7a92928a81039469a2ce959b39d89d2b"><td class="memItemLeft" align="right" valign="top"><a class="el" href="structscxt_1_1ui_1_1app_1_1SCXTEditor.html">SCXTEditor</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structscxt_1_1ui_1_1app_1_1HasEditor.html#a7a92928a81039469a2ce959b39d89d2b">editor</a> {nullptr}</td></tr>
 </table>
@@ -205,6 +231,10 @@ Public Attributes</h2></td></tr>
 <tr><td class="fieldname"><a id="aed99fd0296a7a13662fc7311ccf7b5d7a06e15744a8bd69fceeeb39ab3614b3f6" name="aed99fd0296a7a13662fc7311ccf7b5d7a06e15744a8bd69fceeeb39ab3614b3f6"></a>VELOCITY&#160;</td><td class="fielddoc"></td></tr>
 <tr><td class="fieldname"><a id="aed99fd0296a7a13662fc7311ccf7b5d7ade689e4ce234b4482c6724f7df3cff7f" name="aed99fd0296a7a13662fc7311ccf7b5d7ade689e4ce234b4482c6724f7df3cff7f"></a>VARIANTS&#160;</td><td class="fielddoc"></td></tr>
 <tr><td class="fieldname"><a id="aed99fd0296a7a13662fc7311ccf7b5d7a6a1b96949fff07860f4424f8c1ee98a7" name="aed99fd0296a7a13662fc7311ccf7b5d7a6a1b96949fff07860f4424f8c1ee98a7"></a>NOTES&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="aed99fd0296a7a13662fc7311ccf7b5d7a616a1f5c4ed36080ca954453084aea3b" name="aed99fd0296a7a13662fc7311ccf7b5d7a616a1f5c4ed36080ca954453084aea3b"></a>KEY_START&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="aed99fd0296a7a13662fc7311ccf7b5d7aa8adb6fcb92dec58fb19410eacfdd403" name="aed99fd0296a7a13662fc7311ccf7b5d7aa8adb6fcb92dec58fb19410eacfdd403"></a>KEY_END&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="aed99fd0296a7a13662fc7311ccf7b5d7a4cc664ddb7c8c070fdf76659ed3d2f70" name="aed99fd0296a7a13662fc7311ccf7b5d7a4cc664ddb7c8c070fdf76659ed3d2f70"></a>VEL_START&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="aed99fd0296a7a13662fc7311ccf7b5d7aa4ea20074ef169ac838e33f0238773d7" name="aed99fd0296a7a13662fc7311ccf7b5d7aa4ea20074ef169ac838e33f0238773d7"></a>VEL_END&#160;</td><td class="fielddoc"></td></tr>
 </table>
 
 </div>
@@ -225,9 +255,9 @@ Public Attributes</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">References <a class="el" href="#aed99fd0296a7a13662fc7311ccf7b5d7aa080685d80f04dc0f10c028c686ea221">GROUP</a>, <a class="el" href="structscxt_1_1ui_1_1app_1_1HasEditor.html#ae7c2e1db62fd864b342d056dfc91fb98">HasEditor::HasEditor()</a>, <a class="el" href="#aed99fd0296a7a13662fc7311ccf7b5d7aadc9989064066307ec2a047eeb661cea">KEYS</a>, <a class="el" href="#aed99fd0296a7a13662fc7311ccf7b5d7a6a1b96949fff07860f4424f8c1ee98a7">NOTES</a>, <a class="el" href="#a6eee857b90882fe279043a8e85ea7ad5">onThemeChanged()</a>, <a class="el" href="#aed99fd0296a7a13662fc7311ccf7b5d7ad41208b99e347d1726824779b11ea11b">ROOT</a>, <a class="el" href="#aed99fd0296a7a13662fc7311ccf7b5d7a48574801b7270ffdadab4b3d77da90a1">SAMPLE</a>, <a class="el" href="#aed99fd0296a7a13662fc7311ccf7b5d7ade689e4ce234b4482c6724f7df3cff7f">VARIANTS</a>, <a class="el" href="#aed99fd0296a7a13662fc7311ccf7b5d7a06e15744a8bd69fceeeb39ab3614b3f6">VELOCITY</a>, and <a class="el" href="#aed99fd0296a7a13662fc7311ccf7b5d7aa7eaefe48c50e03076ec26780d1b8248">ZONE</a>.</p>
+<p class="reference">References <a class="el" href="#aed99fd0296a7a13662fc7311ccf7b5d7aa080685d80f04dc0f10c028c686ea221">GROUP</a>, <a class="el" href="structscxt_1_1ui_1_1app_1_1HasEditor.html#ae7c2e1db62fd864b342d056dfc91fb98">HasEditor::HasEditor()</a>, <a class="el" href="#aed99fd0296a7a13662fc7311ccf7b5d7aa8adb6fcb92dec58fb19410eacfdd403">KEY_END</a>, <a class="el" href="#aed99fd0296a7a13662fc7311ccf7b5d7a616a1f5c4ed36080ca954453084aea3b">KEY_START</a>, <a class="el" href="#aed99fd0296a7a13662fc7311ccf7b5d7aadc9989064066307ec2a047eeb661cea">KEYS</a>, <a class="el" href="#aed99fd0296a7a13662fc7311ccf7b5d7a6a1b96949fff07860f4424f8c1ee98a7">NOTES</a>, <a class="el" href="#a6eee857b90882fe279043a8e85ea7ad5">onThemeChanged()</a>, <a class="el" href="#aed99fd0296a7a13662fc7311ccf7b5d7ad41208b99e347d1726824779b11ea11b">ROOT</a>, <a class="el" href="#aed99fd0296a7a13662fc7311ccf7b5d7a48574801b7270ffdadab4b3d77da90a1">SAMPLE</a>, <a class="el" href="#aed99fd0296a7a13662fc7311ccf7b5d7ade689e4ce234b4482c6724f7df3cff7f">VARIANTS</a>, <a class="el" href="#aed99fd0296a7a13662fc7311ccf7b5d7aa4ea20074ef169ac838e33f0238773d7">VEL_END</a>, <a class="el" href="#aed99fd0296a7a13662fc7311ccf7b5d7a4cc664ddb7c8c070fdf76659ed3d2f70">VEL_START</a>, <a class="el" href="#aed99fd0296a7a13662fc7311ccf7b5d7a06e15744a8bd69fceeeb39ab3614b3f6">VELOCITY</a>, and <a class="el" href="#aed99fd0296a7a13662fc7311ccf7b5d7aa7eaefe48c50e03076ec26780d1b8248">ZONE</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="structscxt_1_1ui_1_1app_1_1shared_1_1ZoneTable_1_1Table.html#a999a46f29df6b413cfe834952bb57ed3">ZoneTable::Table::Table()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="structscxt_1_1ui_1_1app_1_1shared_1_1ZoneTable_1_1CellEditor.html#afd282b0c57f4c03d712b5af680ab2233">ZoneTable::CellEditor::CellEditor()</a>, and <a class="el" href="structscxt_1_1ui_1_1app_1_1shared_1_1ZoneTable_1_1Table.html#a999a46f29df6b413cfe834952bb57ed3">ZoneTable::Table::Table()</a>.</p>
 
 </div>
 </div>
@@ -264,6 +294,8 @@ Public Attributes</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
+<p class="reference">References <a class="el" href="#a02826cf4d3f179a97f7fda4771c61007">isEditing()</a>, and <a class="el" href="#a089566655669e9a9ae69882f994b72e3">onSelectionChanged</a>.</p>
+
 </div>
 </div>
 <a id="a461c28f4a55a6f548550bf079fc54f7a" name="a461c28f4a55a6f548550bf079fc54f7a"></a>
@@ -280,6 +312,213 @@ Public Attributes</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
+
+</div>
+</div>
+<a id="a8e4c7262226790f26f9b4d0a6460c1f0" name="a8e4c7262226790f26f9b4d0a6460c1f0"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8e4c7262226790f26f9b4d0a6460c1f0">&#9670;&#160;</a></span>setMultipleSelectionEnabled()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void setMultipleSelectionEnabled </td>
+          <td>(</td>
+          <td class="paramtype">bool</td>          <td class="paramname"><span class="paramname"><em>b</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="aba14c18ee8b6a4e74cf538284d9e5253" name="aba14c18ee8b6a4e74cf538284d9e5253"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aba14c18ee8b6a4e74cf538284d9e5253">&#9670;&#160;</a></span>setSelection()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void setSelection </td>
+          <td>(</td>
+          <td class="paramtype">const std::vector&lt; size_t &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>sel</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">std::optional&lt; size_t &gt;</td>          <td class="paramname"><span class="paramname"><em>lead</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">bool</td>          <td class="paramname"><span class="paramname"><em>scrollToLead</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="ab3b19ce01401454a47211aaab8833e3f" name="ab3b19ce01401454a47211aaab8833e3f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab3b19ce01401454a47211aaab8833e3f">&#9670;&#160;</a></span>setColumnVisible()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void setColumnVisible </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="#aed99fd0296a7a13662fc7311ccf7b5d7">Column</a></td>          <td class="paramname"><span class="paramname"><em>c</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">bool</td>          <td class="paramname"><span class="paramname"><em>v</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="af3ead1d7ae8c8d91eeaf1191af04fa17" name="af3ead1d7ae8c8d91eeaf1191af04fa17"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af3ead1d7ae8c8d91eeaf1191af04fa17">&#9670;&#160;</a></span>setColumnName()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void setColumnName </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="#aed99fd0296a7a13662fc7311ccf7b5d7">Column</a></td>          <td class="paramname"><span class="paramname"><em>c</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const std::string &amp;</td>          <td class="paramname"><span class="paramname"><em>name</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="ab58edc955b0f0c6845daccee10c74f67" name="ab58edc955b0f0c6845daccee10c74f67"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab58edc955b0f0c6845daccee10c74f67">&#9670;&#160;</a></span>setColumnWidth()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void setColumnWidth </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="#aed99fd0296a7a13662fc7311ccf7b5d7">Column</a></td>          <td class="paramname"><span class="paramname"><em>c</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>w</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="afe820b51a372d98c2182af6e76d86ac5" name="afe820b51a372d98c2182af6e76d86ac5"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#afe820b51a372d98c2182af6e76d86ac5">&#9670;&#160;</a></span>setFitColumnsToWidth()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void setFitColumnsToWidth </td>
+          <td>(</td>
+          <td class="paramtype">bool</td>          <td class="paramname"><span class="paramname"><em>b</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="ae4bb524e3445dbc2dab495d0330587eb" name="ae4bb524e3445dbc2dab495d0330587eb"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae4bb524e3445dbc2dab495d0330587eb">&#9670;&#160;</a></span>getDetachedHorizontalScrollBar()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">juce::ScrollBar * getDetachedHorizontalScrollBar </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="ae995154bd7d45cc3683c89d5a6508a2c" name="ae995154bd7d45cc3683c89d5a6508a2c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae995154bd7d45cc3683c89d5a6508a2c">&#9670;&#160;</a></span>beginEdit()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void beginEdit </td>
+          <td>(</td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>sortedRow</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>col</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="reference">References <a class="el" href="#a135f31f3d704aeefd1e55fca1233a5ff">cellText()</a>, <a class="el" href="#aa0eb6a1baafe8ed77602aec5a71067ca">editableColumns</a>, <a class="el" href="#a02826cf4d3f179a97f7fda4771c61007">isEditing()</a>, and <a class="el" href="#a4f356887677040118a4bd947d7d8d664">onCellEdited</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="#ae5bc1dbf3a4040ecd33bbf4b0317b0e4">beginEditOfGivenRow()</a>, <a class="el" href="#a2f805d20bb4503ce3634edb9c4fb6741">cellDoubleClicked()</a>, and <a class="el" href="#a5d17f1d0542e8d80ebd993866d57207d">returnKeyPressed()</a>.</p>
+
+</div>
+</div>
+<a id="ae5bc1dbf3a4040ecd33bbf4b0317b0e4" name="ae5bc1dbf3a4040ecd33bbf4b0317b0e4"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae5bc1dbf3a4040ecd33bbf4b0317b0e4">&#9670;&#160;</a></span>beginEditOfGivenRow()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void beginEditOfGivenRow </td>
+          <td>(</td>
+          <td class="paramtype">size_t</td>          <td class="paramname"><span class="paramname"><em>given</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>col</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="reference">References <a class="el" href="#ae995154bd7d45cc3683c89d5a6508a2c">beginEdit()</a>.</p>
+
+</div>
+</div>
+<a id="a02826cf4d3f179a97f7fda4771c61007" name="a02826cf4d3f179a97f7fda4771c61007"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a02826cf4d3f179a97f7fda4771c61007">&#9670;&#160;</a></span>isEditing()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool isEditing </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="reference">Referenced by <a class="el" href="#ae995154bd7d45cc3683c89d5a6508a2c">beginEdit()</a>, and <a class="el" href="#a082557ce83a729bf34211f7744046aad">setRows()</a>.</p>
 
 </div>
 </div>
@@ -526,7 +765,7 @@ Public Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">References <a class="el" href="#a135f31f3d704aeefd1e55fca1233a5ff">cellText()</a>, <a class="el" href="structscxt_1_1ui_1_1app_1_1HasEditor.html#a7a92928a81039469a2ce959b39d89d2b">HasEditor::editor</a>, <a class="el" href="#aed99fd0296a7a13662fc7311ccf7b5d7aa080685d80f04dc0f10c028c686ea221">GROUP</a>, <a class="el" href="#aed99fd0296a7a13662fc7311ccf7b5d7aadc9989064066307ec2a047eeb661cea">KEYS</a>, <a class="el" href="#aed99fd0296a7a13662fc7311ccf7b5d7a6a1b96949fff07860f4424f8c1ee98a7">NOTES</a>, <a class="el" href="#aed99fd0296a7a13662fc7311ccf7b5d7ad41208b99e347d1726824779b11ea11b">ROOT</a>, <a class="el" href="#aed99fd0296a7a13662fc7311ccf7b5d7ade689e4ce234b4482c6724f7df3cff7f">VARIANTS</a>, and <a class="el" href="#aed99fd0296a7a13662fc7311ccf7b5d7a06e15744a8bd69fceeeb39ab3614b3f6">VELOCITY</a>.</p>
+<p class="reference">References <a class="el" href="#a135f31f3d704aeefd1e55fca1233a5ff">cellText()</a>, <a class="el" href="structscxt_1_1ui_1_1app_1_1HasEditor.html#a7a92928a81039469a2ce959b39d89d2b">HasEditor::editor</a>, <a class="el" href="#aed99fd0296a7a13662fc7311ccf7b5d7aa080685d80f04dc0f10c028c686ea221">GROUP</a>, <a class="el" href="#aed99fd0296a7a13662fc7311ccf7b5d7aa8adb6fcb92dec58fb19410eacfdd403">KEY_END</a>, <a class="el" href="#aed99fd0296a7a13662fc7311ccf7b5d7a616a1f5c4ed36080ca954453084aea3b">KEY_START</a>, <a class="el" href="#aed99fd0296a7a13662fc7311ccf7b5d7aadc9989064066307ec2a047eeb661cea">KEYS</a>, <a class="el" href="#aed99fd0296a7a13662fc7311ccf7b5d7a6a1b96949fff07860f4424f8c1ee98a7">NOTES</a>, <a class="el" href="#aed99fd0296a7a13662fc7311ccf7b5d7ad41208b99e347d1726824779b11ea11b">ROOT</a>, <a class="el" href="#aed99fd0296a7a13662fc7311ccf7b5d7ade689e4ce234b4482c6724f7df3cff7f">VARIANTS</a>, <a class="el" href="#aed99fd0296a7a13662fc7311ccf7b5d7aa4ea20074ef169ac838e33f0238773d7">VEL_END</a>, <a class="el" href="#aed99fd0296a7a13662fc7311ccf7b5d7a4cc664ddb7c8c070fdf76659ed3d2f70">VEL_START</a>, and <a class="el" href="#aed99fd0296a7a13662fc7311ccf7b5d7a06e15744a8bd69fceeeb39ab3614b3f6">VELOCITY</a>.</p>
 
 </div>
 </div>
@@ -556,6 +795,8 @@ Public Attributes</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
+
+<p class="reference">References <a class="el" href="#a089566655669e9a9ae69882f994b72e3">onSelectionChanged</a>.</p>
 
 </div>
 </div>
@@ -595,6 +836,184 @@ Public Attributes</h2></td></tr>
 
 </div>
 </div>
+<a id="a2f805d20bb4503ce3634edb9c4fb6741" name="a2f805d20bb4503ce3634edb9c4fb6741"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2f805d20bb4503ce3634edb9c4fb6741">&#9670;&#160;</a></span>cellDoubleClicked()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void cellDoubleClicked </td>
+          <td>(</td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>row</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>col</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const juce::MouseEvent &amp;</td>          <td class="paramname"><span class="paramname"><em></em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel override">override</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="reference">References <a class="el" href="#ae995154bd7d45cc3683c89d5a6508a2c">beginEdit()</a>.</p>
+
+</div>
+</div>
+<a id="a5d17f1d0542e8d80ebd993866d57207d" name="a5d17f1d0542e8d80ebd993866d57207d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5d17f1d0542e8d80ebd993866d57207d">&#9670;&#160;</a></span>returnKeyPressed()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void returnKeyPressed </td>
+          <td>(</td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>lastRowSelected</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel override">override</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="reference">References <a class="el" href="#ae995154bd7d45cc3683c89d5a6508a2c">beginEdit()</a>.</p>
+
+</div>
+</div>
+<a id="a8d73e69332e7accc7e6fb18417e32d61" name="a8d73e69332e7accc7e6fb18417e32d61"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8d73e69332e7accc7e6fb18417e32d61">&#9670;&#160;</a></span>listWasScrolled()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void listWasScrolled </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel override">override</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a6c5cf5e20ef9a46156e7aa0d5aac5df3" name="a6c5cf5e20ef9a46156e7aa0d5aac5df3"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6c5cf5e20ef9a46156e7aa0d5aac5df3">&#9670;&#160;</a></span>scrollBarMoved()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void scrollBarMoved </td>
+          <td>(</td>
+          <td class="paramtype">juce::ScrollBar *</td>          <td class="paramname"><span class="paramname"><em>bar</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>newRangeStart</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel override">override</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a8a7a7c4b4d8e5aaf17e8258cefd9dbb4" name="a8a7a7c4b4d8e5aaf17e8258cefd9dbb4"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8a7a7c4b4d8e5aaf17e8258cefd9dbb4">&#9670;&#160;</a></span>componentMovedOrResized()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void componentMovedOrResized </td>
+          <td>(</td>
+          <td class="paramtype">juce::Component &amp;</td>          <td class="paramname"><span class="paramname"><em>c</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">bool</td>          <td class="paramname"><span class="paramname"><em>wasMoved</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">bool</td>          <td class="paramname"><span class="paramname"><em>wasResized</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel override">override</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a6350b4b84e9c1b258f017551ad94697b" name="a6350b4b84e9c1b258f017551ad94697b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6350b4b84e9c1b258f017551ad94697b">&#9670;&#160;</a></span>selectedRowsChanged()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void selectedRowsChanged </td>
+          <td>(</td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>lastRowSelected</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel override">override</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="reference">References <a class="el" href="#a089566655669e9a9ae69882f994b72e3">onSelectionChanged</a>.</p>
+
+</div>
+</div>
 <a id="a3fa4becd9ae027bd7b28418d474f8542" name="a3fa4becd9ae027bd7b28418d474f8542"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a3fa4becd9ae027bd7b28418d474f8542">&#9670;&#160;</a></span>getCellTooltip()</h2>
 
@@ -622,7 +1041,7 @@ Public Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">References <a class="el" href="#a135f31f3d704aeefd1e55fca1233a5ff">cellText()</a>.</p>
+<p class="reference">References <a class="el" href="#a135f31f3d704aeefd1e55fca1233a5ff">cellText()</a>, <a class="el" href="#aed99fd0296a7a13662fc7311ccf7b5d7a48574801b7270ffdadab4b3d77da90a1">SAMPLE</a>, and <a class="el" href="#aed99fd0296a7a13662fc7311ccf7b5d7aa7eaefe48c50e03076ec26780d1b8248">ZONE</a>.</p>
 
 </div>
 </div>
@@ -664,9 +1083,9 @@ Public Attributes</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">References <a class="el" href="#aed99fd0296a7a13662fc7311ccf7b5d7aa080685d80f04dc0f10c028c686ea221">GROUP</a>, <a class="el" href="structscxt_1_1ui_1_1app_1_1shared_1_1ZoneTableRow.html#a5ee53031ad7d76a5fa778ed3f3905e6b">ZoneTableRow::group</a>, <a class="el" href="structscxt_1_1ui_1_1app_1_1shared_1_1ZoneTableRow.html#a35ace404aa7ccc6d69cef60dbed0db00">ZoneTableRow::keyEnd</a>, <a class="el" href="#a91eed3a77cb3912eac2311febf2d7205">keyName()</a>, <a class="el" href="#aed99fd0296a7a13662fc7311ccf7b5d7aadc9989064066307ec2a047eeb661cea">KEYS</a>, <a class="el" href="structscxt_1_1ui_1_1app_1_1shared_1_1ZoneTableRow.html#ad845463090e55df5626f0a700c31f49f">ZoneTableRow::keyStart</a>, <a class="el" href="#aed99fd0296a7a13662fc7311ccf7b5d7a6a1b96949fff07860f4424f8c1ee98a7">NOTES</a>, <a class="el" href="structscxt_1_1ui_1_1app_1_1shared_1_1ZoneTableRow.html#a3942906d2faa3e8465e97b44a9177187">ZoneTableRow::notes</a>, <a class="el" href="#aed99fd0296a7a13662fc7311ccf7b5d7ad41208b99e347d1726824779b11ea11b">ROOT</a>, <a class="el" href="structscxt_1_1ui_1_1app_1_1shared_1_1ZoneTableRow.html#a3e0aa359403df804e342d35f13a5e8c3">ZoneTableRow::rootKey</a>, <a class="el" href="#aed99fd0296a7a13662fc7311ccf7b5d7a48574801b7270ffdadab4b3d77da90a1">SAMPLE</a>, <a class="el" href="structscxt_1_1ui_1_1app_1_1shared_1_1ZoneTableRow.html#a57f90c96bc66f332847a61d1b490ecdb">ZoneTableRow::sample</a>, <a class="el" href="#aed99fd0296a7a13662fc7311ccf7b5d7ade689e4ce234b4482c6724f7df3cff7f">VARIANTS</a>, <a class="el" href="structscxt_1_1ui_1_1app_1_1shared_1_1ZoneTableRow.html#aed871cc2d7cd6f7035d204bb66c5c326">ZoneTableRow::variants</a>, <a class="el" href="structscxt_1_1ui_1_1app_1_1shared_1_1ZoneTableRow.html#a73ef1ddb7c0abd7188ecb5e87d82c375">ZoneTableRow::velEnd</a>, <a class="el" href="#aed99fd0296a7a13662fc7311ccf7b5d7a06e15744a8bd69fceeeb39ab3614b3f6">VELOCITY</a>, <a class="el" href="structscxt_1_1ui_1_1app_1_1shared_1_1ZoneTableRow.html#a537ffb9fb59eed2d45e57fee7203a096">ZoneTableRow::velStart</a>, <a class="el" href="#aed99fd0296a7a13662fc7311ccf7b5d7aa7eaefe48c50e03076ec26780d1b8248">ZONE</a>, and <a class="el" href="structscxt_1_1ui_1_1app_1_1shared_1_1ZoneTableRow.html#ae6515c735a8f16dbc4a1aebecee90d2b">ZoneTableRow::zone</a>.</p>
+<p class="reference">References <a class="el" href="#aed99fd0296a7a13662fc7311ccf7b5d7aa080685d80f04dc0f10c028c686ea221">GROUP</a>, <a class="el" href="structscxt_1_1ui_1_1app_1_1shared_1_1ZoneTableRow.html#a5ee53031ad7d76a5fa778ed3f3905e6b">ZoneTableRow::group</a>, <a class="el" href="#aed99fd0296a7a13662fc7311ccf7b5d7aa8adb6fcb92dec58fb19410eacfdd403">KEY_END</a>, <a class="el" href="#aed99fd0296a7a13662fc7311ccf7b5d7a616a1f5c4ed36080ca954453084aea3b">KEY_START</a>, <a class="el" href="structscxt_1_1ui_1_1app_1_1shared_1_1ZoneTableRow.html#a35ace404aa7ccc6d69cef60dbed0db00">ZoneTableRow::keyEnd</a>, <a class="el" href="#a91eed3a77cb3912eac2311febf2d7205">keyName()</a>, <a class="el" href="#aed99fd0296a7a13662fc7311ccf7b5d7aadc9989064066307ec2a047eeb661cea">KEYS</a>, <a class="el" href="structscxt_1_1ui_1_1app_1_1shared_1_1ZoneTableRow.html#ad845463090e55df5626f0a700c31f49f">ZoneTableRow::keyStart</a>, <a class="el" href="#aed99fd0296a7a13662fc7311ccf7b5d7a6a1b96949fff07860f4424f8c1ee98a7">NOTES</a>, <a class="el" href="structscxt_1_1ui_1_1app_1_1shared_1_1ZoneTableRow.html#a3942906d2faa3e8465e97b44a9177187">ZoneTableRow::notes</a>, <a class="el" href="#aed99fd0296a7a13662fc7311ccf7b5d7ad41208b99e347d1726824779b11ea11b">ROOT</a>, <a class="el" href="structscxt_1_1ui_1_1app_1_1shared_1_1ZoneTableRow.html#a3e0aa359403df804e342d35f13a5e8c3">ZoneTableRow::rootKey</a>, <a class="el" href="#aed99fd0296a7a13662fc7311ccf7b5d7a48574801b7270ffdadab4b3d77da90a1">SAMPLE</a>, <a class="el" href="structscxt_1_1ui_1_1app_1_1shared_1_1ZoneTableRow.html#a57f90c96bc66f332847a61d1b490ecdb">ZoneTableRow::sample</a>, <a class="el" href="#aed99fd0296a7a13662fc7311ccf7b5d7ade689e4ce234b4482c6724f7df3cff7f">VARIANTS</a>, <a class="el" href="structscxt_1_1ui_1_1app_1_1shared_1_1ZoneTableRow.html#aed871cc2d7cd6f7035d204bb66c5c326">ZoneTableRow::variants</a>, <a class="el" href="#aed99fd0296a7a13662fc7311ccf7b5d7aa4ea20074ef169ac838e33f0238773d7">VEL_END</a>, <a class="el" href="#aed99fd0296a7a13662fc7311ccf7b5d7a4cc664ddb7c8c070fdf76659ed3d2f70">VEL_START</a>, <a class="el" href="structscxt_1_1ui_1_1app_1_1shared_1_1ZoneTableRow.html#a73ef1ddb7c0abd7188ecb5e87d82c375">ZoneTableRow::velEnd</a>, <a class="el" href="#aed99fd0296a7a13662fc7311ccf7b5d7a06e15744a8bd69fceeeb39ab3614b3f6">VELOCITY</a>, <a class="el" href="structscxt_1_1ui_1_1app_1_1shared_1_1ZoneTableRow.html#a537ffb9fb59eed2d45e57fee7203a096">ZoneTableRow::velStart</a>, <a class="el" href="#aed99fd0296a7a13662fc7311ccf7b5d7aa7eaefe48c50e03076ec26780d1b8248">ZONE</a>, and <a class="el" href="structscxt_1_1ui_1_1app_1_1shared_1_1ZoneTableRow.html#ae6515c735a8f16dbc4a1aebecee90d2b">ZoneTableRow::zone</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="#a3fa4becd9ae027bd7b28418d474f8542">getCellTooltip()</a>, <a class="el" href="#aeb239bdfb2614fbc7a5d8a20356c80e7">paintCell()</a>, and <a class="el" href="#ae1f59a25b1d91f7388673e2246529708">rowName()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="#ae995154bd7d45cc3683c89d5a6508a2c">beginEdit()</a>, <a class="el" href="#a3fa4becd9ae027bd7b28418d474f8542">getCellTooltip()</a>, <a class="el" href="#aeb239bdfb2614fbc7a5d8a20356c80e7">paintCell()</a>, and <a class="el" href="#ae1f59a25b1d91f7388673e2246529708">rowName()</a>.</p>
 
 </div>
 </div>
@@ -693,6 +1112,8 @@ Public Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
+<p class="reference">References <a class="el" href="namespacescxt_1_1engine_1_1mapping__text.html#a91eed3a77cb3912eac2311febf2d7205">scxt::engine::mapping_text::keyName()</a>.</p>
+
 <p class="reference">Referenced by <a class="el" href="#a135f31f3d704aeefd1e55fca1233a5ff">cellText()</a>.</p>
 
 </div>
@@ -711,6 +1132,70 @@ Public Attributes</h2></td></tr>
 </div><div class="memdoc">
 
 <p class="reference">Referenced by <a class="el" href="#afb5ba64d0e305eb8899ccb5b61b576af">cellClicked()</a>.</p>
+
+</div>
+</div>
+<a id="a089566655669e9a9ae69882f994b72e3" name="a089566655669e9a9ae69882f994b72e3"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a089566655669e9a9ae69882f994b72e3">&#9670;&#160;</a></span>onSelectionChanged</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::function&lt;void(const std::vector&lt;size_t&gt; &amp;, std::optional&lt;size_t&gt; lead)&gt; onSelectionChanged</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<b>Initial value:</b><div class="fragment"><div class="line">{</div>
+<div class="line">        <span class="keyword">nullptr</span>}</div>
+</div><!-- fragment -->
+<p class="reference">Referenced by <a class="el" href="#a6350b4b84e9c1b258f017551ad94697b">selectedRowsChanged()</a>, <a class="el" href="#a082557ce83a729bf34211f7744046aad">setRows()</a>, and <a class="el" href="#a973060a768830a14e2bae2aac2c2070e">sortOrderChanged()</a>.</p>
+
+</div>
+</div>
+<a id="a9e9eb70d8bb5e0b9c5bfe37c2218c38f" name="a9e9eb70d8bb5e0b9c5bfe37c2218c38f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9e9eb70d8bb5e0b9c5bfe37c2218c38f">&#9670;&#160;</a></span>passDeleteKeyToParent</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool passDeleteKeyToParent {false}</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="aa0eb6a1baafe8ed77602aec5a71067ca" name="aa0eb6a1baafe8ed77602aec5a71067ca"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa0eb6a1baafe8ed77602aec5a71067ca">&#9670;&#160;</a></span>editableColumns</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::set&lt;int&gt; editableColumns</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="reference">Referenced by <a class="el" href="#ae995154bd7d45cc3683c89d5a6508a2c">beginEdit()</a>.</p>
+
+</div>
+</div>
+<a id="a4f356887677040118a4bd947d7d8d664" name="a4f356887677040118a4bd947d7d8d664"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4f356887677040118a4bd947d7d8d664">&#9670;&#160;</a></span>onCellEdited</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::function&lt;bool(size_t, <a class="el" href="#aed99fd0296a7a13662fc7311ccf7b5d7">Column</a>, const std::string &amp;)&gt; onCellEdited {nullptr}</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="reference">Referenced by <a class="el" href="#ae995154bd7d45cc3683c89d5a6508a2c">beginEdit()</a>.</p>
 
 </div>
 </div>

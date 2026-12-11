@@ -129,9 +129,10 @@ var searchData=
   ['curveshape_126',['curveShape',['../structscxt_1_1modulation_1_1modulators_1_1CurveLFO.html#ac10363992a101ae5895558f77865d6db',1,'scxt::modulation::modulators::CurveLFO']]],
   ['custom_127',['custom',['../structscxt_1_1perf_1_1SequenceSpec.html#a8ba10bc36dde548e820e54b23b7b1d53',1,'scxt::perf::SequenceSpec']]],
   ['custom_5fcolormap_5fid_128',['CUSTOM_COLORMAP_ID',['../structscxt_1_1ui_1_1theme_1_1ColorMap.html#ad2a237e1179db088a9a2252e780b9322',1,'scxt::ui::theme::ColorMap']]],
-  ['cutoff_129',['cutoff',['../structscxt_1_1akai__support_1_1FILTER.html#a689d9681834b45d546f92f38f02a97ca',1,'scxt::akai_support::FILTER::cutoff'],['../structscxt_1_1import__support_1_1FilterArgs.html#a767c63a3e97d88466076a04451a2ea8c',1,'scxt::import_support::FilterArgs::cutoff']]],
-  ['cutoffoffset_130',['cutoffOffset',['../structscxt_1_1exs__support_1_1EXSGroup.html#a094a26d6ded5fbf06b4f8e156f2586d0',1,'scxt::exs_support::EXSGroup']]],
-  ['cyclea_131',['cycleA',['../structscxt_1_1ui_1_1app_1_1edit__screen_1_1StepLFOPane.html#a65e7ef6065050d88983a7163011cd76d',1,'scxt::ui::app::edit_screen::StepLFOPane']]],
-  ['cycleb_132',['cycleB',['../structscxt_1_1ui_1_1app_1_1edit__screen_1_1StepLFOPane.html#a1caefc1205f18f0f31efc918666f48b6',1,'scxt::ui::app::edit_screen::StepLFOPane']]],
-  ['cycleselapsed_133',['cyclesElapsed',['../structscxt_1_1modulation_1_1modulators_1_1CurveLFO.html#ab5b121321d204670b9ae61b6e38ab881',1,'scxt::modulation::modulators::CurveLFO']]]
+  ['customglyph_129',['customGlyph',['../structscxt_1_1ui_1_1app_1_1edit__screen_1_1GlyphToggleButton.html#acec4031754f12ebc28ff1e2973a38584',1,'scxt::ui::app::edit_screen::GlyphToggleButton']]],
+  ['cutoff_130',['cutoff',['../structscxt_1_1akai__support_1_1FILTER.html#a689d9681834b45d546f92f38f02a97ca',1,'scxt::akai_support::FILTER::cutoff'],['../structscxt_1_1import__support_1_1FilterArgs.html#a767c63a3e97d88466076a04451a2ea8c',1,'scxt::import_support::FilterArgs::cutoff']]],
+  ['cutoffoffset_131',['cutoffOffset',['../structscxt_1_1exs__support_1_1EXSGroup.html#a094a26d6ded5fbf06b4f8e156f2586d0',1,'scxt::exs_support::EXSGroup']]],
+  ['cyclea_132',['cycleA',['../structscxt_1_1ui_1_1app_1_1edit__screen_1_1StepLFOPane.html#a65e7ef6065050d88983a7163011cd76d',1,'scxt::ui::app::edit_screen::StepLFOPane']]],
+  ['cycleb_133',['cycleB',['../structscxt_1_1ui_1_1app_1_1edit__screen_1_1StepLFOPane.html#a1caefc1205f18f0f31efc918666f48b6',1,'scxt::ui::app::edit_screen::StepLFOPane']]],
+  ['cycleselapsed_134',['cyclesElapsed',['../structscxt_1_1modulation_1_1modulators_1_1CurveLFO.html#ab5b121321d204670b9ae61b6e38ab881',1,'scxt::modulation::modulators::CurveLFO']]]
 ];
