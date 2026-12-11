@@ -126,7 +126,7 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:a3848bcbdd29e797cc980d3243b0d1403" id="r_a3848bcbdd29e797cc980d3243b0d1403"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a3848bcbdd29e797cc980d3243b0d1403">setWorkItemList</a> (const std::vector&lt; <a class="el" href="structscxt_1_1engine_1_1MissingResolutionWorkItem.html">engine::MissingResolutionWorkItem</a> &gt; &amp;l)</td></tr>
 <tr class="memitem:a346b1981e17628ab5248d1d20261b14b" id="r_a346b1981e17628ab5248d1d20261b14b"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a346b1981e17628ab5248d1d20261b14b">resolveItem</a> (int idx)</td></tr>
 <tr class="memitem:a57ceae81dc9b31ea7fc82f3a98cbeb79" id="r_a57ceae81dc9b31ea7fc82f3a98cbeb79"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a57ceae81dc9b31ea7fc82f3a98cbeb79">applyResolution</a> (int idx, const fs::path &amp;toThis)</td></tr>
-<tr class="memitem:a73523e62a50c96b51035ac39bf108c68" id="r_a73523e62a50c96b51035ac39bf108c68"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a73523e62a50c96b51035ac39bf108c68">applyDirectoryResolution</a> (std::vector&lt; <a class="el" href="structscxt_1_1engine_1_1MissingResolutionWorkItem.html">engine::MissingResolutionWorkItem</a> &gt; indexes, const fs::path &amp;newParent)</td></tr>
+<tr class="memitem:afb7be6eb04a1366545c3adf69cd322fb" id="r_afb7be6eb04a1366545c3adf69cd322fb"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#afb7be6eb04a1366545c3adf69cd322fb">applyDirectoryResolution</a> (const std::vector&lt; std::pair&lt; <a class="el" href="structscxt_1_1engine_1_1MissingResolutionWorkItem.html">engine::MissingResolutionWorkItem</a>, fs::path &gt; &gt; &amp;moves)</td></tr>
 <tr class="memitem:a9b2f9ce43d3483ce5e6bfcf7ce1f5f91" id="r_a9b2f9ce43d3483ce5e6bfcf7ce1f5f91"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a9b2f9ce43d3483ce5e6bfcf7ce1f5f91">JUCE_DECLARE_NON_COPYABLE_WITH_LEAK_DETECTOR</a> (<a class="el" href="#a0fc12507152945b66e620ccdfdb4811c">MissingResolutionScreen</a>)</td></tr>
 <tr class="inherit_header pub_methods_structscxt_1_1ui_1_1app_1_1HasEditor"><td colspan="2" onclick="javascript:dynsection.toggleInherit('pub_methods_structscxt_1_1ui_1_1app_1_1HasEditor')"><span class="dynarrow"><span class="arrowhead closed"></span></span>Public Member Functions inherited from <a class="el" href="structscxt_1_1ui_1_1app_1_1HasEditor.html">HasEditor</a></td></tr>
 <tr class="memitem:ae7c2e1db62fd864b342d056dfc91fb98 inherit pub_methods_structscxt_1_1ui_1_1app_1_1HasEditor" id="r_ae7c2e1db62fd864b342d056dfc91fb98"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structscxt_1_1ui_1_1app_1_1HasEditor.html#ae7c2e1db62fd864b342d056dfc91fb98">HasEditor</a> (<a class="el" href="structscxt_1_1ui_1_1app_1_1SCXTEditor.html">SCXTEditor</a> *e)</td></tr>
@@ -327,12 +327,12 @@ Public Attributes</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">References <a class="el" href="#a73523e62a50c96b51035ac39bf108c68">applyDirectoryResolution()</a>, <a class="el" href="#ace32387549eab66fba10830c69a06e20">contentsArea</a>, <a class="el" href="structscxt_1_1ui_1_1app_1_1HasEditor.html#a3a5c220394e639a91b7a0b5f6006a339">HasEditor::sendToSerialization()</a>, and <a class="el" href="#acb277d678ffd50e1e9ca372fe3077bc3">workItems</a>.</p>
+<p class="reference">References <a class="el" href="#afb7be6eb04a1366545c3adf69cd322fb">applyDirectoryResolution()</a>, <a class="el" href="namespacescxt_1_1infrastructure.html#a6a1d915bf235dd161f55938ffdc77804">scxt::infrastructure::caseInsensitiveResolve()</a>, <a class="el" href="#ace32387549eab66fba10830c69a06e20">contentsArea</a>, <a class="el" href="structscxt_1_1ui_1_1app_1_1HasEditor.html#a3a5c220394e639a91b7a0b5f6006a339">HasEditor::sendToSerialization()</a>, and <a class="el" href="#acb277d678ffd50e1e9ca372fe3077bc3">workItems</a>.</p>
 
 </div>
 </div>
-<a id="a73523e62a50c96b51035ac39bf108c68" name="a73523e62a50c96b51035ac39bf108c68"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a73523e62a50c96b51035ac39bf108c68">&#9670;&#160;</a></span>applyDirectoryResolution()</h2>
+<a id="afb7be6eb04a1366545c3adf69cd322fb" name="afb7be6eb04a1366545c3adf69cd322fb"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#afb7be6eb04a1366545c3adf69cd322fb">&#9670;&#160;</a></span>applyDirectoryResolution()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -340,12 +340,8 @@ Public Attributes</h2></td></tr>
         <tr>
           <td class="memname">void applyDirectoryResolution </td>
           <td>(</td>
-          <td class="paramtype">std::vector&lt; <a class="el" href="structscxt_1_1engine_1_1MissingResolutionWorkItem.html">engine::MissingResolutionWorkItem</a> &gt;</td>          <td class="paramname"><span class="paramname"><em>indexes</em></span>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
+          <td class="paramtype">const std::vector&lt; std::pair&lt; <a class="el" href="structscxt_1_1engine_1_1MissingResolutionWorkItem.html">engine::MissingResolutionWorkItem</a>, fs::path &gt; &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>moves</em></span></td><td>)</td>
           <td></td>
-          <td class="paramtype">const fs::path &amp;</td>          <td class="paramname"><span class="paramname"><em>newParent</em></span>&#160;)</td>
         </tr>
       </table>
 </div><div class="memdoc">
