@@ -44,7 +44,7 @@ var searchData=
   ['filtermode_41',['filterMode',['../structscxt_1_1ui_1_1app_1_1browser__ui_1_1DriveArea.html#a20054ba02a502a9e7adb676354aff1e5',1,'scxt::ui::app::browser_ui::DriveArea']]],
   ['filters_42',['filters',['../structscxt_1_1akai__support_1_1KEYGROUP.html#a1e5324c791924f4c2f293da602fa2df3',1,'scxt::akai_support::KEYGROUP']]],
   ['findzoneworkingbuffer_43',['findZoneWorkingBuffer',['../structscxt_1_1engine_1_1Engine_1_1VoiceManagerResponder.html#a9a4f557f7a3db94be4989c98ba7cd753',1,'scxt::engine::Engine::VoiceManagerResponder']]],
-  ['fine_44',['fine',['../structscxt_1_1akai__support_1_1KLOC.html#a2dbf5e19847a2ccef624ecca096197a7',1,'scxt::akai_support::KLOC::fine'],['../structscxt_1_1akai__support_1_1GLOBAL__TUNE.html#ada6646df9a4b00138b02201a49e65f94',1,'scxt::akai_support::GLOBAL_TUNE::fine']]],
+  ['fine_44',['fine',['../structscxt_1_1akai__support_1_1KLOC.html#a7f173b1466bc31a3b3a5c5c1b6dcaea3',1,'scxt::akai_support::KLOC::fine'],['../structscxt_1_1akai__support_1_1GLOBAL__TUNE.html#ada6646df9a4b00138b02201a49e65f94',1,'scxt::akai_support::GLOBAL_TUNE::fine']]],
   ['finepitchshiftp_45',['finePitchShiftP',['../structscxt_1_1voice_1_1modulation_1_1MatrixEndpoints_1_1SampleTarget.html#a806ba8d6b4e36f87557ad0270a6e7c4d',1,'scxt::voice::modulation::MatrixEndpoints::SampleTarget']]],
   ['finepitchshiftrange_46',['finePitchShiftRange',['../structscxt_1_1voice_1_1modulation_1_1MatrixEndpoints_1_1SampleTarget.html#a831d09b06b97c5eae42215c7cfe15b73',1,'scxt::voice::modulation::MatrixEndpoints::SampleTarget']]],
   ['finepitchshiftt_47',['finePitchShiftT',['../structscxt_1_1voice_1_1modulation_1_1MatrixEndpoints_1_1SampleTarget.html#acc05b10e7df4ceb83fed47b354306964',1,'scxt::voice::modulation::MatrixEndpoints::SampleTarget']]],
