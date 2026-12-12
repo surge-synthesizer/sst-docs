@@ -20,7 +20,7 @@ var searchData=
   ['zonepan_17',['zonePan',['../structscxt_1_1import__support_1_1ImportedTarget.html#affc05e7bf045143c960973ec86fc7236',1,'scxt::import_support::ImportedTarget']]],
   ['zoneparamkeytrack_18',['zoneParamKeytrack',['../namespacescxt_1_1sfz__support.html#aab3c5beba2e0e6dc8f07296bf1522ed1',1,'scxt::sfz_support']]],
   ['zoneparammods_19',['zoneParamMods',['../namespacescxt_1_1sfz__support.html#a40797040e89ebcd7c80fe7316c85c667',1,'scxt::sfz_support']]],
-  ['zoneplayback_20',['zonePlayback',['../namespacescxt_1_1sfz__support.html#a416ce2461a9559313e08dd18fc26d596',1,'scxt::sfz_support']]],
+  ['zoneplayback_20',['zonePlayback',['../namespacescxt_1_1sfz__support.html#a9651effde2f275a7782d2a991d0c3ebe',1,'scxt::sfz_support']]],
   ['zonerandslice_21',['zoneRandSlice',['../namespacescxt_1_1sfz__support.html#a4b6c03b1dea64ae86d10276ee2ff9fc1',1,'scxt::sfz_support']]],
   ['zonesidebar_22',['ZoneSidebar',['../structscxt_1_1ui_1_1app_1_1edit__screen_1_1ZoneSidebar.html#af26eb7e7e4df20755a33f103712a5170',1,'scxt::ui::app::edit_screen::ZoneSidebar']]],
   ['zonespanat_23',['zoneSpanAt',['../namespacescxt_1_1engine.html#a42349c8c5e16f1bd5a2eb67a6ab82f56',1,'scxt::engine']]],

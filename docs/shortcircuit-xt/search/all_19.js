@@ -90,7 +90,7 @@ var searchData=
   ['zoneparamkeytrack_87',['zoneParamKeytrack',['../namespacescxt_1_1sfz__support.html#aab3c5beba2e0e6dc8f07296bf1522ed1',1,'scxt::sfz_support']]],
   ['zoneparammods_88',['zoneParamMods',['../namespacescxt_1_1sfz__support.html#a40797040e89ebcd7c80fe7316c85c667',1,'scxt::sfz_support']]],
   ['zonepath_89',['zonePath',['../structscxt_1_1voice_1_1Voice.html#a2c9657cf6e26fcda21ddb3f2a1a882c8',1,'scxt::voice::Voice']]],
-  ['zoneplayback_90',['zonePlayback',['../namespacescxt_1_1sfz__support.html#a416ce2461a9559313e08dd18fc26d596',1,'scxt::sfz_support']]],
+  ['zoneplayback_90',['zonePlayback',['../namespacescxt_1_1sfz__support.html#a9651effde2f275a7782d2a991d0c3ebe',1,'scxt::sfz_support']]],
   ['zoneprocessorspec_91',['ZoneProcessorSpec',['../structscxt_1_1undo_1_1ZoneProcessorSpec.html',1,'scxt::undo']]],
   ['zoneprocessorswapspec_92',['ZoneProcessorSwapSpec',['../namespacescxt_1_1undo.html#a151f2ad925a9248c751c957f99cb50d4',1,'scxt::undo']]],
   ['zoneprocessortypechangeitem_93',['ZoneProcessorTypeChangeItem',['../namespacescxt_1_1undo.html#aa94acb8c19b710cdb36a4ac940ea3dc3',1,'scxt::undo']]],
