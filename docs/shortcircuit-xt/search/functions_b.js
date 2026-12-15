@@ -62,10 +62,11 @@ var searchData=
   ['loadsamplesintozone_59',['loadSamplesIntoZone',['../structscxt_1_1engine_1_1Engine.html#a07924641d312d73dc82b0ea5be145aa0',1,'scxt::engine::Engine']]],
   ['loadtextfile_60',['loadTextFile',['../namespacescxt_1_1ui_1_1connectors_1_1resources.html#a90964a05c9f80e079d9ba6071fd220bc',1,'scxt::ui::connectors::resources']]],
   ['loadtypeface_61',['loadTypeface',['../namespacescxt_1_1ui_1_1connectors_1_1resources.html#a1614be5e8a62d6fbf512d139850d40b5',1,'scxt::ui::connectors::resources']]],
-  ['lockedexception_62',['LockedException',['../structscxt_1_1browser_1_1SQL_1_1LockedException.html#a2ae9a0e030b056d01a3baf2517dfc3b9',1,'scxt::browser::SQL::LockedException::LockedException(sqlite3 *h)'],['../structscxt_1_1browser_1_1SQL_1_1LockedException.html#a5fee59818446e7dbd4c1b9f1d616beb7',1,'scxt::browser::SQL::LockedException::LockedException(int rc, const std::string &amp;msg)']]],
-  ['logscreen_63',['LogScreen',['../structscxt_1_1ui_1_1app_1_1other__screens_1_1LogScreen.html#a4a2c82c6114502e70789e34df5b256e4',1,'scxt::ui::app::other_screens::LogScreen']]],
-  ['logtimestamp_64',['logTimestamp',['../namespacescxt.html#a8e49ec8fc52d71c0423912645e3e3e03',1,'scxt']]],
-  ['lookslikeenginestate_65',['looksLikeEngineState',['../namespacescxt_1_1messaging.html#ab5cbde260c97227494fa8b111ff25151',1,'scxt::messaging']]],
-  ['loopfadet_66',['loopFadeT',['../structscxt_1_1ui_1_1app_1_1edit__screen_1_1SampleWaveform.html#a7421d087e8945d0f4ef371690375e11f',1,'scxt::ui::app::edit_screen::SampleWaveform']]],
-  ['loopwrapindex_67',['loopWrapIndex',['../namespacescxt_1_1dsp.html#ade663251c567fe0ecf39835d28611ecc',1,'scxt::dsp']]]
+  ['localresourcedir_62',['localResourceDir',['../namespacescxt_1_1ui_1_1connectors_1_1resources.html#ac5e67157d951a871311705338e301895',1,'scxt::ui::connectors::resources']]],
+  ['lockedexception_63',['LockedException',['../structscxt_1_1browser_1_1SQL_1_1LockedException.html#a2ae9a0e030b056d01a3baf2517dfc3b9',1,'scxt::browser::SQL::LockedException::LockedException(sqlite3 *h)'],['../structscxt_1_1browser_1_1SQL_1_1LockedException.html#a5fee59818446e7dbd4c1b9f1d616beb7',1,'scxt::browser::SQL::LockedException::LockedException(int rc, const std::string &amp;msg)']]],
+  ['logscreen_64',['LogScreen',['../structscxt_1_1ui_1_1app_1_1other__screens_1_1LogScreen.html#a4a2c82c6114502e70789e34df5b256e4',1,'scxt::ui::app::other_screens::LogScreen']]],
+  ['logtimestamp_65',['logTimestamp',['../namespacescxt.html#a8e49ec8fc52d71c0423912645e3e3e03',1,'scxt']]],
+  ['lookslikeenginestate_66',['looksLikeEngineState',['../namespacescxt_1_1messaging.html#ab5cbde260c97227494fa8b111ff25151',1,'scxt::messaging']]],
+  ['loopfadet_67',['loopFadeT',['../structscxt_1_1ui_1_1app_1_1edit__screen_1_1SampleWaveform.html#a7421d087e8945d0f4ef371690375e11f',1,'scxt::ui::app::edit_screen::SampleWaveform']]],
+  ['loopwrapindex_68',['loopWrapIndex',['../namespacescxt_1_1dsp.html#ade663251c567fe0ecf39835d28611ecc',1,'scxt::dsp']]]
 ];

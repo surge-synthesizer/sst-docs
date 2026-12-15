@@ -105,6 +105,7 @@ $(function() {
 Functions</h2></td></tr>
 <tr class="memitem:a1614be5e8a62d6fbf512d139850d40b5" id="r_a1614be5e8a62d6fbf512d139850d40b5"><td class="memItemLeft" align="right" valign="top">juce::Typeface::Ptr&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a1614be5e8a62d6fbf512d139850d40b5">loadTypeface</a> (const std::string &amp;path)</td></tr>
 <tr class="memitem:ac62aea2b5da21530ae69bebd3da45931" id="r_ac62aea2b5da21530ae69bebd3da45931"><td class="memItemLeft" align="right" valign="top">std::unique_ptr&lt; juce::Drawable &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac62aea2b5da21530ae69bebd3da45931">loadImageDrawable</a> (const std::string &amp;path)</td></tr>
+<tr class="memitem:ac5e67157d951a871311705338e301895" id="r_ac5e67157d951a871311705338e301895"><td class="memItemLeft" align="right" valign="top">std::optional&lt; fs::path &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac5e67157d951a871311705338e301895">localResourceDir</a> ()</td></tr>
 <tr class="memitem:a90964a05c9f80e079d9ba6071fd220bc" id="r_a90964a05c9f80e079d9ba6071fd220bc"><td class="memItemLeft" align="right" valign="top">std::string&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a90964a05c9f80e079d9ba6071fd220bc">loadTextFile</a> (const std::string &amp;path)</td></tr>
 </table>
 <a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Function Documentation</h2>
@@ -125,7 +126,7 @@ Functions</h2></td></tr>
 
 <p class="reference">References <a class="el" href="utils_8h.html#a6bb31fe3727e25c507596ba7f1a9ecfd">SCLOG_IF</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="structscxt_1_1ui_1_1theme_1_1ThemeApplier.html#af7bf7b1bc33fd6bd0de3648f5913c2b5">ThemeApplier::anonmyousProRegularFor()</a>, <a class="el" href="structscxt_1_1ui_1_1theme_1_1ThemeApplier.html#af85af2ed8f8af8b47a09b976c05a3cbb">ThemeApplier::interBoldFor()</a>, <a class="el" href="structscxt_1_1ui_1_1theme_1_1ThemeApplier.html#a3db48b1ea5a82238f362d22384b7b64c">ThemeApplier::interLightFor()</a>, <a class="el" href="structscxt_1_1ui_1_1theme_1_1ThemeApplier.html#aded303201684d4ddfb5ed2bf48406045">ThemeApplier::interMediumFor()</a>, <a class="el" href="structscxt_1_1ui_1_1theme_1_1ThemeApplier.html#a3c5a02790b5ec148836a417d483c4312">ThemeApplier::interRegularFor()</a>, <a class="el" href="structscxt_1_1ui_1_1app_1_1other__screens_1_1LogScreen.html#a4a2c82c6114502e70789e34df5b256e4">LogScreen::LogScreen()</a>, and <a class="el" href="structscxt_1_1ui_1_1app_1_1other__screens_1_1TuningScreenContents.html#a3ea28ff1e505ca3a988891118c51d13e">TuningScreenContents::TuningScreenContents()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="structscxt_1_1ui_1_1theme_1_1ThemeApplier.html#af7bf7b1bc33fd6bd0de3648f5913c2b5">ThemeApplier::anonmyousProRegularFor()</a>, <a class="el" href="structscxt_1_1ui_1_1theme_1_1ThemeApplier.html#af85af2ed8f8af8b47a09b976c05a3cbb">ThemeApplier::interBoldFor()</a>, <a class="el" href="structscxt_1_1ui_1_1theme_1_1ThemeApplier.html#a3db48b1ea5a82238f362d22384b7b64c">ThemeApplier::interLightFor()</a>, <a class="el" href="structscxt_1_1ui_1_1theme_1_1ThemeApplier.html#a98399d730aca7ab1df8664cf5d653678">ThemeApplier::interLightItalicFor()</a>, <a class="el" href="structscxt_1_1ui_1_1theme_1_1ThemeApplier.html#aded303201684d4ddfb5ed2bf48406045">ThemeApplier::interMediumFor()</a>, <a class="el" href="structscxt_1_1ui_1_1theme_1_1ThemeApplier.html#abd250640159b84aab4cf0400e39f6094">ThemeApplier::interMediumItalicFor()</a>, <a class="el" href="structscxt_1_1ui_1_1theme_1_1ThemeApplier.html#a3c5a02790b5ec148836a417d483c4312">ThemeApplier::interRegularFor()</a>, <a class="el" href="structscxt_1_1ui_1_1app_1_1other__screens_1_1LogScreen.html#a4a2c82c6114502e70789e34df5b256e4">LogScreen::LogScreen()</a>, and <a class="el" href="structscxt_1_1ui_1_1app_1_1other__screens_1_1TuningScreenContents.html#a3ea28ff1e505ca3a988891118c51d13e">TuningScreenContents::TuningScreenContents()</a>.</p>
 
 </div>
 </div>
@@ -150,6 +151,25 @@ Functions</h2></td></tr>
 
 </div>
 </div>
+<a id="ac5e67157d951a871311705338e301895" name="ac5e67157d951a871311705338e301895"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac5e67157d951a871311705338e301895">&#9670;&#160;</a></span>localResourceDir()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::optional&lt; fs::path &gt; localResourceDir </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="reference">Referenced by <a class="el" href="#a90964a05c9f80e079d9ba6071fd220bc">loadTextFile()</a>.</p>
+
+</div>
+</div>
 <a id="a90964a05c9f80e079d9ba6071fd220bc" name="a90964a05c9f80e079d9ba6071fd220bc"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a90964a05c9f80e079d9ba6071fd220bc">&#9670;&#160;</a></span>loadTextFile()</h2>
 
@@ -165,9 +185,9 @@ Functions</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">References <a class="el" href="utils_8h.html#a6bb31fe3727e25c507596ba7f1a9ecfd">SCLOG_IF</a>.</p>
+<p class="reference">References <a class="el" href="#ac5e67157d951a871311705338e301895">localResourceDir()</a>, and <a class="el" href="utils_8h.html#a6bb31fe3727e25c507596ba7f1a9ecfd">SCLOG_IF</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="structscxt_1_1ui_1_1app_1_1other__screens_1_1AboutScreen.html#acd0f16b55907a09248114d8427ec5ecb">AboutScreen::resetInfo()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="structscxt_1_1ui_1_1app_1_1other__screens_1_1WelcomeScreen.html#af0de4b4127be745f3a835f316c6d2d03">WelcomeScreen::reload()</a>, and <a class="el" href="structscxt_1_1ui_1_1app_1_1other__screens_1_1AboutScreen.html#acd0f16b55907a09248114d8427ec5ecb">AboutScreen::resetInfo()</a>.</p>
 
 </div>
 </div>
