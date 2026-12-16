@@ -13,5 +13,6 @@ var searchData=
   ['correlated_5fnoise_5fo2mk2_5fsuppliedrng_10',['correlated_noise_o2mk2_suppliedrng',['../namespacesst_1_1basic__blocks_1_1dsp.html#a3f60d46ce011d4d89d74d2c9f9c36e2a',1,'sst::basic_blocks::dsp']]],
   ['crossstagephasescale_11',['crossStagePhaseScale',['../structsst_1_1basic__blocks_1_1modulators_1_1AHDSRShapedSC.html#aadf611810df4e40b689c22245f1c25ac',1,'sst::basic_blocks::modulators::AHDSRShapedSC']]],
   ['csip_12',['csip',['../structsst_1_1basic__blocks_1_1dsp_1_1EBOscillatorBase.html#acd55b08c52e0a32d07cd8d7b8e800ed9',1,'sst::basic_blocks::dsp::EBOscillatorBase']]],
-  ['cubic_5fipol_13',['cubic_ipol',['../namespacesst_1_1basic__blocks_1_1dsp.html#aba363ecc65489af3901abcf0954c48fd',1,'sst::basic_blocks::dsp']]]
+  ['cubic_5fipol_13',['cubic_ipol',['../namespacesst_1_1basic__blocks_1_1dsp.html#aba363ecc65489af3901abcf0954c48fd',1,'sst::basic_blocks::dsp']]],
+  ['customlabeltolerance_14',['customLabelTolerance',['../structsst_1_1basic__blocks_1_1params_1_1ParamMetaData.html#a211f256e81a3c6595e469a59925af33f',1,'sst::basic_blocks::params::ParamMetaData']]]
 ];

@@ -45,5 +45,6 @@ var searchData=
   ['curvefn_42',['curveFn',['../structsst_1_1basic__blocks_1_1mod__matrix_1_1FixedMatrix_1_1RoutingValuePointers.html#a427ccf17ba1afd2774781e8d0f9721ef',1,'sst::basic_blocks::mod_matrix::FixedMatrix::RoutingValuePointers']]],
   ['custom_5finterval_43',['CUSTOM_INTERVAL',['../structsst_1_1basic__blocks_1_1params_1_1ParamMetaData.html#a79bb097a884417fa68a01a38c4857d47adcb7463017fd5e88e64081ec593bb8be',1,'sst::basic_blocks::params::ParamMetaData']]],
   ['custom_5fstep_5fcount_44',['CUSTOM_STEP_COUNT',['../structsst_1_1basic__blocks_1_1params_1_1ParamMetaData.html#a79bb097a884417fa68a01a38c4857d47a68f238a8346cca6b5e9e08c63b0b248d',1,'sst::basic_blocks::params::ParamMetaData']]],
-  ['customvaluelabelswithaccuracy_45',['customValueLabelsWithAccuracy',['../structsst_1_1basic__blocks_1_1params_1_1ParamMetaData.html#acd107e03ba187ae4d604c9800de3d5d9',1,'sst::basic_blocks::params::ParamMetaData']]]
+  ['customlabeltolerance_45',['customLabelTolerance',['../structsst_1_1basic__blocks_1_1params_1_1ParamMetaData.html#a211f256e81a3c6595e469a59925af33f',1,'sst::basic_blocks::params::ParamMetaData']]],
+  ['customvaluelabelswithaccuracy_46',['customValueLabelsWithAccuracy',['../structsst_1_1basic__blocks_1_1params_1_1ParamMetaData.html#acd107e03ba187ae4d604c9800de3d5d9',1,'sst::basic_blocks::params::ParamMetaData']]]
 ];
