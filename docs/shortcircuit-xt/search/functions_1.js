@@ -8,7 +8,7 @@ var searchData=
   ['begin_5',['begin',['../structscxt_1_1engine_1_1Group.html#add61874760717321c4c4f0d627c6a6eb',1,'scxt::engine::Group::begin()'],['../structscxt_1_1engine_1_1Part.html#a11d64f715b06ab0defda05946947f770',1,'scxt::engine::Part::begin()'],['../structscxt_1_1engine_1_1Patch.html#a223d08a3476f8fbeece74e98dd7fe2e9',1,'scxt::engine::Patch::begin()']]],
   ['begincoalescing_6',['beginCoalescing',['../structscxt_1_1undo_1_1UndoManager.html#a2dd2e9045618e1b6bfdaa38a522f033a',1,'scxt::undo::UndoManager']]],
   ['beginedit_7',['beginEdit',['../structscxt_1_1ui_1_1app_1_1shared_1_1ZoneTable.html#ae995154bd7d45cc3683c89d5a6508a2c',1,'scxt::ui::app::shared::ZoneTable']]],
-  ['begineditnotifyengine_8',['beginEditNotifyEngine',['../structscxt_1_1ui_1_1app_1_1SCXTEditor.html#af51ae871c9afe88e7fc8e18a9e7028a9',1,'scxt::ui::app::SCXTEditor']]],
+  ['begineditnotifyengine_8',['beginEditNotifyEngine',['../structscxt_1_1ui_1_1app_1_1HasEditor.html#a0562991fb36288ade95dd71a23d5a43e',1,'scxt::ui::app::HasEditor::beginEditNotifyEngine()'],['../structscxt_1_1ui_1_1app_1_1SCXTEditor.html#af51ae871c9afe88e7fc8e18a9e7028a9',1,'scxt::ui::app::SCXTEditor::beginEditNotifyEngine()']]],
   ['begineditofgivenrow_9',['beginEditOfGivenRow',['../structscxt_1_1ui_1_1app_1_1shared_1_1ZoneTable.html#ae5bc1dbf3a4040ecd33bbf4b0317b0e4',1,'scxt::ui::app::shared::ZoneTable']]],
   ['beginexplicitmenuorder_10',['beginExplicitMenuOrder',['../structscxt_1_1engine_1_1Engine.html#aa7b80e88e68934b61dd158be0cf697d4',1,'scxt::engine::Engine']]],
   ['beginhostload_11',['beginHostLoad',['../structscxt_1_1ui_1_1app_1_1SCXTEditor.html#a04acc75b07278fbbf02816c8b5ca6e64',1,'scxt::ui::app::SCXTEditor']]],

@@ -135,6 +135,8 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:aef209e33597d21135987ca4b26724772" id="r_aef209e33597d21135987ca4b26724772"><td class="memItemLeft" align="right" valign="top">float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aef209e33597d21135987ca4b26724772">getMin</a> () const override</td></tr>
 <tr class="memitem:aa36460b8d17be2f1a63d341dc4da50ba" id="r_aa36460b8d17be2f1a63d341dc4da50ba"><td class="memItemLeft" align="right" valign="top">float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aa36460b8d17be2f1a63d341dc4da50ba">getMax</a> () const override</td></tr>
 <tr class="memitem:aaccf9d36d5f23137a32ac7268c427362" id="r_aaccf9d36d5f23137a32ac7268c427362"><td class="memItemLeft" align="right" valign="top">float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aaccf9d36d5f23137a32ac7268c427362">getDefaultValue</a> () const override</td></tr>
+<tr class="memitem:a351eb6675d666b68b06c2870e4519a3c" id="r_a351eb6675d666b68b06c2870e4519a3c"><td class="memItemLeft" align="right" valign="top">float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a351eb6675d666b68b06c2870e4519a3c">getQuantizedStepSize</a> () const override</td></tr>
+<tr class="memitem:a7690d9830e6d5954b91d505e80d7ab7f" id="r_a7690d9830e6d5954b91d505e80d7ab7f"><td class="memItemLeft" align="right" valign="top">float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a7690d9830e6d5954b91d505e80d7ab7f">getWheelNotchStepSize</a> () const override</td></tr>
 <tr class="memitem:a8aa36b61c7777e12686966fb0bb48b2b" id="r_a8aa36b61c7777e12686966fb0bb48b2b"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a8aa36b61c7777e12686966fb0bb48b2b">isBipolar</a> () const override</td></tr>
 <tr class="memitem:a804b8aa89df1b3f95c5f71f74fafffe9" id="r_a804b8aa89df1b3f95c5f71f74fafffe9"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a804b8aa89df1b3f95c5f71f74fafffe9">andThenOnGui</a> (std::function&lt; void(const <a class="el" href="#a4eddb00cf174ddb84cc2f316c841603d">PayloadDataAttachment</a> &amp;)&gt; f)</td></tr>
 <tr class="memitem:a4368f466c2c111e06640faa8cb3d2483" id="r_a4368f466c2c111e06640faa8cb3d2483"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a4368f466c2c111e06640faa8cb3d2483">setTemposyncFunction</a> (std::function&lt; bool(const <a class="el" href="#a4eddb00cf174ddb84cc2f316c841603d">PayloadDataAttachment</a> &amp;at)&gt; f)</td></tr>
@@ -730,6 +732,60 @@ template&lt;typename Payload, typename ValueType = float&gt; </div>
 
 </div>
 </div>
+<a id="a351eb6675d666b68b06c2870e4519a3c" name="a351eb6675d666b68b06c2870e4519a3c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a351eb6675d666b68b06c2870e4519a3c">&#9670;&#160;</a></span>getQuantizedStepSize()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename Payload, typename ValueType = float&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">float getQuantizedStepSize </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel override">override</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a7690d9830e6d5954b91d505e80d7ab7f" name="a7690d9830e6d5954b91d505e80d7ab7f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7690d9830e6d5954b91d505e80d7ab7f">&#9670;&#160;</a></span>getWheelNotchStepSize()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename Payload, typename ValueType = float&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">float getWheelNotchStepSize </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel override">override</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
 <a id="a8aa36b61c7777e12686966fb0bb48b2b" name="a8aa36b61c7777e12686966fb0bb48b2b"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a8aa36b61c7777e12686966fb0bb48b2b">&#9670;&#160;</a></span>isBipolar()</h2>
 
@@ -899,7 +955,7 @@ template&lt;typename Payload, typename ValueType = float&gt; </div>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="#a720dac546ae00fdb7735522f10266261">PayloadDataAttachment&lt; modulation::modulators::AdsrStorage &gt;::getFeatureState()</a>, <a class="el" href="#ae9f0099fa23875834681ada9fa66752c">PayloadDataAttachment&lt; modulation::modulators::AdsrStorage &gt;::setValueFromGUI()</a>, <a class="el" href="#a9cbe68e8dfd7df1fd81f5388994267be">PayloadDataAttachment&lt; modulation::modulators::AdsrStorage &gt;::setValueFromGUIQuantized()</a>, and <a class="el" href="#a2811e183c67cc34c152b095089e89d9b">PayloadDataAttachment&lt; modulation::modulators::AdsrStorage &gt;::trySetValueAsString()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="#a720dac546ae00fdb7735522f10266261">PayloadDataAttachment&lt; modulation::modulators::AdsrStorage &gt;::getFeatureState()</a>, <a class="el" href="#a7690d9830e6d5954b91d505e80d7ab7f">PayloadDataAttachment&lt; modulation::modulators::AdsrStorage &gt;::getWheelNotchStepSize()</a>, <a class="el" href="#ae9f0099fa23875834681ada9fa66752c">PayloadDataAttachment&lt; modulation::modulators::AdsrStorage &gt;::setValueFromGUI()</a>, <a class="el" href="#a9cbe68e8dfd7df1fd81f5388994267be">PayloadDataAttachment&lt; modulation::modulators::AdsrStorage &gt;::setValueFromGUIQuantized()</a>, and <a class="el" href="#a2811e183c67cc34c152b095089e89d9b">PayloadDataAttachment&lt; modulation::modulators::AdsrStorage &gt;::trySetValueAsString()</a>.</p>
 
 </div>
 </div>
