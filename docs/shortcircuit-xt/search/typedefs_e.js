@@ -18,11 +18,13 @@ var searchData=
   ['pgzstructure_5ft_15',['pgzStructure_t',['../structscxt_1_1engine_1_1Engine.html#a5e1d06e4210aa8369a13d3b017d68293',1,'scxt::engine::Engine']]],
   ['plughelper_5ft_16',['plugHelper_t',['../namespacescxt_1_1clap__first.html#a1ed12370aa96af300f7719202f0d4fdd',1,'scxt::clap_first']]],
   ['pmd_17',['pmd',['../namespacescxt_1_1datamodel.html#a1eb273f3bb8f42c854ab0983b6ec8255',1,'scxt::datamodel']]],
-  ['pmsinetable_18',['PmSineTable',['../namespacescxt_1_1dsp.html#afa226de9065bbcc89f2ad0c2731ef82a',1,'scxt::dsp']]],
-  ['processoraddress_5ft_19',['processorAddress_t',['../structscxt_1_1engine_1_1Engine.html#a16469390d3c378adf6e7f3ecfb75921d',1,'scxt::engine::Engine']]],
-  ['processordataresponsepayload_5ft_20',['processorDataResponsePayload_t',['../namespacescxt_1_1messaging_1_1client.html#ad15dc6ce29f91d93e17c7034e4aa0bac',1,'scxt::messaging::client']]],
-  ['processorintvaluepayload_5ft_21',['processorIntValuePayload_t',['../namespacescxt_1_1messaging_1_1client.html#a4623ffd141ae670b27071ae7f372c0d6',1,'scxt::messaging::client']]],
-  ['processorlist_5ft_22',['processorList_t',['../namespacescxt_1_1dsp_1_1processor.html#a69ac7194741681ad5aff7ff38c14dbaa',1,'scxt::dsp::processor']]],
-  ['processorpair_5ft_23',['processorPair_t',['../namespacescxt_1_1messaging_1_1client.html#ae7c34f8d673301365d490985cc2fe13d',1,'scxt::messaging::client']]],
-  ['ptvec_5ft_24',['ptvec_t',['../structscxt_1_1ui_1_1app_1_1edit__screen_1_1EqDisplaySupport.html#ab25feb76a94ab8e2000494cc6ea9ec51',1,'scxt::ui::app::edit_screen::EqDisplaySupport']]]
+  ['pmd_5ft_18',['pmd_t',['../namespacescxt_1_1engine.html#a89913675032a38b3958c9a9ba82f05bf',1,'scxt::engine']]],
+  ['pmdarray_5ft_19',['pmdArray_t',['../structscxt_1_1engine_1_1LiftedProcessorEffect.html#a07649dc27b46f679af1a966e101140da',1,'scxt::engine::LiftedProcessorEffect']]],
+  ['pmsinetable_20',['PmSineTable',['../namespacescxt_1_1dsp.html#afa226de9065bbcc89f2ad0c2731ef82a',1,'scxt::dsp']]],
+  ['processoraddress_5ft_21',['processorAddress_t',['../structscxt_1_1engine_1_1Engine.html#a16469390d3c378adf6e7f3ecfb75921d',1,'scxt::engine::Engine']]],
+  ['processordataresponsepayload_5ft_22',['processorDataResponsePayload_t',['../namespacescxt_1_1messaging_1_1client.html#ad15dc6ce29f91d93e17c7034e4aa0bac',1,'scxt::messaging::client']]],
+  ['processorintvaluepayload_5ft_23',['processorIntValuePayload_t',['../namespacescxt_1_1messaging_1_1client.html#a4623ffd141ae670b27071ae7f372c0d6',1,'scxt::messaging::client']]],
+  ['processorlist_5ft_24',['processorList_t',['../namespacescxt_1_1dsp_1_1processor.html#a69ac7194741681ad5aff7ff38c14dbaa',1,'scxt::dsp::processor']]],
+  ['processorpair_5ft_25',['processorPair_t',['../namespacescxt_1_1messaging_1_1client.html#ae7c34f8d673301365d490985cc2fe13d',1,'scxt::messaging::client']]],
+  ['ptvec_5ft_26',['ptvec_t',['../structscxt_1_1ui_1_1app_1_1edit__screen_1_1EqDisplaySupport.html#ab25feb76a94ab8e2000494cc6ea9ec51',1,'scxt::ui::app::edit_screen::EqDisplaySupport']]]
 ];

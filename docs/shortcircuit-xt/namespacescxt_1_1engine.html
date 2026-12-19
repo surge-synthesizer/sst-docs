@@ -145,6 +145,7 @@ Classes</h2></td></tr>
 <tr class="memitem:KeyboardRange" id="r_KeyboardRange"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structscxt_1_1engine_1_1KeyboardRange.html">KeyboardRange</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">A class representing a range of the keyboard with fade zones on either end.  <a href="structscxt_1_1engine_1_1KeyboardRange.html#details">More...</a><br /></td></tr>
 <tr class="memitem:VelocityRange" id="r_VelocityRange"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structscxt_1_1engine_1_1VelocityRange.html">VelocityRange</a></td></tr>
+<tr class="memitem:LiftedProcessorEffect" id="r_LiftedProcessorEffect"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structscxt_1_1engine_1_1LiftedProcessorEffect.html">LiftedProcessorEffect</a></td></tr>
 <tr class="memitem:Macro" id="r_Macro"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structscxt_1_1engine_1_1Macro.html">Macro</a></td></tr>
 <tr class="memitem:MemoryPool" id="r_MemoryPool"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structscxt_1_1engine_1_1MemoryPool.html">MemoryPool</a></td></tr>
 <tr class="memitem:MissingResolutionWorkItem" id="r_MissingResolutionWorkItem"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structscxt_1_1engine_1_1MissingResolutionWorkItem.html">MissingResolutionWorkItem</a></td></tr>
@@ -158,6 +159,7 @@ Typedefs</h2></td></tr>
 <tr class="memitem:ac8d1dcd73d98e630d1329b41c4bbfa1e" id="r_ac8d1dcd73d98e630d1329b41c4bbfa1e"><td class="memItemLeft" align="right" valign="top">using&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac8d1dcd73d98e630d1329b41c4bbfa1e">roundRobinMask_t</a> = std::array&lt;uint32_t, numRoundRobinKinds&gt;</td></tr>
 <tr class="memitem:a1eafa2b21b2e7ca158319d9030d8a976" id="r_a1eafa2b21b2e7ca158319d9030d8a976"><td class="memItemLeft" align="right" valign="top">using&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a1eafa2b21b2e7ca158319d9030d8a976">partKeySwitchDisplay_t</a> = std::array&lt;int32_t, 128&gt;</td></tr>
 <tr class="memitem:ae7ef92ac6a3eccff054dfc51aea1ef92" id="r_ae7ef92ac6a3eccff054dfc51aea1ef92"><td class="memItemLeft" align="right" valign="top">using&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae7ef92ac6a3eccff054dfc51aea1ef92">GroupTriggerBuffer</a> = uint8_t[2048]</td></tr>
+<tr class="memitem:a89913675032a38b3958c9a9ba82f05bf" id="r_a89913675032a38b3958c9a9ba82f05bf"><td class="memItemLeft" align="right" valign="top">using&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a89913675032a38b3958c9a9ba82f05bf">pmd_t</a> = sst::basic_blocks::params::ParamMetaData</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-enum-members" class="groupheader"><a id="enum-members" name="enum-members"></a>
 Enumerations</h2></td></tr>
@@ -184,6 +186,12 @@ Enumerations</h2></td></tr>
 &#160;&#160;<a class="el" href="#acefc6050a5b9c5c80a81b073b07bee54ab5a5d0d93e2a10cc49e30799c3213c10">rotaryspeaker</a>
 , <a class="el" href="#acefc6050a5b9c5c80a81b073b07bee54aacfa9ea2ed018f85a3ac9db8f926cddd">floatydelay</a>
 , <a class="el" href="#acefc6050a5b9c5c80a81b073b07bee54a665955ec94c32107a77bfd2471612bd3">bonsai</a>
+, <a class="el" href="#acefc6050a5b9c5c80a81b073b07bee54ada3d68ec12881e0ebe45e90f40566f69">lifted_fastsvf</a>
+, <br />
+&#160;&#160;<a class="el" href="#acefc6050a5b9c5c80a81b073b07bee54a2c455aa24ba00319cad1a9bc096dc6b7">lifted_compressor</a>
+, <a class="el" href="#acefc6050a5b9c5c80a81b073b07bee54ab71ba99905f987e65ce4b846769725a0">lifted_tilteq</a>
+, <a class="el" href="#acefc6050a5b9c5c80a81b073b07bee54a50dd5881d51415de94d0f2bb0d42fd09">lifted_waveshaper</a>
+, <a class="el" href="#acefc6050a5b9c5c80a81b073b07bee54a75cd6bb6e9905b054da9e3323d9b9341">lifted_tremolo</a>
 <br />
  }</td></tr>
 <tr class="memitem:aaa957a2ad5cab5601254ce8eae665f19" id="r_aaa957a2ad5cab5601254ce8eae665f19"><td class="memItemLeft" align="right" valign="top">enum &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aaa957a2ad5cab5601254ce8eae665f19">GroupZoneFeatures</a> { <br />
@@ -237,6 +245,13 @@ Functions</h2></td></tr>
 <tr class="memitem:a84297e436c0affa128c516b23940effc" id="r_a84297e436c0affa128c516b23940effc"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a84297e436c0affa128c516b23940effc">DEFINE_BUSFX</a> (<a class="el" href="#acefc6050a5b9c5c80a81b073b07bee54ad90d0bb18e84fbd4a15a0c404bf60bac">nimbus</a>, sst::effects::nimbus::Nimbus)</td></tr>
 <tr class="memitem:a4cedf2680c04afedaa116b3a4a09fa08" id="r_a4cedf2680c04afedaa116b3a4a09fa08"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a4cedf2680c04afedaa116b3a4a09fa08">DEFINE_BUSFX</a> (<a class="el" href="#acefc6050a5b9c5c80a81b073b07bee54ab5a5d0d93e2a10cc49e30799c3213c10">rotaryspeaker</a>, sst::effects::rotaryspeaker::RotarySpeaker)</td></tr>
 <tr class="memitem:ab7c84c154c89d136f7da3804b6f98531" id="r_ab7c84c154c89d136f7da3804b6f98531"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ab7c84c154c89d136f7da3804b6f98531">DEFINE_BUSFX</a> (<a class="el" href="#acefc6050a5b9c5c80a81b073b07bee54a665955ec94c32107a77bfd2471612bd3">bonsai</a>, sst::effects::bonsai::Bonsai)</td></tr>
+<tr class="memitem:a1961b52e59e249d883b9485da35a3e28" id="r_a1961b52e59e249d883b9485da35a3e28"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a1961b52e59e249d883b9485da35a3e28">DEFINE_LIFTED_BUSFX</a> (<a class="el" href="#acefc6050a5b9c5c80a81b073b07bee54ada3d68ec12881e0ebe45e90f40566f69">lifted_fastsvf</a>, proct_CytomicSVF, &quot;lifted-fastsvf&quot;, &quot;Fast SVF&quot;)</td></tr>
+<tr class="memitem:a91757b0a78543be250a778dd05071ab8" id="r_a91757b0a78543be250a778dd05071ab8"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a91757b0a78543be250a778dd05071ab8">DEFINE_LIFTED_BUSFX</a> (<a class="el" href="#acefc6050a5b9c5c80a81b073b07bee54a2c455aa24ba00319cad1a9bc096dc6b7">lifted_compressor</a>, proct_Compressor, &quot;lifted-compressor&quot;, &quot;Compressor&quot;)</td></tr>
+<tr class="memitem:ac55680da078d60aa617492ca9cc81e37" id="r_ac55680da078d60aa617492ca9cc81e37"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac55680da078d60aa617492ca9cc81e37">DEFINE_LIFTED_BUSFX_NO_MIX</a> (<a class="el" href="#acefc6050a5b9c5c80a81b073b07bee54ab71ba99905f987e65ce4b846769725a0">lifted_tilteq</a>, proct_eq_tilt, &quot;lifted-tilteq&quot;, &quot;Tilt EQ&quot;)</td></tr>
+<tr class="memitem:abc3ba23b41edc064f01307f62c477a04" id="r_abc3ba23b41edc064f01307f62c477a04"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#abc3ba23b41edc064f01307f62c477a04">DEFINE_LIFTED_BUSFX</a> (<a class="el" href="#acefc6050a5b9c5c80a81b073b07bee54a50dd5881d51415de94d0f2bb0d42fd09">lifted_waveshaper</a>, proct_fx_waveshaper, &quot;lifted-waveshaper&quot;, &quot;Waveshaper&quot;)</td></tr>
+<tr class="memitem:a460b76cd23747187c5bab01f18804953" id="r_a460b76cd23747187c5bab01f18804953"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a460b76cd23747187c5bab01f18804953">DEFINE_LIFTED_BUSFX</a> (<a class="el" href="#acefc6050a5b9c5c80a81b073b07bee54a75cd6bb6e9905b054da9e3323d9b9341">lifted_tremolo</a>, proct_Tremolo, &quot;lifted-tremolo&quot;, &quot;Tremolo&quot;)</td></tr>
+<tr class="memitem:a0f8be9a648f7b3c14e2d33d96f1d1625" id="r_a0f8be9a648f7b3c14e2d33d96f1d1625"><td class="memItemLeft" align="right" valign="top"><a class="el" href="namespacescxt_1_1dsp_1_1processor.html#a6264934da00ac4586e42daee39664b1f">dsp::processor::ProcessorType</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a0f8be9a648f7b3c14e2d33d96f1d1625">getLiftedProcessorType</a> (<a class="el" href="#acefc6050a5b9c5c80a81b073b07bee54">AvailableBusEffects</a> p)</td></tr>
+<tr class="memitem:a75bbef1a05d0275d3d425e751c2aab5a" id="r_a75bbef1a05d0275d3d425e751c2aab5a"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a75bbef1a05d0275d3d425e751c2aab5a">getLiftedWithMix</a> (<a class="el" href="#acefc6050a5b9c5c80a81b073b07bee54">AvailableBusEffects</a> p)</td></tr>
 <tr class="memitem:ab455f0f9814a10a34cb798563a86c873" id="r_ab455f0f9814a10a34cb798563a86c873"><td class="memItemLeft" align="right" valign="top">std::string&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ab455f0f9814a10a34cb798563a86c873">getBusEffectStreamingName</a> (<a class="el" href="#acefc6050a5b9c5c80a81b073b07bee54">AvailableBusEffects</a> p)</td></tr>
 <tr class="memitem:a381fbefb638d59e1542b90e1d654d11d" id="r_a381fbefb638d59e1542b90e1d654d11d"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a381fbefb638d59e1542b90e1d654d11d">getBusEffectStreamingVersion</a> (<a class="el" href="#acefc6050a5b9c5c80a81b073b07bee54">AvailableBusEffects</a> p)</td></tr>
 <tr class="memitem:ad0e576199b4bf4fb03b58b104c85eabc" id="r_ad0e576199b4bf4fb03b58b104c85eabc"><td class="memItemLeft" align="right" valign="top">std::string&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ad0e576199b4bf4fb03b58b104c85eabc">getBusEffectDisplayName</a> (<a class="el" href="#acefc6050a5b9c5c80a81b073b07bee54">AvailableBusEffects</a> p)</td></tr>
@@ -258,6 +273,7 @@ Functions</h2></td></tr>
 <tr class="memitem:a9ca69dc506e8544a7735fd6de92bc44e" id="r_a9ca69dc506e8544a7735fd6de92bc44e"><td class="memItemLeft" align="right" valign="top">std::string&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a9ca69dc506e8544a7735fd6de92bc44e">getGroupTriggerDisplayName</a> (<a class="el" href="#a99904f2c6e1ed9d61e6f170de982c100">GroupTriggerID</a> id)</td></tr>
 <tr class="memitem:a857d739e7d7a94c7c9bb8bccb0494eba" id="r_a857d739e7d7a94c7c9bb8bccb0494eba"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a857d739e7d7a94c7c9bb8bccb0494eba">isRoundRobinTriggerID</a> (<a class="el" href="#a99904f2c6e1ed9d61e6f170de982c100">GroupTriggerID</a> id)</td></tr>
 <tr class="memitem:a9de313bc856d452aee77ad2dc6cb0e8e" id="r_a9de313bc856d452aee77ad2dc6cb0e8e"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a9de313bc856d452aee77ad2dc6cb0e8e">roundRobinKindIndex</a> (<a class="el" href="#a99904f2c6e1ed9d61e6f170de982c100">GroupTriggerID</a> id)</td></tr>
+<tr class="memitem:a0f82460dcdfb561b41b18d4c26bc4630" id="r_a0f82460dcdfb561b41b18d4c26bc4630"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a0f82460dcdfb561b41b18d4c26bc4630">isLiftedBusEffect</a> (<a class="el" href="#acefc6050a5b9c5c80a81b073b07bee54">AvailableBusEffects</a> t)</td></tr>
 <tr class="memitem:aedb1e8b9c27cac0dbf06791e4fb64d17" id="r_aedb1e8b9c27cac0dbf06791e4fb64d17"><td class="memItemLeft" align="right" valign="top">std::vector&lt; <a class="el" href="structscxt_1_1engine_1_1MissingResolutionWorkItem.html">MissingResolutionWorkItem</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aedb1e8b9c27cac0dbf06791e4fb64d17">collectMissingResolutionWorkItems</a> (const <a class="el" href="structscxt_1_1engine_1_1Engine.html">Engine</a> &amp;e)</td></tr>
 <tr class="memitem:a310c75970c853335dea58fc8034c67f7" id="r_a310c75970c853335dea58fc8034c67f7"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a310c75970c853335dea58fc8034c67f7">resolveSingleFileMissingWorkItem</a> (<a class="el" href="structscxt_1_1engine_1_1Engine.html">engine::Engine</a> &amp;e, const <a class="el" href="structscxt_1_1engine_1_1MissingResolutionWorkItem.html">MissingResolutionWorkItem</a> &amp;mwi, const fs::path &amp;p)</td></tr>
 <tr class="memitem:a6fc1542075401a7cb697eb7667c031ca" id="r_a6fc1542075401a7cb697eb7667c031ca"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a6fc1542075401a7cb697eb7667c031ca">resolveMultiFileMissingWorkItem</a> (<a class="el" href="structscxt_1_1engine_1_1Engine.html">engine::Engine</a> &amp;e, const <a class="el" href="structscxt_1_1engine_1_1MissingResolutionWorkItem.html">MissingResolutionWorkItem</a> &amp;mwi, const fs::path &amp;p)</td></tr>
@@ -325,6 +341,20 @@ Variables</h2></td></tr>
 
 </div>
 </div>
+<a id="a89913675032a38b3958c9a9ba82f05bf" name="a89913675032a38b3958c9a9ba82f05bf"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a89913675032a38b3958c9a9ba82f05bf">&#9670;&#160;</a></span>pmd_t</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">using <a class="el" href="#a89913675032a38b3958c9a9ba82f05bf">pmd_t</a> = sst::basic_blocks::params::ParamMetaData</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
 <a name="doc-enum-members" id="doc-enum-members"></a><h2 id="header-doc-enum-members" class="groupheader">Enumeration Type Documentation</h2>
 <a id="abda9c7d4255cb9369a2cc3208fb3dec8" name="abda9c7d4255cb9369a2cc3208fb3dec8"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#abda9c7d4255cb9369a2cc3208fb3dec8">&#9670;&#160;</a></span>BusAddress</h2>
@@ -370,6 +400,11 @@ Variables</h2></td></tr>
 <tr><td class="fieldname"><a id="acefc6050a5b9c5c80a81b073b07bee54ab5a5d0d93e2a10cc49e30799c3213c10" name="acefc6050a5b9c5c80a81b073b07bee54ab5a5d0d93e2a10cc49e30799c3213c10"></a>rotaryspeaker&#160;</td><td class="fielddoc"></td></tr>
 <tr><td class="fieldname"><a id="acefc6050a5b9c5c80a81b073b07bee54aacfa9ea2ed018f85a3ac9db8f926cddd" name="acefc6050a5b9c5c80a81b073b07bee54aacfa9ea2ed018f85a3ac9db8f926cddd"></a>floatydelay&#160;</td><td class="fielddoc"></td></tr>
 <tr><td class="fieldname"><a id="acefc6050a5b9c5c80a81b073b07bee54a665955ec94c32107a77bfd2471612bd3" name="acefc6050a5b9c5c80a81b073b07bee54a665955ec94c32107a77bfd2471612bd3"></a>bonsai&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="acefc6050a5b9c5c80a81b073b07bee54ada3d68ec12881e0ebe45e90f40566f69" name="acefc6050a5b9c5c80a81b073b07bee54ada3d68ec12881e0ebe45e90f40566f69"></a>lifted_fastsvf&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="acefc6050a5b9c5c80a81b073b07bee54a2c455aa24ba00319cad1a9bc096dc6b7" name="acefc6050a5b9c5c80a81b073b07bee54a2c455aa24ba00319cad1a9bc096dc6b7"></a>lifted_compressor&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="acefc6050a5b9c5c80a81b073b07bee54ab71ba99905f987e65ce4b846769725a0" name="acefc6050a5b9c5c80a81b073b07bee54ab71ba99905f987e65ce4b846769725a0"></a>lifted_tilteq&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="acefc6050a5b9c5c80a81b073b07bee54a50dd5881d51415de94d0f2bb0d42fd09" name="acefc6050a5b9c5c80a81b073b07bee54a50dd5881d51415de94d0f2bb0d42fd09"></a>lifted_waveshaper&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="acefc6050a5b9c5c80a81b073b07bee54a75cd6bb6e9905b054da9e3323d9b9341" name="acefc6050a5b9c5c80a81b073b07bee54a75cd6bb6e9905b054da9e3323d9b9341"></a>lifted_tremolo&#160;</td><td class="fielddoc"></td></tr>
 </table>
 
 </div>
@@ -749,6 +784,211 @@ Variables</h2></td></tr>
 
 </div>
 </div>
+<a id="a1961b52e59e249d883b9485da35a3e28" name="a1961b52e59e249d883b9485da35a3e28"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1961b52e59e249d883b9485da35a3e28">&#9670;&#160;</a></span>DEFINE_LIFTED_BUSFX() <span class="overload">[1/4]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">DEFINE_LIFTED_BUSFX </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="#acefc6050a5b9c5c80a81b073b07bee54ada3d68ec12881e0ebe45e90f40566f69">lifted_fastsvf</a></td>          <td class="paramname"><span class="paramname"><em></em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">proct_CytomicSVF</td>          <td class="paramname"><span class="paramname"><em></em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">&quot;lifted-fastsvf&quot;</td>          <td class="paramname"><span class="paramname"><em></em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">&quot;Fast SVF&quot;</td>          <td class="paramname"><span class="paramname"><em></em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="reference">References <a class="el" href="#acefc6050a5b9c5c80a81b073b07bee54ada3d68ec12881e0ebe45e90f40566f69">lifted_fastsvf</a>.</p>
+
+</div>
+</div>
+<a id="a91757b0a78543be250a778dd05071ab8" name="a91757b0a78543be250a778dd05071ab8"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a91757b0a78543be250a778dd05071ab8">&#9670;&#160;</a></span>DEFINE_LIFTED_BUSFX() <span class="overload">[2/4]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">DEFINE_LIFTED_BUSFX </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="#acefc6050a5b9c5c80a81b073b07bee54a2c455aa24ba00319cad1a9bc096dc6b7">lifted_compressor</a></td>          <td class="paramname"><span class="paramname"><em></em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">proct_Compressor</td>          <td class="paramname"><span class="paramname"><em></em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">&quot;lifted-compressor&quot;</td>          <td class="paramname"><span class="paramname"><em></em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">&quot;Compressor&quot;</td>          <td class="paramname"><span class="paramname"><em></em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="reference">References <a class="el" href="#acefc6050a5b9c5c80a81b073b07bee54a2c455aa24ba00319cad1a9bc096dc6b7">lifted_compressor</a>.</p>
+
+</div>
+</div>
+<a id="ac55680da078d60aa617492ca9cc81e37" name="ac55680da078d60aa617492ca9cc81e37"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac55680da078d60aa617492ca9cc81e37">&#9670;&#160;</a></span>DEFINE_LIFTED_BUSFX_NO_MIX()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">DEFINE_LIFTED_BUSFX_NO_MIX </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="#acefc6050a5b9c5c80a81b073b07bee54ab71ba99905f987e65ce4b846769725a0">lifted_tilteq</a></td>          <td class="paramname"><span class="paramname"><em></em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">proct_eq_tilt</td>          <td class="paramname"><span class="paramname"><em></em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">&quot;lifted-tilteq&quot;</td>          <td class="paramname"><span class="paramname"><em></em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">&quot;Tilt EQ&quot;</td>          <td class="paramname"><span class="paramname"><em></em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="reference">References <a class="el" href="#acefc6050a5b9c5c80a81b073b07bee54ab71ba99905f987e65ce4b846769725a0">lifted_tilteq</a>.</p>
+
+</div>
+</div>
+<a id="abc3ba23b41edc064f01307f62c477a04" name="abc3ba23b41edc064f01307f62c477a04"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#abc3ba23b41edc064f01307f62c477a04">&#9670;&#160;</a></span>DEFINE_LIFTED_BUSFX() <span class="overload">[3/4]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">DEFINE_LIFTED_BUSFX </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="#acefc6050a5b9c5c80a81b073b07bee54a50dd5881d51415de94d0f2bb0d42fd09">lifted_waveshaper</a></td>          <td class="paramname"><span class="paramname"><em></em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">proct_fx_waveshaper</td>          <td class="paramname"><span class="paramname"><em></em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">&quot;lifted-waveshaper&quot;</td>          <td class="paramname"><span class="paramname"><em></em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">&quot;Waveshaper&quot;</td>          <td class="paramname"><span class="paramname"><em></em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="reference">References <a class="el" href="#acefc6050a5b9c5c80a81b073b07bee54a50dd5881d51415de94d0f2bb0d42fd09">lifted_waveshaper</a>.</p>
+
+</div>
+</div>
+<a id="a460b76cd23747187c5bab01f18804953" name="a460b76cd23747187c5bab01f18804953"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a460b76cd23747187c5bab01f18804953">&#9670;&#160;</a></span>DEFINE_LIFTED_BUSFX() <span class="overload">[4/4]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">DEFINE_LIFTED_BUSFX </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="#acefc6050a5b9c5c80a81b073b07bee54a75cd6bb6e9905b054da9e3323d9b9341">lifted_tremolo</a></td>          <td class="paramname"><span class="paramname"><em></em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">proct_Tremolo</td>          <td class="paramname"><span class="paramname"><em></em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">&quot;lifted-tremolo&quot;</td>          <td class="paramname"><span class="paramname"><em></em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">&quot;Tremolo&quot;</td>          <td class="paramname"><span class="paramname"><em></em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="reference">References <a class="el" href="#acefc6050a5b9c5c80a81b073b07bee54a75cd6bb6e9905b054da9e3323d9b9341">lifted_tremolo</a>.</p>
+
+</div>
+</div>
+<a id="a0f8be9a648f7b3c14e2d33d96f1d1625" name="a0f8be9a648f7b3c14e2d33d96f1d1625"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0f8be9a648f7b3c14e2d33d96f1d1625">&#9670;&#160;</a></span>getLiftedProcessorType()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="namespacescxt_1_1dsp_1_1processor.html#a6264934da00ac4586e42daee39664b1f">dsp::processor::ProcessorType</a> getLiftedProcessorType </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="#acefc6050a5b9c5c80a81b073b07bee54">AvailableBusEffects</a></td>          <td class="paramname"><span class="paramname"><em>p</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="reference">References <a class="el" href="namespacescxt_1_1engine_1_1dtl.html#a45e58d73cdb674f5fb2d1ce6c99b7ce4">scxt::engine::dtl::genericWrapper()</a>, <a class="el" href="namespacescxt_1_1engine_1_1dtl.html#a812f3efd85950a13739c1fdfdb7bbd6c">scxt::engine::dtl::implGetLiftedProcessorType()</a>, and <a class="el" href="namespacescxt_1_1dsp_1_1processor.html#a6264934da00ac4586e42daee39664b1fab6080b828311d406f61ea40920cfecf7">scxt::dsp::processor::proct_none</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="#a0f82460dcdfb561b41b18d4c26bc4630">isLiftedBusEffect()</a>, <a class="el" href="structscxt_1_1ui_1_1app_1_1shared_1_1PartEffectsPane.html#ace42fb537117d3ad9072c08c82f19cb2">PartEffectsPane&lt; forBus &gt;::liftedType()</a>, and <a class="el" href="namespacescxt_1_1messaging_1_1client.html#a927e6f05689e5184e29fe8c7e0c9a99e">scxt::messaging::client::setBusEffectStorage()</a>.</p>
+
+</div>
+</div>
+<a id="a75bbef1a05d0275d3d425e751c2aab5a" name="a75bbef1a05d0275d3d425e751c2aab5a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a75bbef1a05d0275d3d425e751c2aab5a">&#9670;&#160;</a></span>getLiftedWithMix()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool getLiftedWithMix </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="#acefc6050a5b9c5c80a81b073b07bee54">AvailableBusEffects</a></td>          <td class="paramname"><span class="paramname"><em>p</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="reference">References <a class="el" href="namespacescxt_1_1engine_1_1dtl.html#a45e58d73cdb674f5fb2d1ce6c99b7ce4">scxt::engine::dtl::genericWrapper()</a>.</p>
+
+</div>
+</div>
 <a id="ab455f0f9814a10a34cb798563a86c873" name="ab455f0f9814a10a34cb798563a86c873"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#ab455f0f9814a10a34cb798563a86c873">&#9670;&#160;</a></span>getBusEffectStreamingName()</h2>
 
@@ -806,7 +1046,7 @@ Variables</h2></td></tr>
 
 <p class="reference">References <a class="el" href="namespacescxt_1_1engine_1_1dtl.html#a45e58d73cdb674f5fb2d1ce6c99b7ce4">scxt::engine::dtl::genericWrapper()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="structscxt_1_1ui_1_1app_1_1shared_1_1PartEffectsPane.html#a59871f0b6ad9878427e723d8b18e2d5c">PartEffectsPane&lt; forBus &gt;::loadPreset()</a>, and <a class="el" href="structscxt_1_1ui_1_1app_1_1shared_1_1PartEffectsPane.html#af8ad5805971d996ed630c997490bdbae">PartEffectsPane&lt; forBus &gt;::savePreset()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="structscxt_1_1ui_1_1app_1_1shared_1_1PartEffectsPane.html#a518d76b3be6e19afe6cebd05697cf20f">PartEffectsPane&lt; forBus &gt;::effectDisplayName()</a>, <a class="el" href="structscxt_1_1ui_1_1app_1_1shared_1_1PartEffectsPane.html#a59871f0b6ad9878427e723d8b18e2d5c">PartEffectsPane&lt; forBus &gt;::loadPreset()</a>, and <a class="el" href="structscxt_1_1ui_1_1app_1_1shared_1_1PartEffectsPane.html#af8ad5805971d996ed630c997490bdbae">PartEffectsPane&lt; forBus &gt;::savePreset()</a>.</p>
 
 </div>
 </div>
@@ -1141,6 +1381,25 @@ Variables</h2></td></tr>
 <p class="reference">References <a class="el" href="#a99904f2c6e1ed9d61e6f170de982c100afabc47cc0b89f312383d73758448c5ee">ROUND_ROBIN_CYCLE</a>, <a class="el" href="#a99904f2c6e1ed9d61e6f170de982c100a1d004d754483e6fe1abe4b1c1940b68e">ROUND_ROBIN_RANDOM</a>, and <a class="el" href="#a99904f2c6e1ed9d61e6f170de982c100abeed604079fb9e532bff709260021e94">ROUND_ROBIN_SHUFFLE</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="structscxt_1_1engine_1_1Part.html#a69ca17e1b28f60b2eb71270c0b53a1e8">Part::advanceRoundRobinSets()</a>, <a class="el" href="structscxt_1_1engine_1_1Engine.html#a0685fc6148429f80ee8ad0a4cb710ab3">Engine::firePedalTriggers()</a>, <a class="el" href="structscxt_1_1engine_1_1Part.html#a21e417340f73af67bc75bc2f5a91b368">Part::roundRobinSetsForNote()</a>, and <a class="el" href="structscxt_1_1engine_1_1GTRoundRobin.html#a5e1c3e4cdf6789f725f0df96aa558ade">GTRoundRobin::storageAdjusted()</a>.</p>
+
+</div>
+</div>
+<a id="a0f82460dcdfb561b41b18d4c26bc4630" name="a0f82460dcdfb561b41b18d4c26bc4630"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0f82460dcdfb561b41b18d4c26bc4630">&#9670;&#160;</a></span>isLiftedBusEffect()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool isLiftedBusEffect </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="#acefc6050a5b9c5c80a81b073b07bee54">AvailableBusEffects</a></td>          <td class="paramname"><span class="paramname"><em>t</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="reference">References <a class="el" href="#a0f8be9a648f7b3c14e2d33d96f1d1625">getLiftedProcessorType()</a>, and <a class="el" href="namespacescxt_1_1dsp_1_1processor.html#a6264934da00ac4586e42daee39664b1fab6080b828311d406f61ea40920cfecf7">scxt::dsp::processor::proct_none</a>.</p>
 
 </div>
 </div>

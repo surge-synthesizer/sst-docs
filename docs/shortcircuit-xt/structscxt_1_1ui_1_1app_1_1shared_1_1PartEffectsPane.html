@@ -147,6 +147,10 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:a59871f0b6ad9878427e723d8b18e2d5c" id="r_a59871f0b6ad9878427e723d8b18e2d5c"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a59871f0b6ad9878427e723d8b18e2d5c">loadPreset</a> ()</td></tr>
 <tr class="memitem:af8ad5805971d996ed630c997490bdbae" id="r_af8ad5805971d996ed630c997490bdbae"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af8ad5805971d996ed630c997490bdbae">savePreset</a> ()</td></tr>
 <tr class="memitem:a5050a5807270877798981e21b07457d7" id="r_a5050a5807270877798981e21b07457d7"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a5050a5807270877798981e21b07457d7">applyPresetXML</a> (const std::string &amp;)</td></tr>
+<tr class="memitem:a6b024bd825adf66a6d9d987310273681" id="r_a6b024bd825adf66a6d9d987310273681"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a6b024bd825adf66a6d9d987310273681">addVoicePresetItems</a> (juce::PopupMenu &amp;p)</td></tr>
+<tr class="memitem:ada939ec4b8237c32b7025b24cf6a0357" id="r_ada939ec4b8237c32b7025b24cf6a0357"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ada939ec4b8237c32b7025b24cf6a0357">loadVoicePreset</a> ()</td></tr>
+<tr class="memitem:a4dd1ec07e12b58027eff12506a34b798" id="r_a4dd1ec07e12b58027eff12506a34b798"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a4dd1ec07e12b58027eff12506a34b798">saveVoicePreset</a> ()</td></tr>
+<tr class="memitem:a10da732ea1a0aa2e2ee86ecd7ba27571" id="r_a10da732ea1a0aa2e2ee86ecd7ba27571"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a10da732ea1a0aa2e2ee86ecd7ba27571">applyVoicePresetXML</a> (const std::string &amp;)</td></tr>
 <tr class="memitem:a2f44ff035bb0baae4bf73cfeeba29f07" id="r_a2f44ff035bb0baae4bf73cfeeba29f07"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a2f44ff035bb0baae4bf73cfeeba29f07">paintMetadata</a> (juce::Graphics &amp;g, const juce::Rectangle&lt; int &gt; &amp;into)</td></tr>
 <tr class="memitem:af4b7e0f49cf4e0fde0dbcdcae6a3410c" id="r_af4b7e0f49cf4e0fde0dbcdcae6a3410c"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af4b7e0f49cf4e0fde0dbcdcae6a3410c">mouseDown</a> (const juce::MouseEvent &amp;event) override</td></tr>
 <tr class="memitem:ae3108df24eb25aa31267dd390407716b" id="r_ae3108df24eb25aa31267dd390407716b"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae3108df24eb25aa31267dd390407716b">mouseDrag</a> (const juce::MouseEvent &amp;event) override</td></tr>
@@ -220,6 +224,10 @@ Protected Member Functions</h2></td></tr>
 <tr class="memitem:abb67bb4a1e5aa5ed59478cdd8e581053" id="r_abb67bb4a1e5aa5ed59478cdd8e581053"><td class="memItemLeft" align="right" valign="top">juce::Component *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#abb67bb4a1e5aa5ed59478cdd8e581053">addLabel</a> (const std::string &amp;txt)</td></tr>
 <tr class="memitem:a7f5de275519ad16e48a8873353d2968a" id="r_a7f5de275519ad16e48a8873353d2968a"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a7f5de275519ad16e48a8873353d2968a">rebuildDefaultLayout</a> ()</td></tr>
 <tr class="memitem:a1c412df8714956b27f4f6e0f74311d84" id="r_a1c412df8714956b27f4f6e0f74311d84"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a1c412df8714956b27f4f6e0f74311d84">rebuildWithJsonLayoutEngine</a> (const std::string &amp;path)</td></tr>
+<tr class="memitem:ad1948da76cd8df4638d1a13da000df6a" id="r_ad1948da76cd8df4638d1a13da000df6a"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ad1948da76cd8df4638d1a13da000df6a">rebuildLiftedLayout</a> ()</td></tr>
+<tr class="memitem:ace42fb537117d3ad9072c08c82f19cb2" id="r_ace42fb537117d3ad9072c08c82f19cb2"><td class="memItemLeft" align="right" valign="top"><a class="el" href="namespacescxt_1_1dsp_1_1processor.html#a6264934da00ac4586e42daee39664b1f">dsp::processor::ProcessorType</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ace42fb537117d3ad9072c08c82f19cb2">liftedType</a> () const</td></tr>
+<tr class="memitem:aff1b1cfa84b3a1dfc5a24be95a229296" id="r_aff1b1cfa84b3a1dfc5a24be95a229296"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aff1b1cfa84b3a1dfc5a24be95a229296">liftedSlotFor</a> (bool isInt, int index) const</td></tr>
+<tr class="memitem:a1cdd91a83aab4e065fa883a7c1ed963c" id="r_a1cdd91a83aab4e065fa883a7c1ed963c"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a1cdd91a83aab4e065fa883a7c1ed963c">liftedIntValue</a> (int index) const</td></tr>
 <tr class="memitem:ac43e491cde9a19c6d6d14719829ec752" id="r_ac43e491cde9a19c6d6d14719829ec752"><td class="memTemplParams" colspan="2">template&lt;typename Att&gt; </td></tr>
 <tr class="memitem:ac43e491cde9a19c6d6d14719829ec752 template"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac43e491cde9a19c6d6d14719829ec752">busEffectStorageChangedFromGUI</a> (const Att &amp;at, int idx)</td></tr>
 <tr class="memitem:ac5f683369143af4d143c3692ce1465df" id="r_ac5f683369143af4d143c3692ce1465df"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac5f683369143af4d143c3692ce1465df">busEffectStorageChangedFromGUI</a> ()</td></tr>
@@ -227,6 +235,9 @@ Protected Member Functions</h2></td></tr>
 <tr class="heading"><td colspan="2"><h2 id="header-pro-attribs" class="groupheader"><a id="pro-attribs" name="pro-attribs"></a>
 Protected Attributes</h2></td></tr>
 <tr class="memitem:ad1b58857db4b94ac289c8d9b41467430" id="r_ad1b58857db4b94ac289c8d9b41467430"><td class="memItemLeft" align="right" valign="top">std::vector&lt; std::unique_ptr&lt; juce::Component &gt; &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ad1b58857db4b94ac289c8d9b41467430">jsonLabels</a></td></tr>
+<tr class="memitem:af1c154684208985fc8ca17a0744bed21" id="r_af1c154684208985fc8ca17a0744bed21"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af1c154684208985fc8ca17a0744bed21">inLiftedLayout</a> {false}</td></tr>
+<tr class="memitem:a0f17c732cf190ea970bd79765c6fdd0f" id="r_a0f17c732cf190ea970bd79765c6fdd0f"><td class="memItemLeft" align="right" valign="top">float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a0f17c732cf190ea970bd79765c6fdd0f">liftedScale</a> {1.f}</td></tr>
+<tr class="memitem:ae3a93ab7835c9af2ad13fa18cf2e9e47" id="r_ae3a93ab7835c9af2ad13fa18cf2e9e47"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae3a93ab7835c9af2ad13fa18cf2e9e47">liftedBottom</a> {0}</td></tr>
 </table>
 <a name="doc-typedef-members" id="doc-typedef-members"></a><h2 id="header-doc-typedef-members" class="groupheader">Member Typedef Documentation</h2>
 <a id="a36ab7a59dc8040a516b2a1266050754d" name="a36ab7a59dc8040a516b2a1266050754d"></a>
@@ -397,9 +408,7 @@ template&lt;bool forBus&gt; </div>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">References <a class="el" href="structscxt_1_1ui_1_1app_1_1shared_1_1FXSlotBearing.html#a3cd3eeeac865e6771d4a628cf3fbbc5d">FXSlotBearing::busAddressOrPart</a>, and <a class="el" href="structscxt_1_1ui_1_1app_1_1shared_1_1FXSlotBearing.html#a9bd6df87121c0c72a7557e942bb9ed14">FXSlotBearing::fxSlot</a>.</p>
-
-<p class="reference">Referenced by <a class="el" href="#a5050a5807270877798981e21b07457d7">applyPresetXML()</a>, <a class="el" href="#af54f58e79587ca77ec90858399143e62">attachMenuButtonToInt()</a>, <a class="el" href="#aa6239c32eaa5ddf8705b516b688e8226">attachToggleToDeactivated()</a>, <a class="el" href="#a785bf5946b1aa7b77e9ebc8e96352f08">attachWidgetToFloat()</a>, <a class="el" href="#ac5f683369143af4d143c3692ce1465df">busEffectStorageChangedFromGUI()</a>, <a class="el" href="#ac644efad92f2b430f4de0bcc22ac2df1">createBindAndPosition()</a>, <a class="el" href="#a59871f0b6ad9878427e723d8b18e2d5c">loadPreset()</a>, <a class="el" href="#a518e874f19ef2f2a390f96f3f63e2706">rebuild()</a>, <a class="el" href="#a7f5de275519ad16e48a8873353d2968a">rebuildDefaultLayout()</a>, and <a class="el" href="#af8ad5805971d996ed630c997490bdbae">savePreset()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="#a5050a5807270877798981e21b07457d7">applyPresetXML()</a>, <a class="el" href="#a10da732ea1a0aa2e2ee86ecd7ba27571">applyVoicePresetXML()</a>, <a class="el" href="#af54f58e79587ca77ec90858399143e62">attachMenuButtonToInt()</a>, <a class="el" href="#aa6239c32eaa5ddf8705b516b688e8226">attachToggleToDeactivated()</a>, <a class="el" href="#a785bf5946b1aa7b77e9ebc8e96352f08">attachWidgetToFloat()</a>, <a class="el" href="#ac5f683369143af4d143c3692ce1465df">busEffectStorageChangedFromGUI()</a>, <a class="el" href="#ac644efad92f2b430f4de0bcc22ac2df1">createBindAndPosition()</a>, <a class="el" href="#a1cdd91a83aab4e065fa883a7c1ed963c">liftedIntValue()</a>, <a class="el" href="#ace42fb537117d3ad9072c08c82f19cb2">liftedType()</a>, <a class="el" href="#a59871f0b6ad9878427e723d8b18e2d5c">loadPreset()</a>, <a class="el" href="#a2f44ff035bb0baae4bf73cfeeba29f07">paintMetadata()</a>, <a class="el" href="#a518e874f19ef2f2a390f96f3f63e2706">rebuild()</a>, <a class="el" href="#a7f5de275519ad16e48a8873353d2968a">rebuildDefaultLayout()</a>, <a class="el" href="#ad1948da76cd8df4638d1a13da000df6a">rebuildLiftedLayout()</a>, and <a class="el" href="#af8ad5805971d996ed630c997490bdbae">savePreset()</a>.</p>
 
 </div>
 </div>
@@ -420,7 +429,7 @@ template&lt;bool forBus&gt; </div>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">References <a class="el" href="structscxt_1_1ui_1_1app_1_1shared_1_1FXSlotBearing.html#a3cd3eeeac865e6771d4a628cf3fbbc5d">FXSlotBearing::busAddressOrPart</a>, <a class="el" href="structscxt_1_1ui_1_1app_1_1shared_1_1FXSlotBearing.html#a9bd6df87121c0c72a7557e942bb9ed14">FXSlotBearing::fxSlot</a>, <a class="el" href="#a0ab7dac5d383a3e660eef832ac54e793">parent</a>, and <a class="el" href="utils_8h.html#a09e12b950d934e1b230e6466fddd8aff">SCLOG_ONCE_IF</a>.</p>
+<p class="reference">References <a class="el" href="structscxt_1_1ui_1_1app_1_1shared_1_1FXSlotBearing.html#a3cd3eeeac865e6771d4a628cf3fbbc5d">FXSlotBearing::busAddressOrPart</a>, <a class="el" href="structscxt_1_1ui_1_1app_1_1shared_1_1FXSlotBearing.html#a9bd6df87121c0c72a7557e942bb9ed14">FXSlotBearing::fxSlot</a>, and <a class="el" href="utils_8h.html#a09e12b950d934e1b230e6466fddd8aff">SCLOG_ONCE_IF</a>.</p>
 
 </div>
 </div>
@@ -512,9 +521,9 @@ template&lt;bool forBus&gt; </div>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">References <a class="el" href="#a45050a2a62f8b7da9193bf7a68cf7419">components</a>, <a class="el" href="#a518d76b3be6e19afe6cebd05697cf20f">effectDisplayName()</a>, <a class="el" href="#a725e877df0125a19a714dcf6bbf9e7f2">floatAttachments</a>, and <a class="el" href="#a5ef54196a25dcce27bb28915b1fa4d8e">getPartFXStorage()</a>.</p>
+<p class="reference">References <a class="el" href="#a5ef54196a25dcce27bb28915b1fa4d8e">getPartFXStorage()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="#a5050a5807270877798981e21b07457d7">applyPresetXML()</a>, <a class="el" href="#a31cc081b3c77bc8855de79094fc1da42">resized()</a>, <a class="el" href="#a8b5a9211264652f80cb0d0a9f3099bc6">setBusAddress()</a>, and <a class="el" href="#a36385f1b7a7a2f92bcdb5c765041efd1">setSelectedPart()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="#a5050a5807270877798981e21b07457d7">applyPresetXML()</a>, <a class="el" href="#a10da732ea1a0aa2e2ee86ecd7ba27571">applyVoicePresetXML()</a>, <a class="el" href="#a31cc081b3c77bc8855de79094fc1da42">resized()</a>, <a class="el" href="#a8b5a9211264652f80cb0d0a9f3099bc6">setBusAddress()</a>, and <a class="el" href="#a36385f1b7a7a2f92bcdb5c765041efd1">setSelectedPart()</a>.</p>
 
 </div>
 </div>
@@ -535,7 +544,7 @@ template&lt;bool forBus&gt; </div>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">References <a class="el" href="structscxt_1_1ui_1_1app_1_1HasEditor.html#a7a92928a81039469a2ce959b39d89d2b">HasEditor::editor</a>.</p>
+<p class="reference">References <a class="el" href="#a6b024bd825adf66a6d9d987310273681">addVoicePresetItems()</a>, <a class="el" href="structscxt_1_1ui_1_1app_1_1HasEditor.html#a7a92928a81039469a2ce959b39d89d2b">HasEditor::editor</a>, <a class="el" href="#ace42fb537117d3ad9072c08c82f19cb2">liftedType()</a>, and <a class="el" href="namespacescxt_1_1dsp_1_1processor.html#a6264934da00ac4586e42daee39664b1fab6080b828311d406f61ea40920cfecf7">scxt::dsp::processor::proct_none</a>.</p>
 
 </div>
 </div>
@@ -594,7 +603,7 @@ template&lt;bool forBus&gt; </div>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">References <a class="el" href="namespacescxt_1_1engine.html#acefc6050a5b9c5c80a81b073b07bee54a665955ec94c32107a77bfd2471612bd3">scxt::engine::bonsai</a>, <a class="el" href="namespacescxt_1_1engine.html#acefc6050a5b9c5c80a81b073b07bee54a5e14a979358fed591dc52376e043d852">scxt::engine::delay</a>, <a class="el" href="#a518d76b3be6e19afe6cebd05697cf20f">effectDisplayName()</a>, <a class="el" href="namespacescxt_1_1engine.html#acefc6050a5b9c5c80a81b073b07bee54a3e94509259f9c55527b74041502c0d86">scxt::engine::flanger</a>, <a class="el" href="namespacescxt_1_1engine.html#acefc6050a5b9c5c80a81b073b07bee54aacfa9ea2ed018f85a3ac9db8f926cddd">scxt::engine::floatydelay</a>, <a class="el" href="namespacescxt_1_1engine.html#acefc6050a5b9c5c80a81b073b07bee54ad90d0bb18e84fbd4a15a0c404bf60bac">scxt::engine::nimbus</a>, <a class="el" href="namespacescxt_1_1engine.html#acefc6050a5b9c5c80a81b073b07bee54ab7e4e0120a041dbe6528b050c04269e0">scxt::engine::none</a>, <a class="el" href="#a0ab7dac5d383a3e660eef832ac54e793">parent</a>, <a class="el" href="namespacescxt_1_1engine.html#acefc6050a5b9c5c80a81b073b07bee54a7b3d1bfc7c25c64d8b1a371b61358dbf">scxt::engine::phaser</a>, <a class="el" href="namespacescxt_1_1engine.html#acefc6050a5b9c5c80a81b073b07bee54a5e3e9456828447acd24ca9b2a0957412">scxt::engine::reverb1</a>, <a class="el" href="namespacescxt_1_1engine.html#acefc6050a5b9c5c80a81b073b07bee54a2db8425ceaee44c5cc8595d66fd33c0a">scxt::engine::reverb2</a>, and <a class="el" href="namespacescxt_1_1engine.html#acefc6050a5b9c5c80a81b073b07bee54a88e96a14510666fa91f396febeaa0ef9">scxt::engine::treemonster</a>.</p>
+<p class="reference">References <a class="el" href="namespacescxt_1_1engine.html#acefc6050a5b9c5c80a81b073b07bee54a665955ec94c32107a77bfd2471612bd3">scxt::engine::bonsai</a>, <a class="el" href="namespacescxt_1_1engine.html#acefc6050a5b9c5c80a81b073b07bee54a5e14a979358fed591dc52376e043d852">scxt::engine::delay</a>, <a class="el" href="#a518d76b3be6e19afe6cebd05697cf20f">effectDisplayName()</a>, <a class="el" href="namespacescxt_1_1engine.html#acefc6050a5b9c5c80a81b073b07bee54a3e94509259f9c55527b74041502c0d86">scxt::engine::flanger</a>, <a class="el" href="namespacescxt_1_1engine.html#acefc6050a5b9c5c80a81b073b07bee54aacfa9ea2ed018f85a3ac9db8f926cddd">scxt::engine::floatydelay</a>, <a class="el" href="namespacescxt_1_1engine.html#acefc6050a5b9c5c80a81b073b07bee54ada3d68ec12881e0ebe45e90f40566f69">scxt::engine::lifted_fastsvf</a>, <a class="el" href="namespacescxt_1_1engine.html#acefc6050a5b9c5c80a81b073b07bee54ad90d0bb18e84fbd4a15a0c404bf60bac">scxt::engine::nimbus</a>, <a class="el" href="namespacescxt_1_1engine.html#acefc6050a5b9c5c80a81b073b07bee54ab7e4e0120a041dbe6528b050c04269e0">scxt::engine::none</a>, <a class="el" href="#a0ab7dac5d383a3e660eef832ac54e793">parent</a>, <a class="el" href="namespacescxt_1_1engine.html#acefc6050a5b9c5c80a81b073b07bee54a7b3d1bfc7c25c64d8b1a371b61358dbf">scxt::engine::phaser</a>, <a class="el" href="namespacescxt_1_1engine.html#acefc6050a5b9c5c80a81b073b07bee54a5e3e9456828447acd24ca9b2a0957412">scxt::engine::reverb1</a>, <a class="el" href="namespacescxt_1_1engine.html#acefc6050a5b9c5c80a81b073b07bee54a2db8425ceaee44c5cc8595d66fd33c0a">scxt::engine::reverb2</a>, and <a class="el" href="namespacescxt_1_1engine.html#acefc6050a5b9c5c80a81b073b07bee54a88e96a14510666fa91f396febeaa0ef9">scxt::engine::treemonster</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="structscxt_1_1ui_1_1app_1_1mixer__screen_1_1ChannelStrip.html#a6dad11b6315e8cbce24bf0c017843350">ChannelStrip::ChannelStrip()</a>, and <a class="el" href="#a18f34d10dbff8669a3008af91db61319">showNameSelect()</a>.</p>
 
@@ -663,6 +672,98 @@ template&lt;bool forBus&gt; </div>
 
 </div>
 </div>
+<a id="a6b024bd825adf66a6d9d987310273681" name="a6b024bd825adf66a6d9d987310273681"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6b024bd825adf66a6d9d987310273681">&#9670;&#160;</a></span>addVoicePresetItems()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;bool forBus&gt; </div>
+      <table class="memname">
+        <tr>
+          <td class="memname">void addVoicePresetItems </td>
+          <td>(</td>
+          <td class="paramtype">juce::PopupMenu &amp;</td>          <td class="paramname"><span class="paramname"><em>p</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="reference">References <a class="el" href="structscxt_1_1ui_1_1app_1_1HasEditor.html#a7a92928a81039469a2ce959b39d89d2b">HasEditor::editor</a>, <a class="el" href="namespacescxt.html#a606be123afc606046b0b1d315f755cf1">scxt::extensionMatches()</a>, <a class="el" href="namespacescxt_1_1dsp_1_1processor.html#ab409dd604779f7a7491d37cd224b244a">scxt::dsp::processor::getProcessorName()</a>, <a class="el" href="namespacescxt_1_1dsp_1_1processor.html#a5bb6bfeba27299cfd2060f8c74e22482">scxt::dsp::processor::getProcessorSSTVoiceDisplayName()</a>, <a class="el" href="namespacescxt_1_1dsp_1_1processor.html#afaeebbfec93b018862e723ba9dfbfd82">scxt::dsp::processor::getProcessorStreamingName()</a>, and <a class="el" href="#ace42fb537117d3ad9072c08c82f19cb2">liftedType()</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="#ac91c4dec009b5feed314ea883c223989">showHamburger()</a>.</p>
+
+</div>
+</div>
+<a id="ada939ec4b8237c32b7025b24cf6a0357" name="ada939ec4b8237c32b7025b24cf6a0357"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ada939ec4b8237c32b7025b24cf6a0357">&#9670;&#160;</a></span>loadVoicePreset()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;bool forBus&gt; </div>
+      <table class="memname">
+        <tr>
+          <td class="memname">void loadVoicePreset </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="reference">References <a class="el" href="structscxt_1_1ui_1_1app_1_1HasEditor.html#a7a92928a81039469a2ce959b39d89d2b">HasEditor::editor</a>, <a class="el" href="namespacescxt_1_1dsp_1_1processor.html#ab409dd604779f7a7491d37cd224b244a">scxt::dsp::processor::getProcessorName()</a>, <a class="el" href="#ace42fb537117d3ad9072c08c82f19cb2">liftedType()</a>, and <a class="el" href="#ada939ec4b8237c32b7025b24cf6a0357">loadVoicePreset()</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="#ada939ec4b8237c32b7025b24cf6a0357">loadVoicePreset()</a>.</p>
+
+</div>
+</div>
+<a id="a4dd1ec07e12b58027eff12506a34b798" name="a4dd1ec07e12b58027eff12506a34b798"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4dd1ec07e12b58027eff12506a34b798">&#9670;&#160;</a></span>saveVoicePreset()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;bool forBus&gt; </div>
+      <table class="memname">
+        <tr>
+          <td class="memname">void saveVoicePreset </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="reference">References <a class="el" href="structscxt_1_1ui_1_1app_1_1HasEditor.html#a7a92928a81039469a2ce959b39d89d2b">HasEditor::editor</a>, <a class="el" href="namespacescxt_1_1dsp_1_1processor.html#ab409dd604779f7a7491d37cd224b244a">scxt::dsp::processor::getProcessorName()</a>, <a class="el" href="namespacescxt_1_1ui_1_1app_1_1shared.html#af85a4bc91e2613eca7e995012f3dc82c">scxt::ui::app::shared::guaranteeExtension()</a>, <a class="el" href="#ace42fb537117d3ad9072c08c82f19cb2">liftedType()</a>, and <a class="el" href="#a4dd1ec07e12b58027eff12506a34b798">saveVoicePreset()</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="#a4dd1ec07e12b58027eff12506a34b798">saveVoicePreset()</a>.</p>
+
+</div>
+</div>
+<a id="a10da732ea1a0aa2e2ee86ecd7ba27571" name="a10da732ea1a0aa2e2ee86ecd7ba27571"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a10da732ea1a0aa2e2ee86ecd7ba27571">&#9670;&#160;</a></span>applyVoicePresetXML()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;bool forBus&gt; </div>
+      <table class="memname">
+        <tr>
+          <td class="memname">void applyVoicePresetXML </td>
+          <td>(</td>
+          <td class="paramtype">const std::string &amp;</td>          <td class="paramname"><span class="paramname"><em>str</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="reference">References <a class="el" href="#a10da732ea1a0aa2e2ee86ecd7ba27571">applyVoicePresetXML()</a>, <a class="el" href="#ac43e491cde9a19c6d6d14719829ec752">busEffectStorageChangedFromGUI()</a>, <a class="el" href="structscxt_1_1ui_1_1app_1_1HasEditor.html#a7a92928a81039469a2ce959b39d89d2b">HasEditor::editor</a>, <a class="el" href="#a5ef54196a25dcce27bb28915b1fa4d8e">getPartFXStorage()</a>, <a class="el" href="#ace42fb537117d3ad9072c08c82f19cb2">liftedType()</a>, and <a class="el" href="#a518e874f19ef2f2a390f96f3f63e2706">rebuild()</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="#a10da732ea1a0aa2e2ee86ecd7ba27571">applyVoicePresetXML()</a>.</p>
+
+</div>
+</div>
 <a id="a2f44ff035bb0baae4bf73cfeeba29f07" name="a2f44ff035bb0baae4bf73cfeeba29f07"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a2f44ff035bb0baae4bf73cfeeba29f07">&#9670;&#160;</a></span>paintMetadata()</h2>
 
@@ -683,6 +784,8 @@ template&lt;bool forBus&gt; </div>
         </tr>
       </table>
 </div><div class="memdoc">
+
+<p class="reference">References <a class="el" href="#a5ef54196a25dcce27bb28915b1fa4d8e">getPartFXStorage()</a>.</p>
 
 </div>
 </div>
@@ -885,7 +988,7 @@ template&lt;typename T&gt; </div>
 
 <p class="reference">References <a class="el" href="#a45050a2a62f8b7da9193bf7a68cf7419">components</a>, <a class="el" href="#a725e877df0125a19a714dcf6bbf9e7f2">floatAttachments</a>, <a class="el" href="#a5ef54196a25dcce27bb28915b1fa4d8e">getPartFXStorage()</a>, <a class="el" href="#a66338bba1063790d3d6f0f599400600f">makeBeginEditSender()</a>, and <a class="el" href="structscxt_1_1ui_1_1app_1_1HasEditor.html#ac9a9c8907b6f21b02412cc3cecaae378">HasEditor::setupFloatWidget()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="#a7f5de275519ad16e48a8873353d2968a">rebuildDefaultLayout()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="#a7f5de275519ad16e48a8873353d2968a">rebuildDefaultLayout()</a>, and <a class="el" href="#ad1948da76cd8df4638d1a13da000df6a">rebuildLiftedLayout()</a>.</p>
 
 </div>
 </div>
@@ -1071,6 +1174,8 @@ template&lt;bool forBus&gt; </div>
 
 <p class="reference">References <a class="el" href="#ab7241884faddfdd53b5394c4db47e30d">addTypedLabel()</a>.</p>
 
+<p class="reference">Referenced by <a class="el" href="#ad1948da76cd8df4638d1a13da000df6a">rebuildLiftedLayout()</a>.</p>
+
 </div>
 </div>
 <a id="a7f5de275519ad16e48a8873353d2968a" name="a7f5de275519ad16e48a8873353d2968a"></a>
@@ -1100,7 +1205,7 @@ template&lt;bool forBus&gt; </div>
 
 <p class="reference">References <a class="el" href="#af54f58e79587ca77ec90858399143e62">attachMenuButtonToInt()</a>, <a class="el" href="#aa6239c32eaa5ddf8705b516b688e8226">attachToggleToDeactivated()</a>, <a class="el" href="#a785bf5946b1aa7b77e9ebc8e96352f08">attachWidgetToFloat()</a>, <a class="el" href="#a45050a2a62f8b7da9193bf7a68cf7419">components</a>, <a class="el" href="#a5ef54196a25dcce27bb28915b1fa4d8e">getPartFXStorage()</a>, <a class="el" href="structscxt_1_1engine_1_1BusEffectStorage.html#a2810c489bcf52c5a37078a7d740f895c">BusEffectStorage::maxBusEffectParams</a>, and <a class="el" href="utils_8h.html#a6bb31fe3727e25c507596ba7f1a9ecfd">SCLOG_IF</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="#a1c412df8714956b27f4f6e0f74311d84">rebuildWithJsonLayoutEngine()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="#ad1948da76cd8df4638d1a13da000df6a">rebuildLiftedLayout()</a>, and <a class="el" href="#a1c412df8714956b27f4f6e0f74311d84">rebuildWithJsonLayoutEngine()</a>.</p>
 
 </div>
 </div>
@@ -1130,6 +1235,132 @@ template&lt;bool forBus&gt; </div>
 </div><div class="memdoc">
 
 <p class="reference">References <a class="el" href="#a45050a2a62f8b7da9193bf7a68cf7419">components</a>, <a class="el" href="structscxt_1_1ui_1_1app_1_1HasEditor.html#a7a92928a81039469a2ce959b39d89d2b">HasEditor::editor</a>, <a class="el" href="#a725e877df0125a19a714dcf6bbf9e7f2">floatAttachments</a>, <a class="el" href="#a2e5a33651cb1f2377a0bc88d570a79c0">intProxyAttachments</a>, <a class="el" href="#a7f5de275519ad16e48a8873353d2968a">rebuildDefaultLayout()</a>, and <a class="el" href="namespacescxt_1_1ui_1_1connectors_1_1jsonlayout.html#a06396229343190ee849343d350320e68">scxt::ui::connectors::jsonlayout::resolveJsonFile()</a>.</p>
+
+</div>
+</div>
+<a id="ad1948da76cd8df4638d1a13da000df6a" name="ad1948da76cd8df4638d1a13da000df6a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad1948da76cd8df4638d1a13da000df6a">&#9670;&#160;</a></span>rebuildLiftedLayout()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;bool forBus&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void rebuildLiftedLayout </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel protected">protected</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="reference">References <a class="el" href="#abb67bb4a1e5aa5ed59478cdd8e581053">addLabel()</a>, <a class="el" href="#a785bf5946b1aa7b77e9ebc8e96352f08">attachWidgetToFloat()</a>, <a class="el" href="#a45050a2a62f8b7da9193bf7a68cf7419">components</a>, <a class="el" href="structscxt_1_1ui_1_1app_1_1HasEditor.html#a7a92928a81039469a2ce959b39d89d2b">HasEditor::editor</a>, <a class="el" href="#a725e877df0125a19a714dcf6bbf9e7f2">floatAttachments</a>, <a class="el" href="#a5ef54196a25dcce27bb28915b1fa4d8e">getPartFXStorage()</a>, <a class="el" href="#af1c154684208985fc8ca17a0744bed21">inLiftedLayout</a>, <a class="el" href="#a2e5a33651cb1f2377a0bc88d570a79c0">intProxyAttachments</a>, <a class="el" href="#ad1b58857db4b94ac289c8d9b41467430">jsonLabels</a>, <a class="el" href="#ae3a93ab7835c9af2ad13fa18cf2e9e47">liftedBottom</a>, <a class="el" href="#a0f17c732cf190ea970bd79765c6fdd0f">liftedScale</a>, <a class="el" href="#ace42fb537117d3ad9072c08c82f19cb2">liftedType()</a>, <a class="el" href="structscxt_1_1engine_1_1LiftedProcessorEffect.html#a558d1d61629a6d0cf6b2001f33d32e61">LiftedProcessorEffect::mixSlot</a>, <a class="el" href="#a7f5de275519ad16e48a8873353d2968a">rebuildDefaultLayout()</a>, <a class="el" href="namespacescxt_1_1ui_1_1connectors_1_1jsonlayout.html#a06396229343190ee849343d350320e68">scxt::ui::connectors::jsonlayout::resolveJsonFile()</a>, and <a class="el" href="namespacescxt_1_1ui_1_1app_1_1shared.html#ab3c2e6dc0b34c51fc14618ebc7ad99f4">scxt::ui::app::shared::voiceFxLayoutPath()</a>.</p>
+
+</div>
+</div>
+<a id="ace42fb537117d3ad9072c08c82f19cb2" name="ace42fb537117d3ad9072c08c82f19cb2"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ace42fb537117d3ad9072c08c82f19cb2">&#9670;&#160;</a></span>liftedType()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;bool forBus&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="namespacescxt_1_1dsp_1_1processor.html#a6264934da00ac4586e42daee39664b1f">dsp::processor::ProcessorType</a> liftedType </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel protected">protected</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="reference">References <a class="el" href="namespacescxt_1_1engine.html#a0f8be9a648f7b3c14e2d33d96f1d1625">scxt::engine::getLiftedProcessorType()</a>, and <a class="el" href="#a5ef54196a25dcce27bb28915b1fa4d8e">getPartFXStorage()</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="#a6b024bd825adf66a6d9d987310273681">addVoicePresetItems()</a>, <a class="el" href="#a10da732ea1a0aa2e2ee86ecd7ba27571">applyVoicePresetXML()</a>, <a class="el" href="#aff1b1cfa84b3a1dfc5a24be95a229296">liftedSlotFor()</a>, <a class="el" href="#ada939ec4b8237c32b7025b24cf6a0357">loadVoicePreset()</a>, <a class="el" href="#ad1948da76cd8df4638d1a13da000df6a">rebuildLiftedLayout()</a>, <a class="el" href="#a4dd1ec07e12b58027eff12506a34b798">saveVoicePreset()</a>, and <a class="el" href="#ac91c4dec009b5feed314ea883c223989">showHamburger()</a>.</p>
+
+</div>
+</div>
+<a id="aff1b1cfa84b3a1dfc5a24be95a229296" name="aff1b1cfa84b3a1dfc5a24be95a229296"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aff1b1cfa84b3a1dfc5a24be95a229296">&#9670;&#160;</a></span>liftedSlotFor()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;bool forBus&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">int liftedSlotFor </td>
+          <td>(</td>
+          <td class="paramtype">bool</td>          <td class="paramname"><span class="paramname"><em>isInt</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>index</em></span>&#160;) const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel protected">protected</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="reference">References <a class="el" href="namespacescxt_1_1dsp_1_1processor.html#a3e697c157398aa06b916054e1f3b8770">scxt::dsp::processor::getProcessorFloatParamCount()</a>, <a class="el" href="namespacescxt_1_1dsp_1_1processor.html#abf7a1c720e2d9d2ceffc5dc9aaa17a3a">scxt::dsp::processor::getProcessorIntParamCount()</a>, and <a class="el" href="#ace42fb537117d3ad9072c08c82f19cb2">liftedType()</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="#ac644efad92f2b430f4de0bcc22ac2df1">createBindAndPosition()</a>, and <a class="el" href="#a1cdd91a83aab4e065fa883a7c1ed963c">liftedIntValue()</a>.</p>
+
+</div>
+</div>
+<a id="a1cdd91a83aab4e065fa883a7c1ed963c" name="a1cdd91a83aab4e065fa883a7c1ed963c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1cdd91a83aab4e065fa883a7c1ed963c">&#9670;&#160;</a></span>liftedIntValue()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;bool forBus&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">int liftedIntValue </td>
+          <td>(</td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>index</em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel protected">protected</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="reference">References <a class="el" href="#a5ef54196a25dcce27bb28915b1fa4d8e">getPartFXStorage()</a>, and <a class="el" href="#aff1b1cfa84b3a1dfc5a24be95a229296">liftedSlotFor()</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="#ac644efad92f2b430f4de0bcc22ac2df1">createBindAndPosition()</a>.</p>
 
 </div>
 </div>
@@ -1176,7 +1407,7 @@ template&lt;bool forBus&gt; </div>
         <tr>
           <td class="memname">void createBindAndPosition </td>
           <td>(</td>
-          <td class="paramtype">const sst::jucegui::layouts::json_document::Control &amp;</td>          <td class="paramname"><span class="paramname"><em>ctrl</em></span>, </td>
+          <td class="paramtype">const sst::jucegui::layouts::json_document::Control &amp;</td>          <td class="paramname"><span class="paramname"><em>jsonCtrl</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
@@ -1191,7 +1422,7 @@ template&lt;bool forBus&gt; </div>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">References <a class="el" href="namespacescxt_1_1ui_1_1connectors_1_1jsonlayout.html#a4892bb766d281e637a745729da86fa85">scxt::ui::connectors::jsonlayout::attachAndPosition()</a>, <a class="el" href="#aa6239c32eaa5ddf8705b516b688e8226">attachToggleToDeactivated()</a>, <a class="el" href="#a45050a2a62f8b7da9193bf7a68cf7419">components</a>, <a class="el" href="namespacescxt_1_1ui_1_1connectors_1_1jsonlayout.html#ad76be1bd72e01d7b51fdf770211e7279">scxt::ui::connectors::jsonlayout::createAndPositionNonDataWidget()</a>, <a class="el" href="namespacescxt_1_1ui_1_1connectors_1_1jsonlayout.html#a61ecdda8f8491cf5b85d8745516bb97e">scxt::ui::connectors::jsonlayout::createContinuousWidget()</a>, <a class="el" href="namespacescxt_1_1ui_1_1connectors_1_1jsonlayout.html#a52472004701deb66fff2bce1c63b122e">scxt::ui::connectors::jsonlayout::createControlLabel()</a>, <a class="el" href="namespacescxt_1_1ui_1_1connectors_1_1jsonlayout.html#ab31406977ff353eca830b99ff15e00c7">scxt::ui::connectors::jsonlayout::createDiscreteWidget()</a>, <a class="el" href="structscxt_1_1ui_1_1app_1_1HasEditor.html#a7a92928a81039469a2ce959b39d89d2b">HasEditor::editor</a>, <a class="el" href="#a725e877df0125a19a714dcf6bbf9e7f2">floatAttachments</a>, <a class="el" href="#a5ef54196a25dcce27bb28915b1fa4d8e">getPartFXStorage()</a>, <a class="el" href="#a2e5a33651cb1f2377a0bc88d570a79c0">intProxyAttachments</a>, <a class="el" href="#ad1b58857db4b94ac289c8d9b41467430">jsonLabels</a>, and <a class="el" href="#a66338bba1063790d3d6f0f599400600f">makeBeginEditSender()</a>.</p>
+<p class="reference">References <a class="el" href="namespacescxt_1_1ui_1_1connectors_1_1jsonlayout.html#a4892bb766d281e637a745729da86fa85">scxt::ui::connectors::jsonlayout::attachAndPosition()</a>, <a class="el" href="#aa6239c32eaa5ddf8705b516b688e8226">attachToggleToDeactivated()</a>, <a class="el" href="#a45050a2a62f8b7da9193bf7a68cf7419">components</a>, <a class="el" href="namespacescxt_1_1ui_1_1connectors_1_1jsonlayout.html#ad76be1bd72e01d7b51fdf770211e7279">scxt::ui::connectors::jsonlayout::createAndPositionNonDataWidget()</a>, <a class="el" href="namespacescxt_1_1ui_1_1connectors_1_1jsonlayout.html#a61ecdda8f8491cf5b85d8745516bb97e">scxt::ui::connectors::jsonlayout::createContinuousWidget()</a>, <a class="el" href="namespacescxt_1_1ui_1_1connectors_1_1jsonlayout.html#a52472004701deb66fff2bce1c63b122e">scxt::ui::connectors::jsonlayout::createControlLabel()</a>, <a class="el" href="namespacescxt_1_1ui_1_1connectors_1_1jsonlayout.html#ab31406977ff353eca830b99ff15e00c7">scxt::ui::connectors::jsonlayout::createDiscreteWidget()</a>, <a class="el" href="structscxt_1_1ui_1_1app_1_1HasEditor.html#a7a92928a81039469a2ce959b39d89d2b">HasEditor::editor</a>, <a class="el" href="#a725e877df0125a19a714dcf6bbf9e7f2">floatAttachments</a>, <a class="el" href="#a5ef54196a25dcce27bb28915b1fa4d8e">getPartFXStorage()</a>, <a class="el" href="#af1c154684208985fc8ca17a0744bed21">inLiftedLayout</a>, <a class="el" href="#a2e5a33651cb1f2377a0bc88d570a79c0">intProxyAttachments</a>, <a class="el" href="namespacescxt_1_1ui_1_1connectors_1_1jsonlayout.html#a287caee2cdf9f4eb3cc7abd6a1516b5c">scxt::ui::connectors::jsonlayout::isEnabled()</a>, <a class="el" href="namespacescxt_1_1ui_1_1connectors_1_1jsonlayout.html#a4452535ec58bc345c35be4fa01477594">scxt::ui::connectors::jsonlayout::isVisible()</a>, <a class="el" href="#ad1b58857db4b94ac289c8d9b41467430">jsonLabels</a>, <a class="el" href="#ae3a93ab7835c9af2ad13fa18cf2e9e47">liftedBottom</a>, <a class="el" href="#a1cdd91a83aab4e065fa883a7c1ed963c">liftedIntValue()</a>, <a class="el" href="#a0f17c732cf190ea970bd79765c6fdd0f">liftedScale</a>, <a class="el" href="#aff1b1cfa84b3a1dfc5a24be95a229296">liftedSlotFor()</a>, <a class="el" href="#a66338bba1063790d3d6f0f599400600f">makeBeginEditSender()</a>, and <a class="el" href="namespacescxt_1_1ui_1_1app_1_1shared.html#a678e2c04df1a0877ed2a8176c8641f6a">scxt::ui::app::shared::makeWaveshaperMenu()</a>.</p>
 
 </div>
 </div>
@@ -1228,7 +1459,7 @@ template&lt;typename Att&gt; </div>
 
 <p class="reference">References <a class="el" href="#ac43e491cde9a19c6d6d14719829ec752">busEffectStorageChangedFromGUI()</a>, and <a class="el" href="structscxt_1_1ui_1_1app_1_1HasEditor.html#a4944d08fa01b119c220cb92ed6802d7e">HasEditor::updateValueTooltip()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="#a5050a5807270877798981e21b07457d7">applyPresetXML()</a>, and <a class="el" href="#ac43e491cde9a19c6d6d14719829ec752">busEffectStorageChangedFromGUI()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="#a5050a5807270877798981e21b07457d7">applyPresetXML()</a>, <a class="el" href="#a10da732ea1a0aa2e2ee86ecd7ba27571">applyVoicePresetXML()</a>, and <a class="el" href="#ac43e491cde9a19c6d6d14719829ec752">busEffectStorageChangedFromGUI()</a>.</p>
 
 </div>
 </div>
@@ -1290,9 +1521,9 @@ template&lt;bool forBus&gt; </div>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">References <a class="el" href="namespacescxt_1_1engine.html#acefc6050a5b9c5c80a81b073b07bee54a665955ec94c32107a77bfd2471612bd3">scxt::engine::bonsai</a>, <a class="el" href="namespacescxt_1_1engine.html#acefc6050a5b9c5c80a81b073b07bee54a5e14a979358fed591dc52376e043d852">scxt::engine::delay</a>, <a class="el" href="namespacescxt_1_1engine.html#acefc6050a5b9c5c80a81b073b07bee54a3e94509259f9c55527b74041502c0d86">scxt::engine::flanger</a>, <a class="el" href="namespacescxt_1_1engine.html#acefc6050a5b9c5c80a81b073b07bee54aacfa9ea2ed018f85a3ac9db8f926cddd">scxt::engine::floatydelay</a>, <a class="el" href="namespacescxt_1_1engine.html#acefc6050a5b9c5c80a81b073b07bee54ad90d0bb18e84fbd4a15a0c404bf60bac">scxt::engine::nimbus</a>, <a class="el" href="namespacescxt_1_1engine.html#acefc6050a5b9c5c80a81b073b07bee54ab7e4e0120a041dbe6528b050c04269e0">scxt::engine::none</a>, <a class="el" href="namespacescxt_1_1engine.html#acefc6050a5b9c5c80a81b073b07bee54a7b3d1bfc7c25c64d8b1a371b61358dbf">scxt::engine::phaser</a>, <a class="el" href="namespacescxt_1_1engine.html#acefc6050a5b9c5c80a81b073b07bee54a5e3e9456828447acd24ca9b2a0957412">scxt::engine::reverb1</a>, <a class="el" href="namespacescxt_1_1engine.html#acefc6050a5b9c5c80a81b073b07bee54a2db8425ceaee44c5cc8595d66fd33c0a">scxt::engine::reverb2</a>, <a class="el" href="namespacescxt_1_1engine.html#acefc6050a5b9c5c80a81b073b07bee54ab5a5d0d93e2a10cc49e30799c3213c10">scxt::engine::rotaryspeaker</a>, and <a class="el" href="namespacescxt_1_1engine.html#acefc6050a5b9c5c80a81b073b07bee54a88e96a14510666fa91f396febeaa0ef9">scxt::engine::treemonster</a>.</p>
+<p class="reference">References <a class="el" href="namespacescxt_1_1engine.html#acefc6050a5b9c5c80a81b073b07bee54a665955ec94c32107a77bfd2471612bd3">scxt::engine::bonsai</a>, <a class="el" href="namespacescxt_1_1engine.html#acefc6050a5b9c5c80a81b073b07bee54a5e14a979358fed591dc52376e043d852">scxt::engine::delay</a>, <a class="el" href="namespacescxt_1_1engine.html#acefc6050a5b9c5c80a81b073b07bee54a3e94509259f9c55527b74041502c0d86">scxt::engine::flanger</a>, <a class="el" href="namespacescxt_1_1engine.html#acefc6050a5b9c5c80a81b073b07bee54aacfa9ea2ed018f85a3ac9db8f926cddd">scxt::engine::floatydelay</a>, <a class="el" href="namespacescxt_1_1engine.html#ad0e576199b4bf4fb03b58b104c85eabc">scxt::engine::getBusEffectDisplayName()</a>, <a class="el" href="namespacescxt_1_1engine.html#acefc6050a5b9c5c80a81b073b07bee54a2c455aa24ba00319cad1a9bc096dc6b7">scxt::engine::lifted_compressor</a>, <a class="el" href="namespacescxt_1_1engine.html#acefc6050a5b9c5c80a81b073b07bee54ada3d68ec12881e0ebe45e90f40566f69">scxt::engine::lifted_fastsvf</a>, <a class="el" href="namespacescxt_1_1engine.html#acefc6050a5b9c5c80a81b073b07bee54ab71ba99905f987e65ce4b846769725a0">scxt::engine::lifted_tilteq</a>, <a class="el" href="namespacescxt_1_1engine.html#acefc6050a5b9c5c80a81b073b07bee54a75cd6bb6e9905b054da9e3323d9b9341">scxt::engine::lifted_tremolo</a>, <a class="el" href="namespacescxt_1_1engine.html#acefc6050a5b9c5c80a81b073b07bee54a50dd5881d51415de94d0f2bb0d42fd09">scxt::engine::lifted_waveshaper</a>, <a class="el" href="namespacescxt_1_1engine.html#acefc6050a5b9c5c80a81b073b07bee54ad90d0bb18e84fbd4a15a0c404bf60bac">scxt::engine::nimbus</a>, <a class="el" href="namespacescxt_1_1engine.html#acefc6050a5b9c5c80a81b073b07bee54ab7e4e0120a041dbe6528b050c04269e0">scxt::engine::none</a>, <a class="el" href="namespacescxt_1_1engine.html#acefc6050a5b9c5c80a81b073b07bee54a7b3d1bfc7c25c64d8b1a371b61358dbf">scxt::engine::phaser</a>, <a class="el" href="namespacescxt_1_1engine.html#acefc6050a5b9c5c80a81b073b07bee54a5e3e9456828447acd24ca9b2a0957412">scxt::engine::reverb1</a>, <a class="el" href="namespacescxt_1_1engine.html#acefc6050a5b9c5c80a81b073b07bee54a2db8425ceaee44c5cc8595d66fd33c0a">scxt::engine::reverb2</a>, <a class="el" href="namespacescxt_1_1engine.html#acefc6050a5b9c5c80a81b073b07bee54ab5a5d0d93e2a10cc49e30799c3213c10">scxt::engine::rotaryspeaker</a>, and <a class="el" href="namespacescxt_1_1engine.html#acefc6050a5b9c5c80a81b073b07bee54a88e96a14510666fa91f396febeaa0ef9">scxt::engine::treemonster</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="structscxt_1_1ui_1_1app_1_1mixer__screen_1_1ChannelStrip.html#ad3f46f5e6798f599652ae97762eaa5dc">ChannelStrip::effectsChanged()</a>, <a class="el" href="#a518e874f19ef2f2a390f96f3f63e2706">rebuild()</a>, and <a class="el" href="#a357376f57ec7f04a7263d5f20bdfcdf1">showFXSelectionMenu()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="structscxt_1_1ui_1_1app_1_1mixer__screen_1_1ChannelStrip.html#ad3f46f5e6798f599652ae97762eaa5dc">ChannelStrip::effectsChanged()</a>, and <a class="el" href="#a357376f57ec7f04a7263d5f20bdfcdf1">showFXSelectionMenu()</a>.</p>
 
 </div>
 </div>
@@ -1363,7 +1594,7 @@ template&lt;bool forBus&gt; </div>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="#a0242121c16464af436b8f28e4760a331">getPartFXStorage()</a>, <a class="el" href="#a94bc74bd81412cf9d6641ec73a97bdcd">itemDropped()</a>, <a class="el" href="#ae18a28c52ca53e7408c70486cd7aa5af">PartEffectsPane()</a>, <a class="el" href="#a357376f57ec7f04a7263d5f20bdfcdf1">showFXSelectionMenu()</a>, and <a class="el" href="#a18f34d10dbff8669a3008af91db61319">showNameSelect()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="#a94bc74bd81412cf9d6641ec73a97bdcd">itemDropped()</a>, <a class="el" href="#ae18a28c52ca53e7408c70486cd7aa5af">PartEffectsPane()</a>, <a class="el" href="#a357376f57ec7f04a7263d5f20bdfcdf1">showFXSelectionMenu()</a>, and <a class="el" href="#a18f34d10dbff8669a3008af91db61319">showNameSelect()</a>.</p>
 
 </div>
 </div>
@@ -1399,7 +1630,7 @@ template&lt;bool forBus&gt; </div>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="#ab7241884faddfdd53b5394c4db47e30d">addTypedLabel()</a>, <a class="el" href="#aa6239c32eaa5ddf8705b516b688e8226">attachToggleToDeactivated()</a>, <a class="el" href="#a785bf5946b1aa7b77e9ebc8e96352f08">attachWidgetToFloat()</a>, <a class="el" href="#ac644efad92f2b430f4de0bcc22ac2df1">createBindAndPosition()</a>, <a class="el" href="#ae18a28c52ca53e7408c70486cd7aa5af">PartEffectsPane()</a>, <a class="el" href="#a518e874f19ef2f2a390f96f3f63e2706">rebuild()</a>, <a class="el" href="#a7f5de275519ad16e48a8873353d2968a">rebuildDefaultLayout()</a>, <a class="el" href="#a1c412df8714956b27f4f6e0f74311d84">rebuildWithJsonLayoutEngine()</a>, and <a class="el" href="#ac2993d074d40c6f61b98d855bdbdf371">~PartEffectsPane()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="#ab7241884faddfdd53b5394c4db47e30d">addTypedLabel()</a>, <a class="el" href="#aa6239c32eaa5ddf8705b516b688e8226">attachToggleToDeactivated()</a>, <a class="el" href="#a785bf5946b1aa7b77e9ebc8e96352f08">attachWidgetToFloat()</a>, <a class="el" href="#ac644efad92f2b430f4de0bcc22ac2df1">createBindAndPosition()</a>, <a class="el" href="#ae18a28c52ca53e7408c70486cd7aa5af">PartEffectsPane()</a>, <a class="el" href="#a7f5de275519ad16e48a8873353d2968a">rebuildDefaultLayout()</a>, <a class="el" href="#ad1948da76cd8df4638d1a13da000df6a">rebuildLiftedLayout()</a>, <a class="el" href="#a1c412df8714956b27f4f6e0f74311d84">rebuildWithJsonLayoutEngine()</a>, and <a class="el" href="#ac2993d074d40c6f61b98d855bdbdf371">~PartEffectsPane()</a>.</p>
 
 </div>
 </div>
@@ -1417,7 +1648,7 @@ template&lt;bool forBus&gt; </div>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="#a785bf5946b1aa7b77e9ebc8e96352f08">attachWidgetToFloat()</a>, <a class="el" href="#ac644efad92f2b430f4de0bcc22ac2df1">createBindAndPosition()</a>, <a class="el" href="#a518e874f19ef2f2a390f96f3f63e2706">rebuild()</a>, <a class="el" href="#a1c412df8714956b27f4f6e0f74311d84">rebuildWithJsonLayoutEngine()</a>, and <a class="el" href="#ac2993d074d40c6f61b98d855bdbdf371">~PartEffectsPane()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="#a785bf5946b1aa7b77e9ebc8e96352f08">attachWidgetToFloat()</a>, <a class="el" href="#ac644efad92f2b430f4de0bcc22ac2df1">createBindAndPosition()</a>, <a class="el" href="#ad1948da76cd8df4638d1a13da000df6a">rebuildLiftedLayout()</a>, <a class="el" href="#a1c412df8714956b27f4f6e0f74311d84">rebuildWithJsonLayoutEngine()</a>, and <a class="el" href="#ac2993d074d40c6f61b98d855bdbdf371">~PartEffectsPane()</a>.</p>
 
 </div>
 </div>
@@ -1435,7 +1666,7 @@ template&lt;bool forBus&gt; </div>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="#ac644efad92f2b430f4de0bcc22ac2df1">createBindAndPosition()</a>, and <a class="el" href="#a1c412df8714956b27f4f6e0f74311d84">rebuildWithJsonLayoutEngine()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="#ac644efad92f2b430f4de0bcc22ac2df1">createBindAndPosition()</a>, <a class="el" href="#ad1948da76cd8df4638d1a13da000df6a">rebuildLiftedLayout()</a>, and <a class="el" href="#a1c412df8714956b27f4f6e0f74311d84">rebuildWithJsonLayoutEngine()</a>.</p>
 
 </div>
 </div>
@@ -1479,7 +1710,85 @@ template&lt;bool forBus&gt; </div>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="#ac644efad92f2b430f4de0bcc22ac2df1">createBindAndPosition()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="#ac644efad92f2b430f4de0bcc22ac2df1">createBindAndPosition()</a>, and <a class="el" href="#ad1948da76cd8df4638d1a13da000df6a">rebuildLiftedLayout()</a>.</p>
+
+</div>
+</div>
+<a id="af1c154684208985fc8ca17a0744bed21" name="af1c154684208985fc8ca17a0744bed21"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af1c154684208985fc8ca17a0744bed21">&#9670;&#160;</a></span>inLiftedLayout</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;bool forBus&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool inLiftedLayout {false}</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel protected">protected</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="reference">Referenced by <a class="el" href="#ac644efad92f2b430f4de0bcc22ac2df1">createBindAndPosition()</a>, and <a class="el" href="#ad1948da76cd8df4638d1a13da000df6a">rebuildLiftedLayout()</a>.</p>
+
+</div>
+</div>
+<a id="a0f17c732cf190ea970bd79765c6fdd0f" name="a0f17c732cf190ea970bd79765c6fdd0f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0f17c732cf190ea970bd79765c6fdd0f">&#9670;&#160;</a></span>liftedScale</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;bool forBus&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">float liftedScale {1.f}</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel protected">protected</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="reference">Referenced by <a class="el" href="#ac644efad92f2b430f4de0bcc22ac2df1">createBindAndPosition()</a>, and <a class="el" href="#ad1948da76cd8df4638d1a13da000df6a">rebuildLiftedLayout()</a>.</p>
+
+</div>
+</div>
+<a id="ae3a93ab7835c9af2ad13fa18cf2e9e47" name="ae3a93ab7835c9af2ad13fa18cf2e9e47"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae3a93ab7835c9af2ad13fa18cf2e9e47">&#9670;&#160;</a></span>liftedBottom</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;bool forBus&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">int liftedBottom {0}</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel protected">protected</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="reference">Referenced by <a class="el" href="#ac644efad92f2b430f4de0bcc22ac2df1">createBindAndPosition()</a>, and <a class="el" href="#ad1948da76cd8df4638d1a13da000df6a">rebuildLiftedLayout()</a>.</p>
 
 </div>
 </div>

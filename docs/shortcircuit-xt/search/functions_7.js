@@ -33,9 +33,10 @@ var searchData=
   ['hidetooltip_30',['hideTooltip',['../structscxt_1_1ui_1_1app_1_1SCXTEditor.html#adb9104d43a8ae01c2023f36390a1909f',1,'scxt::ui::app::SCXTEditor']]],
   ['holdingsuppressesplay_31',['holdingSuppressesPlay',['../structscxt_1_1engine_1_1GTKeyswitchLatch.html#a06bd78f5b8a7dd3e353eb96913b92695',1,'scxt::engine::GTKeyswitchLatch::holdingSuppressesPlay()'],['../structscxt_1_1engine_1_1GroupTrigger.html#ac91e216f8c5d3a0d6bd31d93e6c35384',1,'scxt::engine::GroupTrigger::holdingSuppressesPlay()']]],
   ['holdsamples_32',['holdSamples',['../structscxt_1_1engine_1_1Clipboard.html#aa96318ac83e5751a4be3e7cec04cf38f',1,'scxt::engine::Clipboard']]],
-  ['holdtid_33',['holdTId',['../structscxt_1_1modulation_1_1shared_1_1EGTargetEndpointData.html#a6559405e8e3b92019e97d53999d4f2e2',1,'scxt::modulation::shared::EGTargetEndpointData']]],
-  ['hostloadscreen_34',['HostLoadScreen',['../structscxt_1_1ui_1_1app_1_1other__screens_1_1HostLoadScreen.html#a78ce5f5afd65e65c51352e3c6cbe73e4',1,'scxt::ui::app::other_screens::HostLoadScreen']]],
-  ['hoststateload_35',['hostStateLoad',['../namespacescxt_1_1messaging.html#a7cf8c3084112a6f1b3f0a2e42e56dbf1',1,'scxt::messaging']]],
-  ['hoststatesave_36',['hostStateSave',['../namespacescxt_1_1messaging.html#a619eb284984cfc893aa018a5af4af879',1,'scxt::messaging']]],
-  ['humanreadableversion_37',['humanReadableVersion',['../namespacescxt.html#a90be79419d34cf9126b4ed93fa4b9158',1,'scxt']]]
+  ['holdstereoon_33',['holdStereoOn',['../structscxt_1_1engine_1_1LiftedProcessorEffect.html#a638eea70fa5c998fc4c1e6479a30c567',1,'scxt::engine::LiftedProcessorEffect']]],
+  ['holdtid_34',['holdTId',['../structscxt_1_1modulation_1_1shared_1_1EGTargetEndpointData.html#a6559405e8e3b92019e97d53999d4f2e2',1,'scxt::modulation::shared::EGTargetEndpointData']]],
+  ['hostloadscreen_35',['HostLoadScreen',['../structscxt_1_1ui_1_1app_1_1other__screens_1_1HostLoadScreen.html#a78ce5f5afd65e65c51352e3c6cbe73e4',1,'scxt::ui::app::other_screens::HostLoadScreen']]],
+  ['hoststateload_36',['hostStateLoad',['../namespacescxt_1_1messaging.html#a7cf8c3084112a6f1b3f0a2e42e56dbf1',1,'scxt::messaging']]],
+  ['hoststatesave_37',['hostStateSave',['../namespacescxt_1_1messaging.html#a619eb284984cfc893aa018a5af4af879',1,'scxt::messaging']]],
+  ['humanreadableversion_38',['humanReadableVersion',['../namespacescxt.html#a90be79419d34cf9126b4ed93fa4b9158',1,'scxt']]]
 ];

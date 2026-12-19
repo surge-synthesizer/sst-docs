@@ -107,6 +107,7 @@ $(function() {
 <tr class="heading"><td colspan="2"><h2 id="header-nested-classes" class="groupheader"><a id="nested-classes" name="nested-classes"></a>
 Classes</h2></td></tr>
 <tr class="memitem:BusFxImplementor" id="r_BusFxImplementor"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structscxt_1_1engine_1_1dtl_1_1BusFxImplementor.html">BusFxImplementor</a></td></tr>
+<tr class="memitem:LiftedInfo" id="r_LiftedInfo"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structscxt_1_1engine_1_1dtl_1_1LiftedInfo.html">LiftedInfo</a></td></tr>
 <tr class="memitem:EngineBiquadAdapter" id="r_EngineBiquadAdapter"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structscxt_1_1engine_1_1dtl_1_1EngineBiquadAdapter.html">EngineBiquadAdapter</a></td></tr>
 <tr class="memitem:Config" id="r_Config"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structscxt_1_1engine_1_1dtl_1_1Config.html">Config</a></td></tr>
 <tr class="memitem:Impl" id="r_Impl"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structscxt_1_1engine_1_1dtl_1_1Impl.html">Impl</a></td></tr>
@@ -135,6 +136,10 @@ Functions</h2></td></tr>
 <tr class="memitem:a1caa98f2d103542f24a9e2380ce1dc40 template"><td class="memItemLeft" align="right" valign="top"><a class="el" href="#ad3f96efdcc389d64511493849151bd4f">createEffectFn_t</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a1caa98f2d103542f24a9e2380ce1dc40">implCreateEffect</a> ()</td></tr>
 <tr class="memitem:a0400c635e741410c7b668028f2c0d860" id="r_a0400c635e741410c7b668028f2c0d860"><td class="memTemplParams" colspan="2">template&lt;size_t I&gt; </td></tr>
 <tr class="memitem:a0400c635e741410c7b668028f2c0d860 template"><td class="memItemLeft" align="right" valign="top">std::pair&lt; int16_t, <a class="el" href="namespacescxt_1_1engine.html#a8ff3b6ee1771f9e0212b6350dcd84844">busRemapFn_t</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a0400c635e741410c7b668028f2c0d860">implGetRemap</a> ()</td></tr>
+<tr class="memitem:a812f3efd85950a13739c1fdfdb7bbd6c" id="r_a812f3efd85950a13739c1fdfdb7bbd6c"><td class="memTemplParams" colspan="2">template&lt;size_t I&gt; </td></tr>
+<tr class="memitem:a812f3efd85950a13739c1fdfdb7bbd6c template"><td class="memItemLeft" align="right" valign="top"><a class="el" href="namespacescxt_1_1dsp_1_1processor.html#a6264934da00ac4586e42daee39664b1f">dsp::processor::ProcessorType</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a812f3efd85950a13739c1fdfdb7bbd6c">implGetLiftedProcessorType</a> ()</td></tr>
+<tr class="memitem:adfb9e197dac2fe8ab330bd9631f492d0" id="r_adfb9e197dac2fe8ab330bd9631f492d0"><td class="memTemplParams" colspan="2">template&lt;size_t I&gt; </td></tr>
+<tr class="memitem:adfb9e197dac2fe8ab330bd9631f492d0 template"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#adfb9e197dac2fe8ab330bd9631f492d0">implGetLiftedWithMix</a> ()</td></tr>
 </table>
 <a name="doc-typedef-members" id="doc-typedef-members"></a><h2 id="header-doc-typedef-members" class="groupheader">Typedef Documentation</h2>
 <a id="aea1286312ef7e1a3651c870596fa996e" name="aea1286312ef7e1a3651c870596fa996e"></a>
@@ -183,7 +188,7 @@ template&lt;typename ReturnType, ReturnType(*...Funcs)()&gt; </div>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="namespacescxt_1_1engine.html#ae02bc1a79069839d30c329fedf98a667">scxt::engine::createEffect()</a>, <a class="el" href="namespacescxt_1_1engine.html#ad0e576199b4bf4fb03b58b104c85eabc">scxt::engine::getBusEffectDisplayName()</a>, <a class="el" href="namespacescxt_1_1engine.html#a8b669c3d0956eb3de15f01ef35434263">scxt::engine::getBusEffectRemapStreamingFunction()</a>, <a class="el" href="namespacescxt_1_1engine.html#ab455f0f9814a10a34cb798563a86c873">scxt::engine::getBusEffectStreamingName()</a>, and <a class="el" href="namespacescxt_1_1engine.html#a381fbefb638d59e1542b90e1d654d11d">scxt::engine::getBusEffectStreamingVersion()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="namespacescxt_1_1engine.html#ae02bc1a79069839d30c329fedf98a667">scxt::engine::createEffect()</a>, <a class="el" href="namespacescxt_1_1engine.html#ad0e576199b4bf4fb03b58b104c85eabc">scxt::engine::getBusEffectDisplayName()</a>, <a class="el" href="namespacescxt_1_1engine.html#a8b669c3d0956eb3de15f01ef35434263">scxt::engine::getBusEffectRemapStreamingFunction()</a>, <a class="el" href="namespacescxt_1_1engine.html#ab455f0f9814a10a34cb798563a86c873">scxt::engine::getBusEffectStreamingName()</a>, <a class="el" href="namespacescxt_1_1engine.html#a381fbefb638d59e1542b90e1d654d11d">scxt::engine::getBusEffectStreamingVersion()</a>, <a class="el" href="namespacescxt_1_1engine.html#a0f8be9a648f7b3c14e2d33d96f1d1625">scxt::engine::getLiftedProcessorType()</a>, and <a class="el" href="namespacescxt_1_1engine.html#a75bbef1a05d0275d3d425e751c2aab5a">scxt::engine::getLiftedWithMix()</a>.</p>
 
 </div>
 </div>
@@ -291,6 +296,46 @@ template&lt;size_t I&gt; </div>
 <p class="reference">References <a class="el" href="namespacescxt_1_1engine.html#acefc6050a5b9c5c80a81b073b07bee54ab7e4e0120a041dbe6528b050c04269e0">scxt::engine::none</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="namespacescxt_1_1engine.html#a8b669c3d0956eb3de15f01ef35434263">scxt::engine::getBusEffectRemapStreamingFunction()</a>.</p>
+
+</div>
+</div>
+<a id="a812f3efd85950a13739c1fdfdb7bbd6c" name="a812f3efd85950a13739c1fdfdb7bbd6c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a812f3efd85950a13739c1fdfdb7bbd6c">&#9670;&#160;</a></span>implGetLiftedProcessorType()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;size_t I&gt; </div>
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="namespacescxt_1_1dsp_1_1processor.html#a6264934da00ac4586e42daee39664b1f">dsp::processor::ProcessorType</a> implGetLiftedProcessorType </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="reference">Referenced by <a class="el" href="namespacescxt_1_1engine.html#a0f8be9a648f7b3c14e2d33d96f1d1625">scxt::engine::getLiftedProcessorType()</a>.</p>
+
+</div>
+</div>
+<a id="adfb9e197dac2fe8ab330bd9631f492d0" name="adfb9e197dac2fe8ab330bd9631f492d0"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#adfb9e197dac2fe8ab330bd9631f492d0">&#9670;&#160;</a></span>implGetLiftedWithMix()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;size_t I&gt; </div>
+      <table class="memname">
+        <tr>
+          <td class="memname">bool implGetLiftedWithMix </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
 
 </div>
 </div>

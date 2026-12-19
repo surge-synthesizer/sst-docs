@@ -31,7 +31,8 @@ var searchData=
   ['wireframe_28',['WIREFRAME',['../structscxt_1_1ui_1_1theme_1_1ColorMap.html#a94673e8ce55c046fff157222a09cd6af',1,'scxt::ui::theme::ColorMap']]],
   ['withcondition_29',['withCondition',['../structscxt_1_1ui_1_1app_1_1edit__screen_1_1GroupTriggersCard_1_1ConditionRow.html#a6454bf7fcf1518c04ef7d850606d69a6',1,'scxt::ui::app::edit_screen::GroupTriggersCard::ConditionRow']]],
   ['within_30',['within',['../structscxt_1_1exs__support_1_1EXSObject.html#afe8c28aaf3a84ae3218936ae682554ab',1,'scxt::exs_support::EXSObject']]],
-  ['workitemcomps_31',['workItemComps',['../structscxt_1_1ui_1_1app_1_1missing__resolution_1_1Contents.html#a2f1338329a9816dcadf6b0d597a23461',1,'scxt::ui::app::missing_resolution::Contents']]],
-  ['workitems_32',['workItems',['../structscxt_1_1ui_1_1app_1_1missing__resolution_1_1MissingResolutionScreen.html#acb277d678ffd50e1e9ca372fe3077bc3',1,'scxt::ui::app::missing_resolution::MissingResolutionScreen']]],
-  ['writer_33',['writer',['../structscxt_1_1browser_1_1Scanner.html#a63cad92f66d3d178301593fd57332e55',1,'scxt::browser::Scanner']]]
+  ['withmix_31',['withMix',['../structscxt_1_1engine_1_1dtl_1_1LiftedInfo.html#a08a30c7ec3f83168f95ad2370ba5c7dd',1,'scxt::engine::dtl::LiftedInfo::withMix'],['../structscxt_1_1engine_1_1LiftedProcessorEffect.html#a49b6bdb75f661ecfc06b553cff7f88c9',1,'scxt::engine::LiftedProcessorEffect::withMix']]],
+  ['workitemcomps_32',['workItemComps',['../structscxt_1_1ui_1_1app_1_1missing__resolution_1_1Contents.html#a2f1338329a9816dcadf6b0d597a23461',1,'scxt::ui::app::missing_resolution::Contents']]],
+  ['workitems_33',['workItems',['../structscxt_1_1ui_1_1app_1_1missing__resolution_1_1MissingResolutionScreen.html#acb277d678ffd50e1e9ca372fe3077bc3',1,'scxt::ui::app::missing_resolution::MissingResolutionScreen']]],
+  ['writer_34',['writer',['../structscxt_1_1browser_1_1Scanner.html#a63cad92f66d3d178301593fd57332e55',1,'scxt::browser::Scanner']]]
 ];

@@ -27,5 +27,5 @@ var searchData=
   ['numberfromstring_24',['numberFromString',['../structscxt_1_1engine_1_1Macro.html#a43496c61daf111c27555907d4047bba9',1,'scxt::engine::Macro']]],
   ['numberofjobsoutstanding_25',['numberOfJobsOutstanding',['../structscxt_1_1browser_1_1BrowserDB.html#a2562f2aa425bd8d657ee1a42ce557d8f',1,'scxt::browser::BrowserDB']]],
   ['numdenquantatt_26',['NumDenQuantAtt',['../structscxt_1_1ui_1_1app_1_1edit__screen_1_1MiscPanel_1_1NumDenQuantAtt.html#a1ef83ce847433dc93e4e1ef25785587f',1,'scxt::ui::app::edit_screen::MiscPanel::NumDenQuantAtt']]],
-  ['numparams_27',['numParams',['../structscxt_1_1engine_1_1dtl_1_1Impl.html#a963fac470025902b57f0b0eae437c50a',1,'scxt::engine::dtl::Impl::numParams()'],['../structscxt_1_1engine_1_1BusEffect.html#a3db76123c963e30dad063ad0fb9a4ee7',1,'scxt::engine::BusEffect::numParams()']]]
+  ['numparams_27',['numParams',['../structscxt_1_1engine_1_1dtl_1_1Impl.html#a963fac470025902b57f0b0eae437c50a',1,'scxt::engine::dtl::Impl::numParams()'],['../structscxt_1_1engine_1_1BusEffect.html#a3db76123c963e30dad063ad0fb9a4ee7',1,'scxt::engine::BusEffect::numParams()'],['../structscxt_1_1engine_1_1LiftedProcessorEffect.html#a963fac470025902b57f0b0eae437c50a',1,'scxt::engine::LiftedProcessorEffect::numParams()']]]
 ];
