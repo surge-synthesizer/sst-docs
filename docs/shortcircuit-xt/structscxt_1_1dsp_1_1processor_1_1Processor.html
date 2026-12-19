@@ -139,6 +139,7 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:aeea68602d3c22598cf23193a3334923c" id="r_aeea68602d3c22598cf23193a3334923c"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aeea68602d3c22598cf23193a3334923c">supportsMakingParametersConsistent</a> ()</td></tr>
 <tr class="memitem:af7f1605a5f99e6f1f956708e9a60ea04" id="r_af7f1605a5f99e6f1f956708e9a60ea04"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af7f1605a5f99e6f1f956708e9a60ea04">makeParametersConsistent</a> ()</td></tr>
 <tr class="memitem:a7cad08b9a0b732b08ac7ffe979c4b1cd" id="r_a7cad08b9a0b732b08ac7ffe979c4b1cd"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a7cad08b9a0b732b08ac7ffe979c4b1cd">remapFloatsForIntChange</a> (size_t intIndex, int oldValue, float *fparam)</td></tr>
+<tr class="memitem:a54f564993eb404f437222f781526f409" id="r_a54f564993eb404f437222f781526f409"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a54f564993eb404f437222f781526f409">remapIntsForIntChange</a> (size_t intIndex, int oldValue, int *<a class="el" href="#aabf3d40ac762a21e86276cf2dbcd9e8a">iparam</a>)</td></tr>
 <tr class="memitem:adad6d15be02974028794f6fa4a069d33" id="r_adad6d15be02974028794f6fa4a069d33"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#adad6d15be02974028794f6fa4a069d33">resetMetadata</a> ()</td></tr>
 <tr class="memitem:a9b2b03c16a69b010a919f82807befabb" id="r_a9b2b03c16a69b010a919f82807befabb"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a9b2b03c16a69b010a919f82807befabb">setTempoPointer</a> (double *t)</td></tr>
 <tr class="memitem:ac287304c350777d6ad5bb4376ee8549f" id="r_ac287304c350777d6ad5bb4376ee8549f"><td class="memItemLeft" align="right" valign="top">virtual double *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac287304c350777d6ad5bb4376ee8549f">getTempoPointer</a> () const</td></tr>
@@ -728,6 +729,42 @@ template&lt;typename T&gt; </div>
 
 </div>
 </div>
+<a id="a54f564993eb404f437222f781526f409" name="a54f564993eb404f437222f781526f409"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a54f564993eb404f437222f781526f409">&#9670;&#160;</a></span>remapIntsForIntChange()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual void remapIntsForIntChange </td>
+          <td>(</td>
+          <td class="paramtype">size_t</td>          <td class="paramname"><span class="paramname"><em>intIndex</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>oldValue</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int *</td>          <td class="paramname"><span class="paramname"><em>iparam</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel virtual">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="reference">References <a class="el" href="#aabf3d40ac762a21e86276cf2dbcd9e8a">iparam</a>.</p>
+
+</div>
+</div>
 <a id="adad6d15be02974028794f6fa4a069d33" name="adad6d15be02974028794f6fa4a069d33"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#adad6d15be02974028794f6fa4a069d33">&#9670;&#160;</a></span>resetMetadata()</h2>
 
@@ -1200,7 +1237,7 @@ template&lt;typename T&gt; </div>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="structscxt_1_1dsp_1_1processor_1_1SCXTVFXConfig.html#aba3c9f8f99c85020a599769787a403fe">SCXTVFXConfig&lt; OSFactor &gt;::getIntParam()</a>, <a class="el" href="structscxt_1_1dsp_1_1processor_1_1SCXTVFXConfig.html#af3bec0873c59f09fef65328d6dd03425">SCXTVFXConfig&lt; OSFactor &gt;::setIntParam()</a>, and <a class="el" href="#aa830f90addda4d1ffe453ffb7cef4bcc">setupProcessor()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="structscxt_1_1dsp_1_1processor_1_1SCXTVFXConfig.html#aba3c9f8f99c85020a599769787a403fe">SCXTVFXConfig&lt; OSFactor &gt;::getIntParam()</a>, <a class="el" href="#a54f564993eb404f437222f781526f409">remapIntsForIntChange()</a>, <a class="el" href="structscxt_1_1dsp_1_1processor_1_1SCXTVFXConfig.html#af3bec0873c59f09fef65328d6dd03425">SCXTVFXConfig&lt; OSFactor &gt;::setIntParam()</a>, and <a class="el" href="#aa830f90addda4d1ffe453ffb7cef4bcc">setupProcessor()</a>.</p>
 
 </div>
 </div>

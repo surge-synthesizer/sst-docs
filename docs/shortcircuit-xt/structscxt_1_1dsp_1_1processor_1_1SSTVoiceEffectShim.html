@@ -128,6 +128,7 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:afdb671f897d466473c8c43970d370fa0" id="r_afdb671f897d466473c8c43970d370fa0"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#afdb671f897d466473c8c43970d370fa0">supportsMakingParametersConsistent</a> () override</td></tr>
 <tr class="memitem:a71a242ac92841b441b6c18f6ff6331af" id="r_a71a242ac92841b441b6c18f6ff6331af"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a71a242ac92841b441b6c18f6ff6331af">makeParametersConsistent</a> () override</td></tr>
 <tr class="memitem:a21b7b14a48b2ef4a136322b89c57a383" id="r_a21b7b14a48b2ef4a136322b89c57a383"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a21b7b14a48b2ef4a136322b89c57a383">remapFloatsForIntChange</a> (size_t intIndex, int oldValue, float *fparam) override</td></tr>
+<tr class="memitem:a4ed79db57e59d79898c77c48a72c5b69" id="r_a4ed79db57e59d79898c77c48a72c5b69"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a4ed79db57e59d79898c77c48a72c5b69">remapIntsForIntChange</a> (size_t intIndex, int oldValue, int *iparam) override</td></tr>
 <tr class="memitem:aafe67b6b85d9d677ca8031998e243193" id="r_aafe67b6b85d9d677ca8031998e243193"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aafe67b6b85d9d677ca8031998e243193">isKeytracked</a> () const override</td></tr>
 <tr class="memitem:adf65b5eda4db32d4e885cc9f6c279144" id="r_adf65b5eda4db32d4e885cc9f6c279144"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#adf65b5eda4db32d4e885cc9f6c279144">setKeytrack</a> (bool b) override</td></tr>
 <tr class="memitem:adad89d0aa571c8315de83dcb9329411d" id="r_adad89d0aa571c8315de83dcb9329411d"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#adad89d0aa571c8315de83dcb9329411d">getDefaultKeytrack</a> () override</td></tr>
@@ -666,6 +667,42 @@ template&lt;typename T&gt; </div>
           <td class="paramkey"></td>
           <td></td>
           <td class="paramtype">float *</td>          <td class="paramname"><span class="paramname"><em>fparam</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel override">override</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a4ed79db57e59d79898c77c48a72c5b69" name="a4ed79db57e59d79898c77c48a72c5b69"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4ed79db57e59d79898c77c48a72c5b69">&#9670;&#160;</a></span>remapIntsForIntChange()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename T&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void remapIntsForIntChange </td>
+          <td>(</td>
+          <td class="paramtype">size_t</td>          <td class="paramname"><span class="paramname"><em>intIndex</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>oldValue</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int *</td>          <td class="paramname"><span class="paramname"><em>iparam</em></span>&#160;)</td>
         </tr>
       </table>
   </td>
