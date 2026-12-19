@@ -11,5 +11,6 @@ var searchData=
   ['counts_8',['Counts',['../structCatch_1_1Counts.html',1,'Catch']]],
   ['cytomicsvf_9',['CytomicSVF',['../structsst_1_1filters_1_1CytomicSVF.html',1,'sst::filters']]],
   ['cytomicsvfcascade_10',['CytomicSVFCascade',['../structsst_1_1filters_1_1CytomicSVFCascade.html',1,'sst::filters']]],
-  ['cytomictilt_11',['CytomicTilt',['../structsst_1_1filters_1_1CytomicTilt.html',1,'sst::filters']]]
+  ['cytomicsvfclean24_11',['CytomicSVFClean24',['../structsst_1_1filters_1_1CytomicSVFClean24.html',1,'sst::filters']]],
+  ['cytomictilt_12',['CytomicTilt',['../structsst_1_1filters_1_1CytomicTilt.html',1,'sst::filters']]]
 ];

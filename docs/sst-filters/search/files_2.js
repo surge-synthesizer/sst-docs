@@ -8,6 +8,9 @@ var searchData=
   ['cytomicsvfcascade_2eh_5',['CytomicSVFCascade.h',['../CytomicSVFCascade_8h.html',1,'']]],
   ['cytomicsvfcascadedetails_2eh_6',['CytomicSVFCascadeDetails.h',['../CytomicSVFCascadeDetails_8h.html',1,'']]],
   ['cytomicsvfcascadequadform_2eh_7',['CytomicSVFCascadeQuadForm.h',['../CytomicSVFCascadeQuadForm_8h.html',1,'']]],
-  ['cytomicsvfquadform_2eh_8',['CytomicSVFQuadForm.h',['../CytomicSVFQuadForm_8h.html',1,'']]],
-  ['cytomictilt_2eh_9',['CytomicTilt.h',['../CytomicTilt_8h.html',1,'']]]
+  ['cytomicsvfclean24_2eh_8',['CytomicSVFClean24.h',['../CytomicSVFClean24_8h.html',1,'']]],
+  ['cytomicsvfclean24details_2eh_9',['CytomicSVFClean24Details.h',['../CytomicSVFClean24Details_8h.html',1,'']]],
+  ['cytomicsvfclean24quadform_2eh_10',['CytomicSVFClean24QuadForm.h',['../CytomicSVFClean24QuadForm_8h.html',1,'']]],
+  ['cytomicsvfquadform_2eh_11',['CytomicSVFQuadForm.h',['../CytomicSVFQuadForm_8h.html',1,'']]],
+  ['cytomictilt_2eh_12',['CytomicTilt.h',['../CytomicTilt_8h.html',1,'']]]
 ];

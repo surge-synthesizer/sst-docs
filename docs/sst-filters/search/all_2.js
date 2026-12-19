@@ -1,6 +1,6 @@
 var searchData=
 [
-  ['c_0',['C',['../structsst_1_1filters_1_1CytomicSVFCascade.html#a918b11a46075df2a2d0c50d8579f4506',1,'sst::filters::CytomicSVFCascade::C'],['../classsst_1_1filters_1_1FilterCoefficientMaker.html#a6c0ee51cb72e9504eabdfbd529ab1c41',1,'sst::filters::FilterCoefficientMaker::C'],['../structsst_1_1filters_1_1QuadFilterUnitState.html#a84787f84e0d1284b327be8145df30865',1,'sst::filters::QuadFilterUnitState::C']]],
+  ['c_0',['C',['../structsst_1_1filters_1_1CytomicSVFCascade.html#a918b11a46075df2a2d0c50d8579f4506',1,'sst::filters::CytomicSVFCascade::C'],['../structsst_1_1filters_1_1CytomicSVFClean24.html#a918b11a46075df2a2d0c50d8579f4506',1,'sst::filters::CytomicSVFClean24::C'],['../classsst_1_1filters_1_1FilterCoefficientMaker.html#a6c0ee51cb72e9504eabdfbd529ab1c41',1,'sst::filters::FilterCoefficientMaker::C'],['../structsst_1_1filters_1_1QuadFilterUnitState.html#a84787f84e0d1284b327be8145df30865',1,'sst::filters::QuadFilterUnitState::C']]],
   ['c_1',['c',['../namespacesst_1_1filters_1_1TriPoleFilter_1_1ResWaveshaper.html#a3da0a212a854d5f90c278db23eaefa9e',1,'sst::filters::TriPoleFilter::ResWaveshaper']]],
   ['c_5fstr_2',['c_str',['../classCatch_1_1StringRef.html#ac241e6f984b3727471ba4e7cb155de5c',1,'Catch::StringRef']]],
   ['calc_5fomega_3',['calc_omega',['../structsst_1_1filters_1_1Biquad_1_1BiquadFilter.html#a6dfe8422d0a0ad02586c36d19e778551',1,'sst::filters::Biquad::BiquadFilter']]],
@@ -112,7 +112,7 @@ var searchData=
   ['clipscale_109',['clipscale',['../namespacesst_1_1filters.html#ae4c17cdcaf1383c39cc49fe7c9187fd9',1,'sst::filters']]],
   ['clog_110',['clog',['../namespaceCatch.html#ae16f6324853210e93116795ecf6d92a0',1,'Catch']]],
   ['closestvalidmodelto_111',['closestValidModelTo',['../namespacesst_1_1filtersplusplus.html#a100648ea091fa6ac76acb987c72d0400',1,'sst::filtersplusplus']]],
-  ['coeff_112',['Coeff',['../structsst_1_1filters_1_1cytomic__quadform_1_1Coeff.html',1,'Coeff'],['../structsst_1_1filters_1_1CytomicSVFCascade.html#adb416f3cf30a9420bd719502bc7bb987',1,'sst::filters::CytomicSVFCascade::Coeff']]],
+  ['coeff_112',['Coeff',['../structsst_1_1filters_1_1cytomic__quadform_1_1Coeff.html',1,'Coeff'],['../structsst_1_1filters_1_1CytomicSVFCascade.html#adb416f3cf30a9420bd719502bc7bb987',1,'sst::filters::CytomicSVFCascade::Coeff'],['../structsst_1_1filters_1_1CytomicSVFClean24.html#ac335eb23ee40e4ef24666b87f0ad531f',1,'sst::filters::CytomicSVFClean24::Coeff']]],
   ['coeff_113',['coeff',['../namespacesst_1_1filters_1_1VintageLadder_1_1Huov2010.html#a683c89e90662ba53f43be1061d4e39aa',1,'sst::filters::VintageLadder::Huov2010']]],
   ['coeff_5fapf_114',['coeff_APF',['../structsst_1_1filters_1_1Biquad_1_1BiquadFilter.html#aaf0ee9a1554d8fbed5c57ee7a6fff6fd',1,'sst::filters::Biquad::BiquadFilter']]],
   ['coeff_5fbp_115',['coeff_BP',['../structsst_1_1filters_1_1Biquad_1_1BiquadFilter.html#a8aad29c382ab2a22ab548c1d1957f129',1,'sst::filters::Biquad::BiquadFilter']]],
@@ -174,9 +174,13 @@ var searchData=
   ['cytomicsvfcascade_2eh_171',['CytomicSVFCascade.h',['../CytomicSVFCascade_8h.html',1,'']]],
   ['cytomicsvfcascadedetails_2eh_172',['CytomicSVFCascadeDetails.h',['../CytomicSVFCascadeDetails_8h.html',1,'']]],
   ['cytomicsvfcascadequadform_2eh_173',['CytomicSVFCascadeQuadForm.h',['../CytomicSVFCascadeQuadForm_8h.html',1,'']]],
-  ['cytomicsvfgainat_174',['CytomicSVFGainAt',['../namespacesst_1_1filters.html#adcb6b3be06835f2c37f5408c0233f6e4',1,'sst::filters']]],
-  ['cytomicsvfgainprofile_175',['CytomicSVFGainProfile',['../namespacesst_1_1filters.html#a98ed82339b26b2805905823481c05be2',1,'sst::filters']]],
-  ['cytomicsvfquadform_2eh_176',['CytomicSVFQuadForm.h',['../CytomicSVFQuadForm_8h.html',1,'']]],
-  ['cytomictilt_177',['CytomicTilt',['../structsst_1_1filters_1_1CytomicTilt.html',1,'sst::filters']]],
-  ['cytomictilt_2eh_178',['CytomicTilt.h',['../CytomicTilt_8h.html',1,'']]]
+  ['cytomicsvfclean24_174',['CytomicSVFClean24',['../structsst_1_1filters_1_1CytomicSVFClean24.html',1,'CytomicSVFClean24&lt; M &gt;'],['../structsst_1_1filters_1_1CytomicSVFClean24.html#a4e546f0d3bec0ac6c2dfd053e8b295a4',1,'sst::filters::CytomicSVFClean24::CytomicSVFClean24()']]],
+  ['cytomicsvfclean24_2eh_175',['CytomicSVFClean24.h',['../CytomicSVFClean24_8h.html',1,'']]],
+  ['cytomicsvfclean24details_2eh_176',['CytomicSVFClean24Details.h',['../CytomicSVFClean24Details_8h.html',1,'']]],
+  ['cytomicsvfclean24quadform_2eh_177',['CytomicSVFClean24QuadForm.h',['../CytomicSVFClean24QuadForm_8h.html',1,'']]],
+  ['cytomicsvfgainat_178',['CytomicSVFGainAt',['../namespacesst_1_1filters.html#adcb6b3be06835f2c37f5408c0233f6e4',1,'sst::filters']]],
+  ['cytomicsvfgainprofile_179',['CytomicSVFGainProfile',['../namespacesst_1_1filters.html#a98ed82339b26b2805905823481c05be2',1,'sst::filters']]],
+  ['cytomicsvfquadform_2eh_180',['CytomicSVFQuadForm.h',['../CytomicSVFQuadForm_8h.html',1,'']]],
+  ['cytomictilt_181',['CytomicTilt',['../structsst_1_1filters_1_1CytomicTilt.html',1,'sst::filters']]],
+  ['cytomictilt_2eh_182',['CytomicTilt.h',['../CytomicTilt_8h.html',1,'']]]
 ];
