@@ -44,11 +44,11 @@ var searchData=
   ['payloadundoableitem_41',['PayloadUndoableItem',['../structscxt_1_1undo_1_1PayloadUndoableItem.html',1,'scxt::undo']]],
   ['payloadundoableitem_3c_20groupmodrowspec_20_3e_42',['PayloadUndoableItem&lt; GroupModRowSpec &gt;',['../structscxt_1_1undo_1_1PayloadUndoableItem.html',1,'scxt::undo']]],
   ['payloadundoableitem_3c_20groupmodtablespec_20_3e_43',['PayloadUndoableItem&lt; GroupModTableSpec &gt;',['../structscxt_1_1undo_1_1PayloadUndoableItem.html',1,'scxt::undo']]],
-  ['payloadundoableitem_3c_20groupprocessorspec_20_3e_44',['PayloadUndoableItem&lt; GroupProcessorSpec &gt;',['../structscxt_1_1undo_1_1PayloadUndoableItem.html',1,'scxt::undo']]],
+  ['payloadundoableitem_3c_20groupprocessortypespec_20_3e_44',['PayloadUndoableItem&lt; GroupProcessorTypeSpec &gt;',['../structscxt_1_1undo_1_1PayloadUndoableItem.html',1,'scxt::undo']]],
   ['payloadundoableitem_3c_20zonemappingspec_20_3e_45',['PayloadUndoableItem&lt; ZoneMappingSpec &gt;',['../structscxt_1_1undo_1_1PayloadUndoableItem.html',1,'scxt::undo']]],
   ['payloadundoableitem_3c_20zonemodrowspec_20_3e_46',['PayloadUndoableItem&lt; ZoneModRowSpec &gt;',['../structscxt_1_1undo_1_1PayloadUndoableItem.html',1,'scxt::undo']]],
   ['payloadundoableitem_3c_20zonemodtablespec_20_3e_47',['PayloadUndoableItem&lt; ZoneModTableSpec &gt;',['../structscxt_1_1undo_1_1PayloadUndoableItem.html',1,'scxt::undo']]],
-  ['payloadundoableitem_3c_20zoneprocessorspec_20_3e_48',['PayloadUndoableItem&lt; ZoneProcessorSpec &gt;',['../structscxt_1_1undo_1_1PayloadUndoableItem.html',1,'scxt::undo']]],
+  ['payloadundoableitem_3c_20zoneprocessortypespec_20_3e_48',['PayloadUndoableItem&lt; ZoneProcessorTypeSpec &gt;',['../structscxt_1_1undo_1_1PayloadUndoableItem.html',1,'scxt::undo']]],
   ['perpartstate_49',['PerPartState',['../structscxt_1_1selection_1_1SelectionManager_1_1PerPartState.html',1,'scxt::selection::SelectionManager']]],
   ['pgzstructurebundle_50',['PGZStructureBundle',['../structscxt_1_1engine_1_1Engine_1_1PGZStructureBundle.html',1,'scxt::engine::Engine']]],
   ['phasorevaluator_51',['PhasorEvaluator',['../structscxt_1_1modulation_1_1modulators_1_1PhasorEvaluator.html',1,'scxt::modulation::modulators']]],
@@ -72,7 +72,10 @@ var searchData=
   ['processorswapspec_3c_20true_20_3e_69',['ProcessorSwapSpec&lt; true &gt;',['../structscxt_1_1undo_1_1ProcessorSwapSpec.html',1,'scxt::undo']]],
   ['processortarget_70',['ProcessorTarget',['../structscxt_1_1modulation_1_1GroupMatrixEndpoints_1_1ProcessorTarget.html',1,'GroupMatrixEndpoints::ProcessorTarget'],['../structscxt_1_1voice_1_1modulation_1_1MatrixEndpoints_1_1ProcessorTarget.html',1,'MatrixEndpoints::ProcessorTarget']]],
   ['processortargetendpointdata_71',['ProcessorTargetEndpointData',['../structscxt_1_1modulation_1_1shared_1_1ProcessorTargetEndpointData.html',1,'scxt::modulation::shared']]],
-  ['processortargetendpointdata_3c_20tg_2c_20_27gprc_27_3e_72',['ProcessorTargetEndpointData&lt; TG, &apos;gprc&apos;&gt;',['../structscxt_1_1modulation_1_1shared_1_1ProcessorTargetEndpointData.html',1,'scxt::modulation::shared']]],
-  ['processortargetendpointdata_3c_20tg_2c_20_27proc_27_3e_73',['ProcessorTargetEndpointData&lt; TG, &apos;proc&apos;&gt;',['../structscxt_1_1modulation_1_1shared_1_1ProcessorTargetEndpointData.html',1,'scxt::modulation::shared']]],
-  ['pt_74',['pt',['../structscxt_1_1ui_1_1app_1_1edit__screen_1_1EqDisplaySupport_1_1pt.html',1,'scxt::ui::app::edit_screen::EqDisplaySupport']]]
+  ['processortargetendpointdata_3c_20tg_2c_20scxt_3a_3amodulation_3a_3ashared_3a_3agroupprocessorgid_20_3e_72',['ProcessorTargetEndpointData&lt; TG, scxt::modulation::shared::groupProcessorGid &gt;',['../structscxt_1_1modulation_1_1shared_1_1ProcessorTargetEndpointData.html',1,'scxt::modulation::shared']]],
+  ['processortargetendpointdata_3c_20tg_2c_20scxt_3a_3amodulation_3a_3ashared_3a_3azoneprocessorgid_20_3e_73',['ProcessorTargetEndpointData&lt; TG, scxt::modulation::shared::zoneProcessorGid &gt;',['../structscxt_1_1modulation_1_1shared_1_1ProcessorTargetEndpointData.html',1,'scxt::modulation::shared']]],
+  ['processortypespec_74',['ProcessorTypeSpec',['../structscxt_1_1undo_1_1ProcessorTypeSpec.html',1,'scxt::undo']]],
+  ['processortypespec_3c_20false_20_3e_75',['ProcessorTypeSpec&lt; false &gt;',['../structscxt_1_1undo_1_1ProcessorTypeSpec.html',1,'scxt::undo']]],
+  ['processortypespec_3c_20true_20_3e_76',['ProcessorTypeSpec&lt; true &gt;',['../structscxt_1_1undo_1_1ProcessorTypeSpec.html',1,'scxt::undo']]],
+  ['pt_77',['pt',['../structscxt_1_1ui_1_1app_1_1edit__screen_1_1EqDisplaySupport_1_1pt.html',1,'scxt::ui::app::edit_screen::EqDisplaySupport']]]
 ];

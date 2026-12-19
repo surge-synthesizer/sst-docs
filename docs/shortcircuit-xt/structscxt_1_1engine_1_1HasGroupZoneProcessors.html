@@ -126,7 +126,7 @@ Public Types</h2></td></tr>
 Public Member Functions</h2></td></tr>
 <tr class="memitem:a7f95dc3fecf3572ecd4278e70f31e336" id="r_a7f95dc3fecf3572ecd4278e70f31e336"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a7f95dc3fecf3572ecd4278e70f31e336">DECLARE_ENUM_STRING</a> (<a class="el" href="#a6b5183d8441a96fd281de2262fc3b7b9">ProcRoutingPath</a>)</td></tr>
 <tr class="memitem:a092a62e22b00b0636ea85dc91f1a1416" id="r_a092a62e22b00b0636ea85dc91f1a1416"><td class="memItemLeft" align="right" valign="top">T *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a092a62e22b00b0636ea85dc91f1a1416">asT</a> ()</td></tr>
-<tr class="memitem:abdbbbecc1d5535894753ca93387fab40" id="r_abdbbbecc1d5535894753ca93387fab40"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#abdbbbecc1d5535894753ca93387fab40">setProcessorType</a> (int whichProcessor, <a class="el" href="namespacescxt_1_1dsp_1_1processor.html#a6264934da00ac4586e42daee39664b1f">dsp::processor::ProcessorType</a> type)</td></tr>
+<tr class="memitem:a9fb15862268c3f7f4536c04275c3e800" id="r_a9fb15862268c3f7f4536c04275c3e800"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a9fb15862268c3f7f4536c04275c3e800">setProcessorType</a> (int whichProcessor, <a class="el" href="namespacescxt_1_1dsp_1_1processor.html#a6264934da00ac4586e42daee39664b1f">dsp::processor::ProcessorType</a> type, bool moveModulationByRole=false)</td></tr>
 <tr class="memitem:afa2c6450b85eee289235126ba1632eae" id="r_afa2c6450b85eee289235126ba1632eae"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#afa2c6450b85eee289235126ba1632eae">setupProcessorControlDescriptions</a> (int whichProcessor, <a class="el" href="namespacescxt_1_1dsp_1_1processor.html#a6264934da00ac4586e42daee39664b1f">dsp::processor::ProcessorType</a>, <a class="el" href="structscxt_1_1dsp_1_1processor_1_1Processor.html">dsp::processor::Processor</a> *tmpProcessor=nullptr, bool reClampFloatValues=false)</td></tr>
 <tr class="memitem:a821f018411265cef78392b776a6265f5" id="r_a821f018411265cef78392b776a6265f5"><td class="memItemLeft" align="right" valign="top"><a class="el" href="structscxt_1_1dsp_1_1processor_1_1Processor.html">dsp::processor::Processor</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a821f018411265cef78392b776a6265f5">spawnTempProcessor</a> (int whichProcessor, <a class="el" href="namespacescxt_1_1dsp_1_1processor.html#a6264934da00ac4586e42daee39664b1f">dsp::processor::ProcessorType</a> type, uint8_t *mem, float *pfp, int *ifp, bool initFromDefaults)</td></tr>
 <tr class="memitem:a2ffe10a5d443c4e5130290775036b148" id="r_a2ffe10a5d443c4e5130290775036b148"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a2ffe10a5d443c4e5130290775036b148">checkOrAdjustIntConsistency</a> (int whichProcessor, bool notifySerial, int changedIntIndex=-1, int32_t oldIntValue=0)</td></tr>
@@ -271,12 +271,12 @@ template&lt;typename T&gt; </div>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="#a663cb144e3c05f3711a0d4904b9107a5">checkOrAdjustBoolConsistency()</a>, <a class="el" href="#a2ffe10a5d443c4e5130290775036b148">checkOrAdjustIntConsistency()</a>, <a class="el" href="#abdbbbecc1d5535894753ca93387fab40">setProcessorType()</a>, <a class="el" href="#a821f018411265cef78392b776a6265f5">spawnTempProcessor()</a>, and <a class="el" href="#a67e8ef0bf1887803ba42aef21949523d">updateRoutingTableAfterProcessorSwap()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="#a663cb144e3c05f3711a0d4904b9107a5">checkOrAdjustBoolConsistency()</a>, <a class="el" href="#a2ffe10a5d443c4e5130290775036b148">checkOrAdjustIntConsistency()</a>, <a class="el" href="#a9fb15862268c3f7f4536c04275c3e800">setProcessorType()</a>, <a class="el" href="#afa2c6450b85eee289235126ba1632eae">setupProcessorControlDescriptions()</a>, <a class="el" href="#a821f018411265cef78392b776a6265f5">spawnTempProcessor()</a>, and <a class="el" href="#a67e8ef0bf1887803ba42aef21949523d">updateRoutingTableAfterProcessorSwap()</a>.</p>
 
 </div>
 </div>
-<a id="abdbbbecc1d5535894753ca93387fab40" name="abdbbbecc1d5535894753ca93387fab40"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#abdbbbecc1d5535894753ca93387fab40">&#9670;&#160;</a></span>setProcessorType()</h2>
+<a id="a9fb15862268c3f7f4536c04275c3e800" name="a9fb15862268c3f7f4536c04275c3e800"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9fb15862268c3f7f4536c04275c3e800">&#9670;&#160;</a></span>setProcessorType()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -291,12 +291,17 @@ template&lt;typename T&gt; </div>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype"><a class="el" href="namespacescxt_1_1dsp_1_1processor.html#a6264934da00ac4586e42daee39664b1f">dsp::processor::ProcessorType</a></td>          <td class="paramname"><span class="paramname"><em>type</em></span>&#160;)</td>
+          <td class="paramtype"><a class="el" href="namespacescxt_1_1dsp_1_1processor.html#a6264934da00ac4586e42daee39664b1f">dsp::processor::ProcessorType</a></td>          <td class="paramname"><span class="paramname"><em>type</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">bool</td>          <td class="paramname"><span class="paramname"><em>moveModulationByRole</em></span><span class="paramdefsep"> = </span><span class="paramdefval">false</span>&#160;)</td>
         </tr>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">References <a class="el" href="#a092a62e22b00b0636ea85dc91f1a1416">asT()</a>, <a class="el" href="namespacescxt_1_1dsp_1_1processor.html#adfce4d0348ff46c61a24ca93001e2f40">scxt::dsp::processor::getProcessorDefaultMix()</a>, <a class="el" href="#a0b37cf3f1eb2ec4065ca4353cab8cb96">processorDescription</a>, <a class="el" href="#a201b46ffc7096da22ec732440aedeae4">processorStorage</a>, <a class="el" href="#afa2c6450b85eee289235126ba1632eae">setupProcessorControlDescriptions()</a>, and <a class="el" href="#a821f018411265cef78392b776a6265f5">spawnTempProcessor()</a>.</p>
+<p class="reference">References <a class="el" href="#a092a62e22b00b0636ea85dc91f1a1416">asT()</a>, <a class="el" href="namespacescxt_1_1dsp_1_1processor.html#adfce4d0348ff46c61a24ca93001e2f40">scxt::dsp::processor::getProcessorDefaultMix()</a>, <a class="el" href="#a0b37cf3f1eb2ec4065ca4353cab8cb96">processorDescription</a>, and <a class="el" href="#a201b46ffc7096da22ec732440aedeae4">processorStorage</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="namespacescxt_1_1import__support.html#aad2b8cdb4425b4b2ddddaf923ab26217">scxt::import_support::importZoneFilter()</a>, and <a class="el" href="namespacescxt_1_1import__support.html#a188ee62bb8170ebee10e15965a62ee5d">scxt::import_support::installVirtualSample()</a>.</p>
 
@@ -333,7 +338,9 @@ template&lt;typename T&gt; </div>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="#a2ffe10a5d443c4e5130290775036b148">checkOrAdjustIntConsistency()</a>, and <a class="el" href="#abdbbbecc1d5535894753ca93387fab40">setProcessorType()</a>.</p>
+<p class="reference">References <a class="el" href="#a092a62e22b00b0636ea85dc91f1a1416">asT()</a>, <a class="el" href="#a0b37cf3f1eb2ec4065ca4353cab8cb96">processorDescription</a>, <a class="el" href="namespacescxt_1_1dsp_1_1processor.html#a6264934da00ac4586e42daee39664b1fab6080b828311d406f61ea40920cfecf7">scxt::dsp::processor::proct_none</a>, <a class="el" href="#a821f018411265cef78392b776a6265f5">spawnTempProcessor()</a>, and <a class="el" href="namespacescxt_1_1dsp_1_1processor.html#af98be2b15b8754d18053520c94223a33">scxt::dsp::processor::unspawnProcessor()</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="#a2ffe10a5d443c4e5130290775036b148">checkOrAdjustIntConsistency()</a>.</p>
 
 </div>
 </div>
@@ -380,7 +387,7 @@ template&lt;typename T&gt; </div>
 
 <p class="reference">References <a class="el" href="#a092a62e22b00b0636ea85dc91f1a1416">asT()</a>, <a class="el" href="structscxt_1_1dsp_1_1processor_1_1Processor.html#aa8db67fb8cd83bac3fa9fe80ac3fc644">Processor::getDefaultKeytrack()</a>, <a class="el" href="structscxt_1_1dsp_1_1processor_1_1Processor.html#a9339772ec5ac9fa929938109207f2863">Processor::init()</a>, <a class="el" href="structscxt_1_1dsp_1_1processor_1_1Processor.html#a8a8e8aaceccd5ccbe15a8bef574d5477">Processor::init_params()</a>, <a class="el" href="structscxt_1_1dsp_1_1processor_1_1Processor.html#af7f1605a5f99e6f1f956708e9a60ea04">Processor::makeParametersConsistent()</a>, <a class="el" href="#a201b46ffc7096da22ec732440aedeae4">processorStorage</a>, <a class="el" href="namespacescxt_1_1dsp_1_1processor.html#a6264934da00ac4586e42daee39664b1fab6080b828311d406f61ea40920cfecf7">scxt::dsp::processor::proct_none</a>, <a class="el" href="structscxt_1_1dsp_1_1processor_1_1Processor.html#adad6d15be02974028794f6fa4a069d33">Processor::resetMetadata()</a>, <a class="el" href="structscxt_1_1dsp_1_1processor_1_1Processor.html#a55570217cf1fc63ff2f3d115f73ab71d">Processor::setKeytrack()</a>, <a class="el" href="structscxt_1_1SampleRateSupport.html#a01c502bd437d80506bb1232a14f12c27">SampleRateSupport::setSampleRate()</a>, <a class="el" href="structscxt_1_1dsp_1_1processor_1_1Processor.html#a9b2b03c16a69b010a919f82807befabb">Processor::setTempoPointer()</a>, <a class="el" href="namespacescxt_1_1dsp_1_1processor.html#a916d2c946ed0380252f9e6e3426b5e29">scxt::dsp::processor::spawnProcessorInPlace()</a>, and <a class="el" href="structscxt_1_1dsp_1_1processor_1_1Processor.html#aeea68602d3c22598cf23193a3334923c">Processor::supportsMakingParametersConsistent()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="#a2ffe10a5d443c4e5130290775036b148">checkOrAdjustIntConsistency()</a>, and <a class="el" href="#abdbbbecc1d5535894753ca93387fab40">setProcessorType()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="#a2ffe10a5d443c4e5130290775036b148">checkOrAdjustIntConsistency()</a>, and <a class="el" href="#afa2c6450b85eee289235126ba1632eae">setupProcessorControlDescriptions()</a>.</p>
 
 </div>
 </div>
@@ -593,7 +600,7 @@ template&lt;typename T&gt; </div>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="structscxt_1_1modulation_1_1GroupMatrixEndpoints_1_1ProcessorTarget.html#ab60ebf452f81bf9ed6c2808ddc6c0b97">GroupMatrixEndpoints::ProcessorTarget::bind()</a>, <a class="el" href="structscxt_1_1voice_1_1modulation_1_1MatrixEndpoints_1_1ProcessorTarget.html#ac5d074c9579122f92e8518397ed21f8b">MatrixEndpoints::ProcessorTarget::bind()</a>, <a class="el" href="namespacescxt_1_1import__support.html#aad2b8cdb4425b4b2ddddaf923ab26217">scxt::import_support::importZoneFilter()</a>, <a class="el" href="namespacescxt_1_1import__support.html#a188ee62bb8170ebee10e15965a62ee5d">scxt::import_support::installVirtualSample()</a>, <a class="el" href="structscxt_1_1undo_1_1GroupProcessorSpec.html#a30249241003a6d5869c3b3622ca82240">GroupProcessorSpec::ref()</a>, <a class="el" href="structscxt_1_1undo_1_1ZoneProcessorSpec.html#a30249241003a6d5869c3b3622ca82240">ZoneProcessorSpec::ref()</a>, <a class="el" href="#abdbbbecc1d5535894753ca93387fab40">setProcessorType()</a>, and <a class="el" href="#a821f018411265cef78392b776a6265f5">spawnTempProcessor()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="structscxt_1_1modulation_1_1GroupMatrixEndpoints_1_1ProcessorTarget.html#ab60ebf452f81bf9ed6c2808ddc6c0b97">GroupMatrixEndpoints::ProcessorTarget::bind()</a>, <a class="el" href="structscxt_1_1voice_1_1modulation_1_1MatrixEndpoints_1_1ProcessorTarget.html#ac5d074c9579122f92e8518397ed21f8b">MatrixEndpoints::ProcessorTarget::bind()</a>, <a class="el" href="namespacescxt_1_1import__support.html#aad2b8cdb4425b4b2ddddaf923ab26217">scxt::import_support::importZoneFilter()</a>, <a class="el" href="namespacescxt_1_1import__support.html#a188ee62bb8170ebee10e15965a62ee5d">scxt::import_support::installVirtualSample()</a>, <a class="el" href="structscxt_1_1undo_1_1GroupProcessorSpec.html#a30249241003a6d5869c3b3622ca82240">GroupProcessorSpec::ref()</a>, <a class="el" href="structscxt_1_1undo_1_1ZoneProcessorSpec.html#a30249241003a6d5869c3b3622ca82240">ZoneProcessorSpec::ref()</a>, <a class="el" href="#a9fb15862268c3f7f4536c04275c3e800">setProcessorType()</a>, and <a class="el" href="#a821f018411265cef78392b776a6265f5">spawnTempProcessor()</a>.</p>
 
 </div>
 </div>
@@ -611,7 +618,7 @@ template&lt;typename T&gt; </div>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="structscxt_1_1modulation_1_1GroupMatrixEndpoints_1_1ProcessorTarget.html#ab60ebf452f81bf9ed6c2808ddc6c0b97">GroupMatrixEndpoints::ProcessorTarget::bind()</a>, <a class="el" href="structscxt_1_1voice_1_1modulation_1_1MatrixEndpoints_1_1ProcessorTarget.html#ac5d074c9579122f92e8518397ed21f8b">MatrixEndpoints::ProcessorTarget::bind()</a>, <a class="el" href="#a2ffe10a5d443c4e5130290775036b148">checkOrAdjustIntConsistency()</a>, <a class="el" href="structscxt_1_1modulation_1_1GroupMatrixEndpoints_1_1ProcessorTarget.html#a36703ffa6cb69f24f29a138f0c6ab309">GroupMatrixEndpoints::ProcessorTarget::ProcessorTarget()</a>, <a class="el" href="structscxt_1_1voice_1_1modulation_1_1MatrixEndpoints_1_1ProcessorTarget.html#a36703ffa6cb69f24f29a138f0c6ab309">MatrixEndpoints::ProcessorTarget::ProcessorTarget()</a>, and <a class="el" href="#abdbbbecc1d5535894753ca93387fab40">setProcessorType()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="structscxt_1_1modulation_1_1GroupMatrixEndpoints_1_1ProcessorTarget.html#ab60ebf452f81bf9ed6c2808ddc6c0b97">GroupMatrixEndpoints::ProcessorTarget::bind()</a>, <a class="el" href="structscxt_1_1voice_1_1modulation_1_1MatrixEndpoints_1_1ProcessorTarget.html#ac5d074c9579122f92e8518397ed21f8b">MatrixEndpoints::ProcessorTarget::bind()</a>, <a class="el" href="#a2ffe10a5d443c4e5130290775036b148">checkOrAdjustIntConsistency()</a>, <a class="el" href="structscxt_1_1modulation_1_1GroupMatrixEndpoints_1_1ProcessorTarget.html#a36703ffa6cb69f24f29a138f0c6ab309">GroupMatrixEndpoints::ProcessorTarget::ProcessorTarget()</a>, <a class="el" href="structscxt_1_1voice_1_1modulation_1_1MatrixEndpoints_1_1ProcessorTarget.html#a36703ffa6cb69f24f29a138f0c6ab309">MatrixEndpoints::ProcessorTarget::ProcessorTarget()</a>, <a class="el" href="#a9fb15862268c3f7f4536c04275c3e800">setProcessorType()</a>, and <a class="el" href="#afa2c6450b85eee289235126ba1632eae">setupProcessorControlDescriptions()</a>.</p>
 
 </div>
 </div>

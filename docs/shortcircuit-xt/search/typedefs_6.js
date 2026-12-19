@@ -17,8 +17,9 @@ var searchData=
   ['groupmodtablesnapshotitem_14',['GroupModTableSnapshotItem',['../namespacescxt_1_1undo.html#a2ea0099ef17e68432e1caedf97fb29a0',1,'scxt::undo']]],
   ['groupoutputinfoupdate_5ft_15',['groupOutputInfoUpdate_t',['../namespacescxt_1_1messaging_1_1client.html#a5b706ab3d3f11d930fa29e798678088b',1,'scxt::messaging::client']]],
   ['groupprocessorswapspec_16',['GroupProcessorSwapSpec',['../namespacescxt_1_1undo.html#ab6cb1c9f5201b1c6643d71043de1e1de',1,'scxt::undo']]],
-  ['groupprocessortypechangeitem_17',['GroupProcessorTypeChangeItem',['../namespacescxt_1_1undo.html#ae97a9bf089ca5a86fc1f53b1f60bd427',1,'scxt::undo']]],
-  ['grouptriggerbuffer_18',['GroupTriggerBuffer',['../namespacescxt_1_1engine.html#ae7ef92ac6a3eccff054dfc51aea1ef92',1,'scxt::engine']]],
-  ['gzaudiomodstorageupdate_5ft_19',['gzAudioModStorageUpdate_t',['../namespacescxt_1_1messaging_1_1client.html#ac26f7e4f8d1008bea928d6f36e31a15e',1,'scxt::messaging::client']]],
-  ['gzmiscstorageupdate_5ft_20',['gzMiscStorageUpdate_t',['../namespacescxt_1_1messaging_1_1client.html#adea0b65938dbf91699042e82993f5063',1,'scxt::messaging::client']]]
+  ['groupprocessortypechangeitem_17',['GroupProcessorTypeChangeItem',['../namespacescxt_1_1undo.html#a8f9c28a3474a31a8b76403d20ab16b17',1,'scxt::undo']]],
+  ['groupprocessortypespec_18',['GroupProcessorTypeSpec',['../namespacescxt_1_1undo.html#abe4f6f13fc261839cfa429df0674ddb3',1,'scxt::undo']]],
+  ['grouptriggerbuffer_19',['GroupTriggerBuffer',['../namespacescxt_1_1engine.html#ae7ef92ac6a3eccff054dfc51aea1ef92',1,'scxt::engine']]],
+  ['gzaudiomodstorageupdate_5ft_20',['gzAudioModStorageUpdate_t',['../namespacescxt_1_1messaging_1_1client.html#ac26f7e4f8d1008bea928d6f36e31a15e',1,'scxt::messaging::client']]],
+  ['gzmiscstorageupdate_5ft_21',['gzMiscStorageUpdate_t',['../namespacescxt_1_1messaging_1_1client.html#adea0b65938dbf91699042e82993f5063',1,'scxt::messaging::client']]]
 ];

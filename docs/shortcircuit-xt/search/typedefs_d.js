@@ -9,5 +9,5 @@ var searchData=
   ['opcodemap_5ft_6',['opCodeMap_t',['../namespacescxt_1_1sfz__support.html#a9deffea96e3b6f6e85c6b0e2d18a6f13',1,'scxt::sfz_support']]],
   ['opcodes_5ft_7',['opCodes_t',['../structscxt_1_1sfz__support_1_1SFZParser.html#a0565934d0720e1c5fdbd11dda447c34f',1,'scxt::sfz_support::SFZParser']]],
   ['othertabselection_5ft_8',['otherTabSelection_t',['../structscxt_1_1selection_1_1SelectionManager.html#aed61bdfeb99338477d79a8685899b8dd',1,'scxt::selection::SelectionManager']]],
-  ['owner_5ft_9',['owner_t',['../structscxt_1_1undo_1_1ProcessorSwapSpec.html#a6206474ed947e35cf92be4ebbd0baedf',1,'scxt::undo::ProcessorSwapSpec']]]
+  ['owner_5ft_9',['owner_t',['../structscxt_1_1undo_1_1ProcessorTypeSpec.html#a6206474ed947e35cf92be4ebbd0baedf',1,'scxt::undo::ProcessorTypeSpec::owner_t'],['../structscxt_1_1undo_1_1ProcessorSwapSpec.html#a6206474ed947e35cf92be4ebbd0baedf',1,'scxt::undo::ProcessorSwapSpec::owner_t']]]
 ];

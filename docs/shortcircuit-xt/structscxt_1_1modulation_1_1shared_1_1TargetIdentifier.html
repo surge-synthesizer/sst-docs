@@ -108,9 +108,11 @@ $(function() {
 <tr class="heading"><td colspan="2"><h2 id="header-pub-methods" class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Public Member Functions</h2></td></tr>
 <tr class="memitem:a659b204aca7934506889bdadfb0c3b27" id="r_a659b204aca7934506889bdadfb0c3b27"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a659b204aca7934506889bdadfb0c3b27">operator==</a> (const <a class="el" href="structscxt_1_1modulation_1_1shared_1_1TargetIdentifier.html">TargetIdentifier</a> &amp;other) const</td></tr>
+<tr class="memitem:aa123c9ad9b2c82cd362d36acb974654e" id="r_aa123c9ad9b2c82cd362d36acb974654e"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aa123c9ad9b2c82cd362d36acb974654e">isProcessorGid</a> () const</td></tr>
 <tr class="memitem:aa0c853d8acdf8b1a645d1f2ac95ad0a1" id="r_aa0c853d8acdf8b1a645d1f2ac95ad0a1"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aa0c853d8acdf8b1a645d1f2ac95ad0a1">isProcessorTarget</a> (size_t procNum) const</td></tr>
 <tr class="memitem:aba6dd774f01a9e0c72067e1ad7c5f448" id="r_aba6dd774f01a9e0c72067e1ad7c5f448"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aba6dd774f01a9e0c72067e1ad7c5f448">whichProcessorFPTarget</a> (size_t procNum) const</td></tr>
 <tr class="memitem:a71b22616918d2062dbfe7d2fd5ab607b" id="r_a71b22616918d2062dbfe7d2fd5ab607b"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a71b22616918d2062dbfe7d2fd5ab607b">setProcessorTargetTo</a> (size_t t)</td></tr>
+<tr class="memitem:a0f80c81387df7d467f775d0cf1ed81a1" id="r_a0f80c81387df7d467f775d0cf1ed81a1"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a0f80c81387df7d467f775d0cf1ed81a1">setProcessorFPTargetTo</a> (int fpIdx)</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pub-attribs" class="groupheader"><a id="pub-attribs" name="pub-attribs"></a>
 Public Attributes</h2></td></tr>
@@ -138,6 +140,27 @@ Public Attributes</h2></td></tr>
 
 </div>
 </div>
+<a id="aa123c9ad9b2c82cd362d36acb974654e" name="aa123c9ad9b2c82cd362d36acb974654e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa123c9ad9b2c82cd362d36acb974654e">&#9670;&#160;</a></span>isProcessorGid()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool isProcessorGid </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="reference">References <a class="el" href="#aa178363d826483dc1060b99c46c1502e">gid</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="#aa0c853d8acdf8b1a645d1f2ac95ad0a1">isProcessorTarget()</a>, <a class="el" href="#a0f80c81387df7d467f775d0cf1ed81a1">setProcessorFPTargetTo()</a>, and <a class="el" href="#a71b22616918d2062dbfe7d2fd5ab607b">setProcessorTargetTo()</a>.</p>
+
+</div>
+</div>
 <a id="aa0c853d8acdf8b1a645d1f2ac95ad0a1" name="aa0c853d8acdf8b1a645d1f2ac95ad0a1"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#aa0c853d8acdf8b1a645d1f2ac95ad0a1">&#9670;&#160;</a></span>isProcessorTarget()</h2>
 
@@ -153,7 +176,7 @@ Public Attributes</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">References <a class="el" href="#aa178363d826483dc1060b99c46c1502e">gid</a>, and <a class="el" href="#aafd95f8c7a99b9189ede7cdf0871ebe8">index</a>.</p>
+<p class="reference">References <a class="el" href="#aafd95f8c7a99b9189ede7cdf0871ebe8">index</a>, and <a class="el" href="#aa123c9ad9b2c82cd362d36acb974654e">isProcessorGid()</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="#aba6dd774f01a9e0c72067e1ad7c5f448">whichProcessorFPTarget()</a>.</p>
 
@@ -193,7 +216,26 @@ Public Attributes</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">References <a class="el" href="#aa178363d826483dc1060b99c46c1502e">gid</a>, and <a class="el" href="#aafd95f8c7a99b9189ede7cdf0871ebe8">index</a>.</p>
+<p class="reference">References <a class="el" href="#aafd95f8c7a99b9189ede7cdf0871ebe8">index</a>, and <a class="el" href="#aa123c9ad9b2c82cd362d36acb974654e">isProcessorGid()</a>.</p>
+
+</div>
+</div>
+<a id="a0f80c81387df7d467f775d0cf1ed81a1" name="a0f80c81387df7d467f775d0cf1ed81a1"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0f80c81387df7d467f775d0cf1ed81a1">&#9670;&#160;</a></span>setProcessorFPTargetTo()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void setProcessorFPTargetTo </td>
+          <td>(</td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>fpIdx</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="reference">References <a class="el" href="#aa123c9ad9b2c82cd362d36acb974654e">isProcessorGid()</a>, <a class="el" href="namespacescxt_1_1modulation_1_1shared.html#a3ff8f3acf9634cf0165104bfb6b5c63d">scxt::modulation::shared::processorFloatParamTid()</a>, and <a class="el" href="#a2d83eafb52186e025e1004ae105b1aac">tid</a>.</p>
 
 </div>
 </div>
@@ -210,7 +252,7 @@ Public Attributes</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="#aa0c853d8acdf8b1a645d1f2ac95ad0a1">isProcessorTarget()</a>, <a class="el" href="structscxt_1_1modulation_1_1GroupMatrixConfig.html#ae60c66466bcab1676d22fca4107e0b0b">GroupMatrixConfig::isTargetModMatrixDepth()</a>, <a class="el" href="structscxt_1_1voice_1_1modulation_1_1MatrixConfig.html#ae60c66466bcab1676d22fca4107e0b0b">MatrixConfig::isTargetModMatrixDepth()</a>, <a class="el" href="#a659b204aca7934506889bdadfb0c3b27">operator==()</a>, and <a class="el" href="#a71b22616918d2062dbfe7d2fd5ab607b">setProcessorTargetTo()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="#aa123c9ad9b2c82cd362d36acb974654e">isProcessorGid()</a>, <a class="el" href="structscxt_1_1modulation_1_1GroupMatrixConfig.html#ae60c66466bcab1676d22fca4107e0b0b">GroupMatrixConfig::isTargetModMatrixDepth()</a>, <a class="el" href="structscxt_1_1voice_1_1modulation_1_1MatrixConfig.html#ae60c66466bcab1676d22fca4107e0b0b">MatrixConfig::isTargetModMatrixDepth()</a>, and <a class="el" href="#a659b204aca7934506889bdadfb0c3b27">operator==()</a>.</p>
 
 </div>
 </div>
@@ -226,7 +268,7 @@ Public Attributes</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="#a659b204aca7934506889bdadfb0c3b27">operator==()</a>, and <a class="el" href="#aba6dd774f01a9e0c72067e1ad7c5f448">whichProcessorFPTarget()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="#a659b204aca7934506889bdadfb0c3b27">operator==()</a>, <a class="el" href="#a0f80c81387df7d467f775d0cf1ed81a1">setProcessorFPTargetTo()</a>, and <a class="el" href="#aba6dd774f01a9e0c72067e1ad7c5f448">whichProcessorFPTarget()</a>.</p>
 
 </div>
 </div>

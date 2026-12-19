@@ -8,7 +8,7 @@ var searchData=
   ['randomsid_5',['randomSId',['../structscxt_1_1modulation_1_1shared_1_1RNGSourceBase.html#a8e488b3831993267e16fb22b196ddfca',1,'scxt::modulation::shared::RNGSourceBase']]],
   ['ratemultid_6',['rateMulTId',['../structscxt_1_1modulation_1_1shared_1_1EGTargetEndpointData.html#a77584b0c6c0bf25a642c8435ab19b0bc',1,'scxt::modulation::shared::EGTargetEndpointData']]],
   ['read_7',['Read',['../classscxt_1_1sample_1_1loaders_1_1RIFFMemFile.html#a66844c577d4c79b3fb6dce4908e45a4b',1,'scxt::sample::loaders::RIFFMemFile']]],
-  ['read_8',['read',['../structscxt_1_1exs__support_1_1EXSBlock.html#a4595a3f237567c6971dacb5afc6b56fc',1,'scxt::exs_support::EXSBlock::read()'],['../structscxt_1_1undo_1_1ProcessorSwapSpec.html#a120a7ace350a6e4827c9a700b7e2205d',1,'scxt::undo::ProcessorSwapSpec::read()']]],
+  ['read_8',['read',['../structscxt_1_1exs__support_1_1EXSBlock.html#a4595a3f237567c6971dacb5afc6b56fc',1,'scxt::exs_support::EXSBlock::read()'],['../structscxt_1_1undo_1_1ProcessorTypeSpec.html#a120a7ace350a6e4827c9a700b7e2205d',1,'scxt::undo::ProcessorTypeSpec::read()'],['../structscxt_1_1undo_1_1ProcessorSwapSpec.html#a120a7ace350a6e4827c9a700b7e2205d',1,'scxt::undo::ProcessorSwapSpec::read()']]],
   ['readbyte_9',['readByte',['../structscxt_1_1exs__support_1_1EXSObject.html#a9b760904bbc60f357339dc98253d6d17',1,'scxt::exs_support::EXSObject']]],
   ['readbytetoint_10',['readByteToInt',['../structscxt_1_1exs__support_1_1EXSObject.html#aa28d65998b68f11f0f9cbcfaaa6cd5dd',1,'scxt::exs_support::EXSObject']]],
   ['readdword_11',['ReadDWORD',['../classscxt_1_1sample_1_1loaders_1_1RIFFMemFile.html#a4c271fab5c20d0d22b8e57a9eb4088a2',1,'scxt::sample::loaders::RIFFMemFile']]],

@@ -16,6 +16,7 @@ var searchData=
   ['zoneorgroupdiffmsg_5ft_13',['zoneOrGroupDiffMsg_t',['../namespacescxt_1_1messaging_1_1client_1_1detail.html#ab3dbd1e7cb619206dd7bbd0c6f380503',1,'scxt::messaging::client::detail']]],
   ['zoneoutputinfoupdate_5ft_14',['zoneOutputInfoUpdate_t',['../namespacescxt_1_1messaging_1_1client.html#a99fcf20070cedcf3ee8063f5643466df',1,'scxt::messaging::client']]],
   ['zoneprocessorswapspec_15',['ZoneProcessorSwapSpec',['../namespacescxt_1_1undo.html#a151f2ad925a9248c751c957f99cb50d4',1,'scxt::undo']]],
-  ['zoneprocessortypechangeitem_16',['ZoneProcessorTypeChangeItem',['../namespacescxt_1_1undo.html#aa94acb8c19b710cdb36a4ac940ea3dc3',1,'scxt::undo']]],
-  ['zoneroutingrowpayload_5ft_17',['zoneRoutingRowPayload_t',['../namespacescxt_1_1messaging_1_1client.html#aee36856f682f7a268621f7e03ebd7aa0',1,'scxt::messaging::client']]]
+  ['zoneprocessortypechangeitem_16',['ZoneProcessorTypeChangeItem',['../namespacescxt_1_1undo.html#a38091788812a67da6422e743db681fa5',1,'scxt::undo']]],
+  ['zoneprocessortypespec_17',['ZoneProcessorTypeSpec',['../namespacescxt_1_1undo.html#a1fa5986f4b3ae97706bc7f76ef683068',1,'scxt::undo']]],
+  ['zoneroutingrowpayload_5ft_18',['zoneRoutingRowPayload_t',['../namespacescxt_1_1messaging_1_1client.html#aee36856f682f7a268621f7e03ebd7aa0',1,'scxt::messaging::client']]]
 ];
