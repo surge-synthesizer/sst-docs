@@ -142,6 +142,8 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:a31cc081b3c77bc8855de79094fc1da42" id="r_a31cc081b3c77bc8855de79094fc1da42"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a31cc081b3c77bc8855de79094fc1da42">resized</a> () override</td></tr>
 <tr class="memitem:aeb57d11704c0ddd3ff515aa5b8c8c5a4" id="r_aeb57d11704c0ddd3ff515aa5b8c8c5a4"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aeb57d11704c0ddd3ff515aa5b8c8c5a4">layout</a> ()</td></tr>
 <tr class="memitem:ace229868185802c5e2314423ff3ccc85" id="r_ace229868185802c5e2314423ff3ccc85"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ace229868185802c5e2314423ff3ccc85">onVoiceInfoChanged</a> ()</td></tr>
+<tr class="memitem:aa7f1620527034f6bde7290557e4aca3c" id="r_aa7f1620527034f6bde7290557e4aca3c"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aa7f1620527034f6bde7290557e4aca3c">onVoiceDisplayWritten</a> ()</td></tr>
+<tr class="memitem:aeee375b2ff2a02d1ae4bdc232a160823" id="r_aeee375b2ff2a02d1ae4bdc232a160823"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aeee375b2ff2a02d1ae4bdc232a160823">animateVoiceDisplay</a> ()</td></tr>
 <tr class="memitem:abc9bad8bc27a6f702a9e48352639ba53" id="r_abc9bad8bc27a6f702a9e48352639ba53"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#abc9bad8bc27a6f702a9e48352639ba53">addSamplePlaybackPosition</a> (size_t sampleIndex, int64_t samplePos)</td></tr>
 <tr class="memitem:af4f1e2b4c49c1e81bc8b1033dbfdd0fa" id="r_af4f1e2b4c49c1e81bc8b1033dbfdd0fa"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af4f1e2b4c49c1e81bc8b1033dbfdd0fa">clearSamplePlaybackPositions</a> ()</td></tr>
 <tr class="memitem:ae09ba8432af2d4c84f3d2cb9fba4a70c" id="r_ae09ba8432af2d4c84f3d2cb9fba4a70c"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae09ba8432af2d4c84f3d2cb9fba4a70c">selectedPartChanged</a> ()</td></tr>
@@ -380,6 +382,42 @@ Static Public Attributes</h2></td></tr>
 </div><div class="memdoc">
 
 <p class="reference">References <a class="el" href="structscxt_1_1ui_1_1app_1_1HasEditor.html#a7a92928a81039469a2ce959b39d89d2b">HasEditor::editor</a>, and <a class="el" href="#a75f6ab44a2d9d5891c0797f246b697dd">voiceCountByZoneAddress</a>.</p>
+
+</div>
+</div>
+<a id="aa7f1620527034f6bde7290557e4aca3c" name="aa7f1620527034f6bde7290557e4aca3c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa7f1620527034f6bde7290557e4aca3c">&#9670;&#160;</a></span>onVoiceDisplayWritten()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void onVoiceDisplayWritten </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="aeee375b2ff2a02d1ae4bdc232a160823" name="aeee375b2ff2a02d1ae4bdc232a160823"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aeee375b2ff2a02d1ae4bdc232a160823">&#9670;&#160;</a></span>animateVoiceDisplay()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void animateVoiceDisplay </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="reference">References <a class="el" href="#a46de3f55d708e1132dce4b536ce9db44">mappingPane</a>.</p>
 
 </div>
 </div>
@@ -875,7 +913,7 @@ Static Public Attributes</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="#abc9bad8bc27a6f702a9e48352639ba53">addSamplePlaybackPosition()</a>, <a class="el" href="#af4f1e2b4c49c1e81bc8b1033dbfdd0fa">clearSamplePlaybackPositions()</a>, <a class="el" href="#a1030d7d00b072c9add62a6c7d650f48f">EditScreen()</a>, <a class="el" href="#aeb57d11704c0ddd3ff515aa5b8c8c5a4">layout()</a>, <a class="el" href="#a8328c8b52610b9eb34056b6e39d7c075">macroDataChanged()</a>, <a class="el" href="#a54dddb4dd1d9c55d3c7bd787286917f6">onOtherTabSelection()</a>, <a class="el" href="#ae09ba8432af2d4c84f3d2cb9fba4a70c">selectedPartChanged()</a>, and <a class="el" href="#a68cae2d8ff881ae96735f862f0fb5612">setSelectionMode()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="#abc9bad8bc27a6f702a9e48352639ba53">addSamplePlaybackPosition()</a>, <a class="el" href="#aeee375b2ff2a02d1ae4bdc232a160823">animateVoiceDisplay()</a>, <a class="el" href="#af4f1e2b4c49c1e81bc8b1033dbfdd0fa">clearSamplePlaybackPositions()</a>, <a class="el" href="#a1030d7d00b072c9add62a6c7d650f48f">EditScreen()</a>, <a class="el" href="#aeb57d11704c0ddd3ff515aa5b8c8c5a4">layout()</a>, <a class="el" href="#a8328c8b52610b9eb34056b6e39d7c075">macroDataChanged()</a>, <a class="el" href="#a54dddb4dd1d9c55d3c7bd787286917f6">onOtherTabSelection()</a>, <a class="el" href="#ae09ba8432af2d4c84f3d2cb9fba4a70c">selectedPartChanged()</a>, <a class="el" href="#a68cae2d8ff881ae96735f862f0fb5612">setSelectionMode()</a>, and <a class="el" href="structscxt_1_1ui_1_1app_1_1edit__screen_1_1EditScreen_1_1ZoneOrGroupElements.html#a6899ad6a7bf454c52385cdd2cabee776">EditScreen::ZoneOrGroupElements&lt; scxt::ui::app::edit_screen::EditScreen::ZoneTraits &gt;::setVisible()</a>.</p>
 
 </div>
 </div>
@@ -955,7 +993,7 @@ Static Public Attributes</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="#ace229868185802c5e2314423ff3ccc85">onVoiceInfoChanged()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="#ace229868185802c5e2314423ff3ccc85">onVoiceInfoChanged()</a>, and <a class="el" href="structscxt_1_1ui_1_1app_1_1edit__screen_1_1EditScreen_1_1ZoneOrGroupElements.html#a78ff3595a8af1e22db16daba7a1c3dfc">EditScreen::ZoneOrGroupElements&lt; scxt::ui::app::edit_screen::EditScreen::ZoneTraits &gt;::ZoneOrGroupElements()</a>.</p>
 
 </div>
 </div>

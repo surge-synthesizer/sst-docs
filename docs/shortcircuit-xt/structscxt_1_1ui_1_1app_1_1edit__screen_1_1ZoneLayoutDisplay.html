@@ -96,9 +96,11 @@ $(function() {
 <div id="doc-content">
 <div class="header">
   <div class="summary">
+<a href="#nested-classes">Classes</a> &#124;
 <a href="#pub-types">Public Types</a> &#124;
 <a href="#pub-methods">Public Member Functions</a> &#124;
 <a href="#pub-attribs">Public Attributes</a> &#124;
+<a href="#pub-static-attribs">Static Public Attributes</a> &#124;
 <a href="structscxt_1_1ui_1_1app_1_1edit__screen_1_1ZoneLayoutDisplay-members.html">List of all members</a>  </div>
   <div class="headertitle"><div class="title">ZoneLayoutDisplay Struct Reference</div></div>
 </div><!--header-->
@@ -117,6 +119,10 @@ $(function() {
 </map>
 <center><span class="legend">[<a href="graph_legend.html">legend</a>]</span></center></div>
 <table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-nested-classes" class="groupheader"><a id="nested-classes" name="nested-classes"></a>
+Classes</h2></td></tr>
+<tr class="memitem:PlayedNote" id="r_PlayedNote"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structscxt_1_1ui_1_1app_1_1edit__screen_1_1ZoneLayoutDisplay_1_1PlayedNote.html">PlayedNote</a></td></tr>
+</table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pub-types" class="groupheader"><a id="pub-types" name="pub-types"></a>
 Public Types</h2></td></tr>
 <tr class="memitem:a3fe1dc281e20599dff9635c050a28b8c" id="r_a3fe1dc281e20599dff9635c050a28b8c"><td class="memItemLeft" align="right" valign="top">enum &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a3fe1dc281e20599dff9635c050a28b8c">MouseState</a> { <br />
@@ -163,6 +169,11 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:a0c0e50c20c9a84c6f1ddc27624939f70" id="r_a0c0e50c20c9a84c6f1ddc27624939f70"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a0c0e50c20c9a84c6f1ddc27624939f70">setVerticalZoom</a> (float pctStart, float zoomFactor)</td></tr>
 <tr class="memitem:a1c3c026928214ec0a144db9cc94abc75" id="r_a1c3c026928214ec0a144db9cc94abc75"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a1c3c026928214ec0a144db9cc94abc75">updateCacheFromDisplay</a> ()</td></tr>
 <tr class="memitem:aace24087454e4dce4275e41aacd6cfb0" id="r_aace24087454e4dce4275e41aacd6cfb0"><td class="memItemLeft" align="right" valign="top">juce::Rectangle&lt; float &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aace24087454e4dce4275e41aacd6cfb0">drawZone</a> (juce::Graphics &amp;g, const <a class="el" href="structscxt_1_1engine_1_1Part.html#a65509a6111eb5d9a9e0e0587c0cf9754">engine::Part::zoneMappingItem_t</a> &amp;z, const juce::Colour &amp;fillColour, const juce::Colour &amp;borderColor)</td></tr>
+<tr class="memitem:ad48439bca990f2b5b6f5f359cd0440cd" id="r_ad48439bca990f2b5b6f5f359cd0440cd"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ad48439bca990f2b5b6f5f359cd0440cd">drawPlayedNotes</a> (juce::Graphics &amp;g)</td></tr>
+<tr class="memitem:a71bf311cb9780895719926e887cf00ca" id="r_a71bf311cb9780895719926e887cf00ca"><td class="memItemLeft" align="right" valign="top">float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a71bf311cb9780895719926e887cf00ca">triggerHighlightFor</a> (const <a class="el" href="structscxt_1_1selection_1_1SelectionManager_1_1ZoneAddress.html">selection::SelectionManager::ZoneAddress</a> &amp;za, double now) const</td></tr>
+<tr class="memitem:a5123deab2fc35bc41fb272f2426383e7" id="r_a5123deab2fc35bc41fb272f2426383e7"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a5123deab2fc35bc41fb272f2426383e7">highlightTriggeredZone</a> (juce::Graphics &amp;g, const <a class="el" href="structscxt_1_1selection_1_1SelectionManager_1_1ZoneAddress.html">selection::SelectionManager::ZoneAddress</a> &amp;, const juce::Rectangle&lt; float &gt; &amp;r, double now)</td></tr>
+<tr class="memitem:a14cecce22f3fba8a869196d6748ee51e" id="r_a14cecce22f3fba8a869196d6748ee51e"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a14cecce22f3fba8a869196d6748ee51e">voiceDisplayUpdated</a> ()</td></tr>
+<tr class="memitem:a07a55dfe4cf3efe4dff7ed774d599417" id="r_a07a55dfe4cf3efe4dff7ed774d599417"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a07a55dfe4cf3efe4dff7ed774d599417">animateFades</a> ()</td></tr>
 <tr class="inherit_header pub_methods_structscxt_1_1ui_1_1app_1_1HasEditor"><td colspan="2" onclick="javascript:dynsection.toggleInherit('pub_methods_structscxt_1_1ui_1_1app_1_1HasEditor')"><span class="dynarrow"><span class="arrowhead closed"></span></span>Public Member Functions inherited from <a class="el" href="structscxt_1_1ui_1_1app_1_1HasEditor.html">HasEditor</a></td></tr>
 <tr class="memitem:ae7c2e1db62fd864b342d056dfc91fb98 inherit pub_methods_structscxt_1_1ui_1_1app_1_1HasEditor" id="r_ae7c2e1db62fd864b342d056dfc91fb98"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structscxt_1_1ui_1_1app_1_1HasEditor.html#ae7c2e1db62fd864b342d056dfc91fb98">HasEditor</a> (<a class="el" href="structscxt_1_1ui_1_1app_1_1SCXTEditor.html">SCXTEditor</a> *e)</td></tr>
 <tr class="memitem:ac2b3ddebf2de8e609911c649b961c87f inherit pub_methods_structscxt_1_1ui_1_1app_1_1HasEditor" id="r_ac2b3ddebf2de8e609911c649b961c87f"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structscxt_1_1ui_1_1app_1_1HasEditor.html#ac2b3ddebf2de8e609911c649b961c87f">HasEditor</a> (HasEditor *e)</td></tr>
@@ -204,8 +215,17 @@ Public Attributes</h2></td></tr>
 <tr class="memitem:a3b8800e8b5d3f6f9aa5e3d695df4a8a4" id="r_a3b8800e8b5d3f6f9aa5e3d695df4a8a4"><td class="memItemLeft" align="right" valign="top">float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a3b8800e8b5d3f6f9aa5e3d695df4a8a4">hZoom</a> {1.0}</td></tr>
 <tr class="memitem:a8af9e677a1d0dff2c3e5997d209a5c06" id="r_a8af9e677a1d0dff2c3e5997d209a5c06"><td class="memItemLeft" align="right" valign="top">float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a8af9e677a1d0dff2c3e5997d209a5c06">vPct</a> {0.0}</td></tr>
 <tr class="memitem:a86f1dc2107120b1e0fabebe6e2d2f07b" id="r_a86f1dc2107120b1e0fabebe6e2d2f07b"><td class="memItemLeft" align="right" valign="top">float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a86f1dc2107120b1e0fabebe6e2d2f07b">vZoom</a> {1.0}</td></tr>
+<tr class="memitem:a4553e2ae34ce0992bc3635f04df8fdd3" id="r_a4553e2ae34ce0992bc3635f04df8fdd3"><td class="memItemLeft" align="right" valign="top">std::vector&lt; <a class="el" href="structscxt_1_1ui_1_1app_1_1edit__screen_1_1ZoneLayoutDisplay_1_1PlayedNote.html">PlayedNote</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a4553e2ae34ce0992bc3635f04df8fdd3">playedNotes</a></td></tr>
+<tr class="memitem:aa2fdfb70e2025cdd8161ea911e3f28bf" id="r_aa2fdfb70e2025cdd8161ea911e3f28bf"><td class="memItemLeft" align="right" valign="top">std::array&lt; uint8_t, 128 &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aa2fdfb70e2025cdd8161ea911e3f28bf">keyboardKeyState</a> {}</td></tr>
+<tr class="memitem:a46d049aba0e3789dfd382cf7f0f20065" id="r_a46d049aba0e3789dfd382cf7f0f20065"><td class="memItemLeft" align="right" valign="top">std::map&lt; <a class="el" href="structscxt_1_1selection_1_1SelectionManager_1_1ZoneAddress.html">selection::SelectionManager::ZoneAddress</a>, double &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a46d049aba0e3789dfd382cf7f0f20065">zoneTriggerTimes</a></td></tr>
+<tr class="memitem:a340d8381d7b9b98d9e9662f086fd8ed6" id="r_a340d8381d7b9b98d9e9662f086fd8ed6"><td class="memItemLeft" align="right" valign="top">uint64_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a340d8381d7b9b98d9e9662f086fd8ed6">lastSeenVoiceCreationId</a> {0}</td></tr>
 <tr class="inherit_header pub_attribs_structscxt_1_1ui_1_1app_1_1HasEditor"><td colspan="2" onclick="javascript:dynsection.toggleInherit('pub_attribs_structscxt_1_1ui_1_1app_1_1HasEditor')"><span class="dynarrow"><span class="arrowhead closed"></span></span>Public Attributes inherited from <a class="el" href="structscxt_1_1ui_1_1app_1_1HasEditor.html">HasEditor</a></td></tr>
 <tr class="memitem:a7a92928a81039469a2ce959b39d89d2b inherit pub_attribs_structscxt_1_1ui_1_1app_1_1HasEditor" id="r_a7a92928a81039469a2ce959b39d89d2b"><td class="memItemLeft" align="right" valign="top"><a class="el" href="structscxt_1_1ui_1_1app_1_1SCXTEditor.html">SCXTEditor</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structscxt_1_1ui_1_1app_1_1HasEditor.html#a7a92928a81039469a2ce959b39d89d2b">editor</a> {nullptr}</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pub-static-attribs" class="groupheader"><a id="pub-static-attribs" name="pub-static-attribs"></a>
+Static Public Attributes</h2></td></tr>
+<tr class="memitem:ae67661eff4a98e14a7d48c3f57cf1e29" id="r_ae67661eff4a98e14a7d48c3f57cf1e29"><td class="memItemLeft" align="right" valign="top">static constexpr double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae67661eff4a98e14a7d48c3f57cf1e29">noteFadeMs</a> {100.0}</td></tr>
+<tr class="memitem:a00ef5902366778bdb6b4f7ef1f5241dd" id="r_a00ef5902366778bdb6b4f7ef1f5241dd"><td class="memItemLeft" align="right" valign="top">static constexpr double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a00ef5902366778bdb6b4f7ef1f5241dd">triggerFadeMs</a> {500.0}</td></tr>
 </table>
 <a name="doc-enum-members" id="doc-enum-members"></a><h2 id="header-doc-enum-members" class="groupheader">Member Enumeration Documentation</h2>
 <a id="a3fe1dc281e20599dff9635c050a28b8c" name="a3fe1dc281e20599dff9635c050a28b8c"></a>
@@ -293,7 +313,7 @@ Public Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">References <a class="el" href="structscxt_1_1ui_1_1theme_1_1ColorMap.html#a0b96022cb9768c4cfbb8c14eb2a214e6a9df8ba08a5b7f88ebf6977ffad839177">ColorMap::accent_1a</a>, <a class="el" href="structscxt_1_1ui_1_1theme_1_1ColorMap.html#a0b96022cb9768c4cfbb8c14eb2a214e6ae47e0d7e96befc66fbf90661b9b7b772">ColorMap::accent_1b</a>, <a class="el" href="structscxt_1_1ui_1_1theme_1_1ColorMap.html#a0b96022cb9768c4cfbb8c14eb2a214e6a28cfd4ac575d75daa5c58da8dd0b3c69">ColorMap::accent_2a</a>, <a class="el" href="structscxt_1_1ui_1_1theme_1_1ColorMap.html#a0b96022cb9768c4cfbb8c14eb2a214e6a7031f9414e0ac12813028b0f5f49f860">ColorMap::accent_2b</a>, <a class="el" href="#ab0a17e8279df62550a02fd178983d2cb">bothHotZones</a>, <a class="el" href="#a3fe1dc281e20599dff9635c050a28b8ca38cdb8656f6122e54ee3ba161532e901">CREATE_EMPTY_ZONE</a>, <a class="el" href="#a7208147d9d51c220c5e7d7bcea98201b">display</a>, <a class="el" href="#aace24087454e4dce4275e41aacd6cfb0">drawZone()</a>, <a class="el" href="structscxt_1_1ui_1_1app_1_1HasEditor.html#a7a92928a81039469a2ce959b39d89d2b">HasEditor::editor</a>, <a class="el" href="#ad8c71281d03c5ffdfab7d4e9f7b05032">firstMousePos</a>, <a class="el" href="structscxt_1_1ui_1_1theme_1_1ColorMap.html#a0b96022cb9768c4cfbb8c14eb2a214e6a6776e6e05a046312f031e246d33cf5a7">ColorMap::generic_content_high</a>, <a class="el" href="structscxt_1_1ui_1_1theme_1_1ColorMap.html#a0b96022cb9768c4cfbb8c14eb2a214e6afe63ac7639a2b0174fe2d3cb8262c055">ColorMap::generic_content_highest</a>, <a class="el" href="structscxt_1_1ui_1_1theme_1_1ColorMap.html#a0b96022cb9768c4cfbb8c14eb2a214e6a0d5812bd394a2eac2a0a1d2bd022115a">ColorMap::generic_content_low</a>, <a class="el" href="#a0cce2d25bf5bc7847429116ce6b33470">hPct</a>, <a class="el" href="#a3b8800e8b5d3f6f9aa5e3d695df4a8a4">hZoom</a>, <a class="el" href="#a8eb961d937cf816cbf795c45fbb3d2f5">keyboardHotZones</a>, <a class="el" href="#a80a54440a6a5487eed633feb01b9e692">labelZoneRectangle()</a>, <a class="el" href="#a763f4f1f945e3d36c6c2d8450f9adea2">lastMousePos</a>, <a class="el" href="namespacescxt_1_1engine.html#aaa957a2ad5cab5601254ce8eae665f19a54afe5158541e371a73c73691d0f7078">scxt::engine::LINKED_SELECTION</a>, <a class="el" href="namespacescxt_1_1engine.html#aaa957a2ad5cab5601254ce8eae665f19a55abd6c8b0460e54822565c5b2d2c0cc">scxt::engine::MISSING_SAMPLE</a>, <a class="el" href="#a3fe1dc281e20599dff9635c050a28b8ca7bfc4b418c4f998d5b3802cdc5d167e0">MULTI_SELECT</a>, <a class="el" href="#ad85baae141891167c4b94646f352d790">rectangleForRange()</a>, <a class="el" href="#a1fdc7c7729bccd9dea189f57d44de041">rectangleForZone()</a>, <a class="el" href="#ae76d7abd453f5aefee8de5cdee7f6e29">rootAndRangeForPosition()</a>, <a class="el" href="#aa6e2335029fed42a1cdd19f7029d20ba">velocityHotZones</a>, <a class="el" href="#a8af9e677a1d0dff2c3e5997d209a5c06">vPct</a>, <a class="el" href="#a86f1dc2107120b1e0fabebe6e2d2f07b">vZoom</a>, <a class="el" href="structscxt_1_1ui_1_1theme_1_1ColorMap.html#a0b96022cb9768c4cfbb8c14eb2a214e6aa246b98221cf9c026dadd71ee2564dca">ColorMap::warning_1a</a>, and <a class="el" href="structscxt_1_1ui_1_1theme_1_1ColorMap.html#a0b96022cb9768c4cfbb8c14eb2a214e6a1a2732fde988a8a8716c036a52a26e7c">ColorMap::warning_1b</a>.</p>
+<p class="reference">References <a class="el" href="structscxt_1_1ui_1_1theme_1_1ColorMap.html#a0b96022cb9768c4cfbb8c14eb2a214e6a9df8ba08a5b7f88ebf6977ffad839177">ColorMap::accent_1a</a>, <a class="el" href="structscxt_1_1ui_1_1theme_1_1ColorMap.html#a0b96022cb9768c4cfbb8c14eb2a214e6ae47e0d7e96befc66fbf90661b9b7b772">ColorMap::accent_1b</a>, <a class="el" href="structscxt_1_1ui_1_1theme_1_1ColorMap.html#a0b96022cb9768c4cfbb8c14eb2a214e6a28cfd4ac575d75daa5c58da8dd0b3c69">ColorMap::accent_2a</a>, <a class="el" href="structscxt_1_1ui_1_1theme_1_1ColorMap.html#a0b96022cb9768c4cfbb8c14eb2a214e6a7031f9414e0ac12813028b0f5f49f860">ColorMap::accent_2b</a>, <a class="el" href="#ab0a17e8279df62550a02fd178983d2cb">bothHotZones</a>, <a class="el" href="#a3fe1dc281e20599dff9635c050a28b8ca38cdb8656f6122e54ee3ba161532e901">CREATE_EMPTY_ZONE</a>, <a class="el" href="#a7208147d9d51c220c5e7d7bcea98201b">display</a>, <a class="el" href="#ad48439bca990f2b5b6f5f359cd0440cd">drawPlayedNotes()</a>, <a class="el" href="#aace24087454e4dce4275e41aacd6cfb0">drawZone()</a>, <a class="el" href="structscxt_1_1ui_1_1app_1_1HasEditor.html#a7a92928a81039469a2ce959b39d89d2b">HasEditor::editor</a>, <a class="el" href="#ad8c71281d03c5ffdfab7d4e9f7b05032">firstMousePos</a>, <a class="el" href="structscxt_1_1ui_1_1theme_1_1ColorMap.html#a0b96022cb9768c4cfbb8c14eb2a214e6a6776e6e05a046312f031e246d33cf5a7">ColorMap::generic_content_high</a>, <a class="el" href="structscxt_1_1ui_1_1theme_1_1ColorMap.html#a0b96022cb9768c4cfbb8c14eb2a214e6afe63ac7639a2b0174fe2d3cb8262c055">ColorMap::generic_content_highest</a>, <a class="el" href="structscxt_1_1ui_1_1theme_1_1ColorMap.html#a0b96022cb9768c4cfbb8c14eb2a214e6a0d5812bd394a2eac2a0a1d2bd022115a">ColorMap::generic_content_low</a>, <a class="el" href="#a5123deab2fc35bc41fb272f2426383e7">highlightTriggeredZone()</a>, <a class="el" href="#a0cce2d25bf5bc7847429116ce6b33470">hPct</a>, <a class="el" href="#a3b8800e8b5d3f6f9aa5e3d695df4a8a4">hZoom</a>, <a class="el" href="#a8eb961d937cf816cbf795c45fbb3d2f5">keyboardHotZones</a>, <a class="el" href="#a80a54440a6a5487eed633feb01b9e692">labelZoneRectangle()</a>, <a class="el" href="#a763f4f1f945e3d36c6c2d8450f9adea2">lastMousePos</a>, <a class="el" href="namespacescxt_1_1engine.html#aaa957a2ad5cab5601254ce8eae665f19a54afe5158541e371a73c73691d0f7078">scxt::engine::LINKED_SELECTION</a>, <a class="el" href="namespacescxt_1_1engine.html#aaa957a2ad5cab5601254ce8eae665f19a55abd6c8b0460e54822565c5b2d2c0cc">scxt::engine::MISSING_SAMPLE</a>, <a class="el" href="#a3fe1dc281e20599dff9635c050a28b8ca7bfc4b418c4f998d5b3802cdc5d167e0">MULTI_SELECT</a>, <a class="el" href="#ad85baae141891167c4b94646f352d790">rectangleForRange()</a>, <a class="el" href="#a1fdc7c7729bccd9dea189f57d44de041">rectangleForZone()</a>, <a class="el" href="#ae76d7abd453f5aefee8de5cdee7f6e29">rootAndRangeForPosition()</a>, <a class="el" href="#aa6e2335029fed42a1cdd19f7029d20ba">velocityHotZones</a>, <a class="el" href="#a8af9e677a1d0dff2c3e5997d209a5c06">vPct</a>, <a class="el" href="#a86f1dc2107120b1e0fabebe6e2d2f07b">vZoom</a>, <a class="el" href="structscxt_1_1ui_1_1theme_1_1ColorMap.html#a0b96022cb9768c4cfbb8c14eb2a214e6aa246b98221cf9c026dadd71ee2564dca">ColorMap::warning_1a</a>, and <a class="el" href="structscxt_1_1ui_1_1theme_1_1ColorMap.html#a0b96022cb9768c4cfbb8c14eb2a214e6a1a2732fde988a8a8716c036a52a26e7c">ColorMap::warning_1b</a>.</p>
 
 </div>
 </div>
@@ -404,7 +424,7 @@ Public Attributes</h2></td></tr>
 
 <p class="reference">References <a class="el" href="#a2ff0d4a95f4a71b19d54a05ec7c1d8ca">rectangleForRangeSkipEnd()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="#aace24087454e4dce4275e41aacd6cfb0">drawZone()</a>, <a class="el" href="#a4f2c219a2cbbd6b61e7c41564dac6169">paint()</a>, and <a class="el" href="#a1fdc7c7729bccd9dea189f57d44de041">rectangleForZone()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="#ad48439bca990f2b5b6f5f359cd0440cd">drawPlayedNotes()</a>, <a class="el" href="#aace24087454e4dce4275e41aacd6cfb0">drawZone()</a>, <a class="el" href="#a4f2c219a2cbbd6b61e7c41564dac6169">paint()</a>, and <a class="el" href="#a1fdc7c7729bccd9dea189f57d44de041">rectangleForZone()</a>.</p>
 
 </div>
 </div>
@@ -919,6 +939,125 @@ Public Attributes</h2></td></tr>
 
 </div>
 </div>
+<a id="ad48439bca990f2b5b6f5f359cd0440cd" name="ad48439bca990f2b5b6f5f359cd0440cd"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad48439bca990f2b5b6f5f359cd0440cd">&#9670;&#160;</a></span>drawPlayedNotes()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void drawPlayedNotes </td>
+          <td>(</td>
+          <td class="paramtype">juce::Graphics &amp;</td>          <td class="paramname"><span class="paramname"><em>g</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="reference">References <a class="el" href="structscxt_1_1ui_1_1app_1_1HasEditor.html#a7a92928a81039469a2ce959b39d89d2b">HasEditor::editor</a>, <a class="el" href="structscxt_1_1ui_1_1theme_1_1ColorMap.html#a0b96022cb9768c4cfbb8c14eb2a214e6a6776e6e05a046312f031e246d33cf5a7">ColorMap::generic_content_high</a>, <a class="el" href="structscxt_1_1ui_1_1theme_1_1ColorMap.html#a0b96022cb9768c4cfbb8c14eb2a214e6ac1a902c80eade27803d29c67d5c44e7d">ColorMap::generic_content_medium</a>, <a class="el" href="#ae67661eff4a98e14a7d48c3f57cf1e29">noteFadeMs</a>, <a class="el" href="#a4553e2ae34ce0992bc3635f04df8fdd3">playedNotes</a>, <a class="el" href="#ad85baae141891167c4b94646f352d790">rectangleForRange()</a>, and <a class="el" href="namespacescxt_1_1infrastructure.html#a4028cef548b8de808e09d66ff5d004f4a9f1a7882ce7d1eea1f3ba7d08bf5de8a">scxt::infrastructure::showHeldNotesInMapping</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="#a4f2c219a2cbbd6b61e7c41564dac6169">paint()</a>.</p>
+
+</div>
+</div>
+<a id="a71bf311cb9780895719926e887cf00ca" name="a71bf311cb9780895719926e887cf00ca"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a71bf311cb9780895719926e887cf00ca">&#9670;&#160;</a></span>triggerHighlightFor()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">float triggerHighlightFor </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="structscxt_1_1selection_1_1SelectionManager_1_1ZoneAddress.html">selection::SelectionManager::ZoneAddress</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>za</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>now</em></span>&#160;) const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="reference">References <a class="el" href="#a00ef5902366778bdb6b4f7ef1f5241dd">triggerFadeMs</a>, and <a class="el" href="#a46d049aba0e3789dfd382cf7f0f20065">zoneTriggerTimes</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="#a5123deab2fc35bc41fb272f2426383e7">highlightTriggeredZone()</a>.</p>
+
+</div>
+</div>
+<a id="a5123deab2fc35bc41fb272f2426383e7" name="a5123deab2fc35bc41fb272f2426383e7"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5123deab2fc35bc41fb272f2426383e7">&#9670;&#160;</a></span>highlightTriggeredZone()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void highlightTriggeredZone </td>
+          <td>(</td>
+          <td class="paramtype">juce::Graphics &amp;</td>          <td class="paramname"><span class="paramname"><em>g</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="structscxt_1_1selection_1_1SelectionManager_1_1ZoneAddress.html">selection::SelectionManager::ZoneAddress</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>za</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const juce::Rectangle&lt; float &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>r</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>now</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="reference">References <a class="el" href="#a71bf311cb9780895719926e887cf00ca">triggerHighlightFor()</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="#a4f2c219a2cbbd6b61e7c41564dac6169">paint()</a>.</p>
+
+</div>
+</div>
+<a id="a14cecce22f3fba8a869196d6748ee51e" name="a14cecce22f3fba8a869196d6748ee51e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a14cecce22f3fba8a869196d6748ee51e">&#9670;&#160;</a></span>voiceDisplayUpdated()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void voiceDisplayUpdated </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="reference">References <a class="el" href="#a7208147d9d51c220c5e7d7bcea98201b">display</a>, <a class="el" href="structscxt_1_1ui_1_1app_1_1HasEditor.html#a7a92928a81039469a2ce959b39d89d2b">HasEditor::editor</a>, <a class="el" href="namespacescxt_1_1infrastructure.html#a4028cef548b8de808e09d66ff5d004f4aa07108e32be6decc770e86ffb8bca55d">scxt::infrastructure::highlightTriggeredZones</a>, <a class="el" href="#aa2fdfb70e2025cdd8161ea911e3f28bf">keyboardKeyState</a>, <a class="el" href="#a340d8381d7b9b98d9e9662f086fd8ed6">lastSeenVoiceCreationId</a>, <a class="el" href="#a4553e2ae34ce0992bc3635f04df8fdd3">playedNotes</a>, <a class="el" href="namespacescxt_1_1infrastructure.html#a4028cef548b8de808e09d66ff5d004f4a9f1a7882ce7d1eea1f3ba7d08bf5de8a">scxt::infrastructure::showHeldNotesInMapping</a>, and <a class="el" href="#a46d049aba0e3789dfd382cf7f0f20065">zoneTriggerTimes</a>.</p>
+
+</div>
+</div>
+<a id="a07a55dfe4cf3efe4dff7ed774d599417" name="a07a55dfe4cf3efe4dff7ed774d599417"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a07a55dfe4cf3efe4dff7ed774d599417">&#9670;&#160;</a></span>animateFades()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void animateFades </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="reference">References <a class="el" href="#a4553e2ae34ce0992bc3635f04df8fdd3">playedNotes</a>, <a class="el" href="#a00ef5902366778bdb6b4f7ef1f5241dd">triggerFadeMs</a>, and <a class="el" href="#a46d049aba0e3789dfd382cf7f0f20065">zoneTriggerTimes</a>.</p>
+
+</div>
+</div>
 <a name="doc-variable-members" id="doc-variable-members"></a><h2 id="header-doc-variable-members" class="groupheader">Member Data Documentation</h2>
 <a id="a7208147d9d51c220c5e7d7bcea98201b" name="a7208147d9d51c220c5e7d7bcea98201b"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a7208147d9d51c220c5e7d7bcea98201b">&#9670;&#160;</a></span>display</h2>
@@ -932,7 +1071,7 @@ Public Attributes</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="#a4064485ba78fbbaead763a7c2008b3e0">createEmptyZoneAt()</a>, <a class="el" href="#a6db7490d94b7b9b0ca7a2c81024f2c6e">mappingWasReset()</a>, <a class="el" href="#a4a59e2a28c17d776747e392ef683ac99">mouseDoubleClick()</a>, <a class="el" href="#a7573082fd3086ba3775b602db61290bb">mouseDown()</a>, <a class="el" href="#a09d58428ae7c3742bb1a5f1f3ed827b7">mouseDrag()</a>, <a class="el" href="#a11155fe9a264c63ca821be33a41894bc">mouseMove()</a>, <a class="el" href="#a6eabfe70d2d9352ed41a16e2882e1645">mouseUp()</a>, <a class="el" href="#a4f2c219a2cbbd6b61e7c41564dac6169">paint()</a>, <a class="el" href="#ae76d7abd453f5aefee8de5cdee7f6e29">rootAndRangeForPosition()</a>, <a class="el" href="#a44bcfe3099d13d309bf5bfb2c7d9a423">showMappingNonZoneMenu()</a>, <a class="el" href="#af8a5693e6853312ce65f28188cd8c16c">showZoneMenu()</a>, <a class="el" href="#a1c3c026928214ec0a144db9cc94abc75">updateCacheFromDisplay()</a>, <a class="el" href="#ac1706f515d3f10415a130d624187ac3f">updateMarqueeTouches()</a>, and <a class="el" href="#ab173642a9b169a3e3e5e6f373a5af833">ZoneLayoutDisplay()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="#a4064485ba78fbbaead763a7c2008b3e0">createEmptyZoneAt()</a>, <a class="el" href="#a6db7490d94b7b9b0ca7a2c81024f2c6e">mappingWasReset()</a>, <a class="el" href="#a4a59e2a28c17d776747e392ef683ac99">mouseDoubleClick()</a>, <a class="el" href="#a7573082fd3086ba3775b602db61290bb">mouseDown()</a>, <a class="el" href="#a09d58428ae7c3742bb1a5f1f3ed827b7">mouseDrag()</a>, <a class="el" href="#a11155fe9a264c63ca821be33a41894bc">mouseMove()</a>, <a class="el" href="#a6eabfe70d2d9352ed41a16e2882e1645">mouseUp()</a>, <a class="el" href="#a4f2c219a2cbbd6b61e7c41564dac6169">paint()</a>, <a class="el" href="#ae76d7abd453f5aefee8de5cdee7f6e29">rootAndRangeForPosition()</a>, <a class="el" href="#a44bcfe3099d13d309bf5bfb2c7d9a423">showMappingNonZoneMenu()</a>, <a class="el" href="#af8a5693e6853312ce65f28188cd8c16c">showZoneMenu()</a>, <a class="el" href="#a1c3c026928214ec0a144db9cc94abc75">updateCacheFromDisplay()</a>, <a class="el" href="#ac1706f515d3f10415a130d624187ac3f">updateMarqueeTouches()</a>, <a class="el" href="#a14cecce22f3fba8a869196d6748ee51e">voiceDisplayUpdated()</a>, and <a class="el" href="#ab173642a9b169a3e3e5e6f373a5af833">ZoneLayoutDisplay()</a>.</p>
 
 </div>
 </div>
@@ -1205,6 +1344,118 @@ Public Attributes</h2></td></tr>
 </div><div class="memdoc">
 
 <p class="reference">Referenced by <a class="el" href="#a4064485ba78fbbaead763a7c2008b3e0">createEmptyZoneAt()</a>, <a class="el" href="#a09d58428ae7c3742bb1a5f1f3ed827b7">mouseDrag()</a>, <a class="el" href="#a4f2c219a2cbbd6b61e7c41564dac6169">paint()</a>, <a class="el" href="#a2ff0d4a95f4a71b19d54a05ec7c1d8ca">rectangleForRangeSkipEnd()</a>, and <a class="el" href="#a0c0e50c20c9a84c6f1ddc27624939f70">setVerticalZoom()</a>.</p>
+
+</div>
+</div>
+<a id="ae67661eff4a98e14a7d48c3f57cf1e29" name="ae67661eff4a98e14a7d48c3f57cf1e29"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae67661eff4a98e14a7d48c3f57cf1e29">&#9670;&#160;</a></span>noteFadeMs</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">double noteFadeMs {100.0}</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span><span class="mlabel constexpr">constexpr</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="reference">Referenced by <a class="el" href="#ad48439bca990f2b5b6f5f359cd0440cd">drawPlayedNotes()</a>.</p>
+
+</div>
+</div>
+<a id="a4553e2ae34ce0992bc3635f04df8fdd3" name="a4553e2ae34ce0992bc3635f04df8fdd3"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4553e2ae34ce0992bc3635f04df8fdd3">&#9670;&#160;</a></span>playedNotes</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::vector&lt;<a class="el" href="structscxt_1_1ui_1_1app_1_1edit__screen_1_1ZoneLayoutDisplay_1_1PlayedNote.html">PlayedNote</a>&gt; playedNotes</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="reference">Referenced by <a class="el" href="#a07a55dfe4cf3efe4dff7ed774d599417">animateFades()</a>, <a class="el" href="#ad48439bca990f2b5b6f5f359cd0440cd">drawPlayedNotes()</a>, and <a class="el" href="#a14cecce22f3fba8a869196d6748ee51e">voiceDisplayUpdated()</a>.</p>
+
+</div>
+</div>
+<a id="aa2fdfb70e2025cdd8161ea911e3f28bf" name="aa2fdfb70e2025cdd8161ea911e3f28bf"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa2fdfb70e2025cdd8161ea911e3f28bf">&#9670;&#160;</a></span>keyboardKeyState</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::array&lt;uint8_t, 128&gt; keyboardKeyState {}</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="reference">Referenced by <a class="el" href="#a14cecce22f3fba8a869196d6748ee51e">voiceDisplayUpdated()</a>.</p>
+
+</div>
+</div>
+<a id="a00ef5902366778bdb6b4f7ef1f5241dd" name="a00ef5902366778bdb6b4f7ef1f5241dd"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a00ef5902366778bdb6b4f7ef1f5241dd">&#9670;&#160;</a></span>triggerFadeMs</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">double triggerFadeMs {500.0}</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span><span class="mlabel constexpr">constexpr</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="reference">Referenced by <a class="el" href="#a07a55dfe4cf3efe4dff7ed774d599417">animateFades()</a>, and <a class="el" href="#a71bf311cb9780895719926e887cf00ca">triggerHighlightFor()</a>.</p>
+
+</div>
+</div>
+<a id="a46d049aba0e3789dfd382cf7f0f20065" name="a46d049aba0e3789dfd382cf7f0f20065"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a46d049aba0e3789dfd382cf7f0f20065">&#9670;&#160;</a></span>zoneTriggerTimes</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::map&lt;<a class="el" href="structscxt_1_1selection_1_1SelectionManager_1_1ZoneAddress.html">selection::SelectionManager::ZoneAddress</a>, double&gt; zoneTriggerTimes</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="reference">Referenced by <a class="el" href="#a07a55dfe4cf3efe4dff7ed774d599417">animateFades()</a>, <a class="el" href="#a71bf311cb9780895719926e887cf00ca">triggerHighlightFor()</a>, and <a class="el" href="#a14cecce22f3fba8a869196d6748ee51e">voiceDisplayUpdated()</a>.</p>
+
+</div>
+</div>
+<a id="a340d8381d7b9b98d9e9662f086fd8ed6" name="a340d8381d7b9b98d9e9662f086fd8ed6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a340d8381d7b9b98d9e9662f086fd8ed6">&#9670;&#160;</a></span>lastSeenVoiceCreationId</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">uint64_t lastSeenVoiceCreationId {0}</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="reference">Referenced by <a class="el" href="#a14cecce22f3fba8a869196d6748ee51e">voiceDisplayUpdated()</a>.</p>
 
 </div>
 </div>
