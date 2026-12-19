@@ -44,9 +44,10 @@ var searchData=
   ['audio_5fmod_41',['audio_mod',['../namespacescxt_1_1messaging_1_1client.html#a2d1e2f23fe578da23e2809d174b8cb38abc6577b85fd72191349dc2ab1d5cb1ae',1,'scxt::messaging::client']]],
   ['auto_5fcrossfades_42',['AUTO_CROSSFADES',['../structscxt_1_1engine_1_1Engine.html#a817213ca3db7e78f75b702c4c3672c9eacfb457839e5023934d5b499fe6499e4e',1,'scxt::engine::Engine']]],
   ['auto_5fkey_5fcrossfades_43',['AUTO_KEY_CROSSFADES',['../structscxt_1_1engine_1_1Engine.html#a817213ca3db7e78f75b702c4c3672c9ea52c98572c1939b9145da266c95c66c82',1,'scxt::engine::Engine']]],
-  ['auto_5fvelocity_5fcrossfades_44',['AUTO_VELOCITY_CROSSFADES',['../structscxt_1_1engine_1_1Engine.html#a817213ca3db7e78f75b702c4c3672c9ea5f46174b626d8e29339b0fc6b749c69b',1,'scxt::engine::Engine']]],
-  ['autoexpandselectedgroups_45',['autoExpandSelectedGroups',['../namespacescxt_1_1infrastructure.html#a4028cef548b8de808e09d66ff5d004f4adfad545b7ae582978ada42a66dd7e7d2',1,'scxt::infrastructure']]],
-  ['autoexpandselectedzones_46',['autoExpandSelectedZones',['../namespacescxt_1_1infrastructure.html#a4028cef548b8de808e09d66ff5d004f4a4ecdec3b70d6afe81c90a6a01322ed36',1,'scxt::infrastructure']]],
-  ['aux_47',['AUX',['../structscxt_1_1ui_1_1app_1_1mixer__screen_1_1ChannelStrip.html#a5e19c75c2809d2f27eb33a29d1971b46ad22b2d6890a5e46ef1adfd9a5b631097',1,'scxt::ui::app::mixer_screen::ChannelStrip']]],
-  ['aux_5f0_48',['AUX_0',['../namespacescxt_1_1engine.html#abda9c7d4255cb9369a2cc3208fb3dec8a0c194d72496a2cdbe5028aecf3f17d32',1,'scxt::engine']]]
+  ['auto_5flegato_44',['AUTO_LEGATO',['../structscxt_1_1engine_1_1Group.html#a5f378dce4af6d74ba80a6340fda12e4aab68ff9ef8f876c8bc080c746e5352575',1,'scxt::engine::Group']]],
+  ['auto_5fvelocity_5fcrossfades_45',['AUTO_VELOCITY_CROSSFADES',['../structscxt_1_1engine_1_1Engine.html#a817213ca3db7e78f75b702c4c3672c9ea5f46174b626d8e29339b0fc6b749c69b',1,'scxt::engine::Engine']]],
+  ['autoexpandselectedgroups_46',['autoExpandSelectedGroups',['../namespacescxt_1_1infrastructure.html#a4028cef548b8de808e09d66ff5d004f4adfad545b7ae582978ada42a66dd7e7d2',1,'scxt::infrastructure']]],
+  ['autoexpandselectedzones_47',['autoExpandSelectedZones',['../namespacescxt_1_1infrastructure.html#a4028cef548b8de808e09d66ff5d004f4a4ecdec3b70d6afe81c90a6a01322ed36',1,'scxt::infrastructure']]],
+  ['aux_48',['AUX',['../structscxt_1_1ui_1_1app_1_1mixer__screen_1_1ChannelStrip.html#a5e19c75c2809d2f27eb33a29d1971b46ad22b2d6890a5e46ef1adfd9a5b631097',1,'scxt::ui::app::mixer_screen::ChannelStrip']]],
+  ['aux_5f0_49',['AUX_0',['../namespacescxt_1_1engine.html#abda9c7d4255cb9369a2cc3208fb3dec8a0c194d72496a2cdbe5028aecf3f17d32',1,'scxt::engine']]]
 ];
