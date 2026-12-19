@@ -137,8 +137,11 @@ Public Types</h2></td></tr>
 , <br />
 &#160;&#160;<a class="el" href="#af6cc76daccd7eafe7d70e76061f99ed0a9a6af52606029e53f171e3bf3a48db51">ON_RELEASE_TO_HIGHEST</a> = 1 &lt;&lt; 3
 , <a class="el" href="#af6cc76daccd7eafe7d70e76061f99ed0a1ee9db4f3c06106d0119724a4afb3fe1">ON_RELEASE_TO_LOWEST</a> = 1 &lt;&lt; 4
+, <a class="el" href="#af6cc76daccd7eafe7d70e76061f99ed0a71b83cb7f7a0bbfb62a3acdb1e5558e2">MONO_AUTO_LEGATO</a> = 1 &lt;&lt; 5
 , <a class="el" href="#af6cc76daccd7eafe7d70e76061f99ed0a60342bd31214d0ede9aa88d547e74b1d">NATURAL_MONO</a> = MONO_RETRIGGER | ON_RELEASE_TO_LATEST
-, <a class="el" href="#af6cc76daccd7eafe7d70e76061f99ed0a130aff181a0ddeb2d2fd12f81e114adb">NATURAL_LEGATO</a> = MONO_LEGATO | ON_RELEASE_TO_LATEST
+, <br />
+&#160;&#160;<a class="el" href="#af6cc76daccd7eafe7d70e76061f99ed0a130aff181a0ddeb2d2fd12f81e114adb">NATURAL_LEGATO</a> = MONO_LEGATO | ON_RELEASE_TO_LATEST
+, <a class="el" href="#af6cc76daccd7eafe7d70e76061f99ed0ab31c8e3b44993a2ecad7768c57a951cf">NATURAL_AUTO_LEGATO</a> = MONO_AUTO_LEGATO | ON_RELEASE_TO_LATEST
 <br />
  }</td></tr>
 <tr class="memdesc:af6cc76daccd7eafe7d70e76061f99ed0"><td class="mdescLeft">&#160;</td><td class="mdescRight">Mono Playmode is somewhat ambiguous, meaning many things.  <a href="#af6cc76daccd7eafe7d70e76061f99ed0">More...</a><br /></td></tr>
@@ -369,10 +372,13 @@ template&lt;typename Cfg, typename Responder, typename MonoResponder&gt; </div>
 </td></tr>
 <tr><td class="fieldname"><a id="af6cc76daccd7eafe7d70e76061f99ed0a1ee9db4f3c06106d0119724a4afb3fe1" name="af6cc76daccd7eafe7d70e76061f99ed0a1ee9db4f3c06106d0119724a4afb3fe1"></a>ON_RELEASE_TO_LOWEST&#160;</td><td class="fielddoc"><p>release to lowest </p>
 </td></tr>
+<tr><td class="fieldname"><a id="af6cc76daccd7eafe7d70e76061f99ed0a71b83cb7f7a0bbfb62a3acdb1e5558e2" name="af6cc76daccd7eafe7d70e76061f99ed0a71b83cb7f7a0bbfb62a3acdb1e5558e2"></a>MONO_AUTO_LEGATO&#160;</td><td class="fielddoc"><p>Move the playing voice while a key or the sustain pedal holds it; otherwise trigger a new voice as MONO_RETRIGGER. </p>
+</td></tr>
 <tr><td class="fieldname"><a id="af6cc76daccd7eafe7d70e76061f99ed0a60342bd31214d0ede9aa88d547e74b1d" name="af6cc76daccd7eafe7d70e76061f99ed0a60342bd31214d0ede9aa88d547e74b1d"></a>NATURAL_MONO&#160;</td><td class="fielddoc"><p>What a 'mono' button would do. </p>
 </td></tr>
 <tr><td class="fieldname"><a id="af6cc76daccd7eafe7d70e76061f99ed0a130aff181a0ddeb2d2fd12f81e114adb" name="af6cc76daccd7eafe7d70e76061f99ed0a130aff181a0ddeb2d2fd12f81e114adb"></a>NATURAL_LEGATO&#160;</td><td class="fielddoc"><p>What a 'legato' button would do. </p>
 </td></tr>
+<tr><td class="fieldname"><a id="af6cc76daccd7eafe7d70e76061f99ed0ab31c8e3b44993a2ecad7768c57a951cf" name="af6cc76daccd7eafe7d70e76061f99ed0ab31c8e3b44993a2ecad7768c57a951cf"></a>NATURAL_AUTO_LEGATO&#160;</td><td class="fielddoc"></td></tr>
 </table>
 
 </div>
@@ -574,7 +580,7 @@ template&lt;typename Cfg, typename Responder, typename MonoResponder&gt; </div>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">References <a class="el" href="#aaf1bf6fd2f240da8744305adb72d3be4">heldMIDIKeyByChannel</a>, <a class="el" href="#adef5d969ee0c8fd79b4d073310cdfb6cafb569f09e96f08cea687595495260e52">MIDI1_MPE</a>, <a class="el" href="#af6cc76daccd7eafe7d70e76061f99ed0afb9e58b03fe52c744df80518f2645934">MONO_LEGATO</a>, <a class="el" href="#a188092ed559d356ade9a517d60ec3f34ab1cfde9170ea5d634846591999893099">MONO_NOTES</a>, <a class="el" href="#acef42213bbebd88480837b7691966343">mpeGlobalChannel</a>, <a class="el" href="#a312406d21ab9d7da68275740dfcdf69e">processNoteOffEvent()</a>, <a class="el" href="#a0f95855e1cc27deb8cd9aa6893c3b6c3">responder</a>, <a class="el" href="voicemanager_8h.html#adeb5941ee2c9404b1ded45dbbe85b7ff">SST_VOICEMANAGER_NONBLOCKING</a>, and <a class="el" href="voicemanager__impl_8h.html#a71f8cd5477d398a11cd11f99d9779362">VML</a>.</p>
+<p class="reference">References <a class="el" href="#aaf1bf6fd2f240da8744305adb72d3be4">heldMIDIKeyByChannel</a>, <a class="el" href="#adef5d969ee0c8fd79b4d073310cdfb6cafb569f09e96f08cea687595495260e52">MIDI1_MPE</a>, <a class="el" href="#a188092ed559d356ade9a517d60ec3f34ab1cfde9170ea5d634846591999893099">MONO_NOTES</a>, <a class="el" href="#acef42213bbebd88480837b7691966343">mpeGlobalChannel</a>, <a class="el" href="#a312406d21ab9d7da68275740dfcdf69e">processNoteOffEvent()</a>, <a class="el" href="#a0f95855e1cc27deb8cd9aa6893c3b6c3">responder</a>, <a class="el" href="voicemanager_8h.html#adeb5941ee2c9404b1ded45dbbe85b7ff">SST_VOICEMANAGER_NONBLOCKING</a>, and <a class="el" href="voicemanager__impl_8h.html#a71f8cd5477d398a11cd11f99d9779362">VML</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="#a312406d21ab9d7da68275740dfcdf69e">processNoteOffEvent()</a>.</p>
 
