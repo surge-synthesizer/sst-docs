@@ -100,6 +100,7 @@ $(function() {
 <a href="#pub-types">Public Types</a> &#124;
 <a href="#pub-methods">Public Member Functions</a> &#124;
 <a href="#pub-attribs">Public Attributes</a> &#124;
+<a href="#pub-static-attribs">Static Public Attributes</a> &#124;
 <a href="structscxt_1_1engine_1_1Part-members.html">List of all members</a>  </div>
   <div class="headertitle"><div class="title">Part Struct Reference</div></div>
 </div><!--header-->
@@ -160,6 +161,9 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:a4c5a9da87bb5957097aeb3d250ec1028" id="r_a4c5a9da87bb5957097aeb3d250ec1028"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a4c5a9da87bb5957097aeb3d250ec1028">removeActiveGroup</a> ()</td></tr>
 <tr class="memitem:af354268be1e5212c66cb2ec141441ab1" id="r_af354268be1e5212c66cb2ec141441ab1"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af354268be1e5212c66cb2ec141441ab1">moveGroupToAfter</a> (size_t whichGroup, size_t toAfter)</td></tr>
 <tr class="memitem:a4c800f58402971eb6db06b0d396a1fdc" id="r_a4c800f58402971eb6db06b0d396a1fdc"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a4c800f58402971eb6db06b0d396a1fdc">swapGroups</a> (size_t groupA, size_t groupB)</td></tr>
+<tr class="memitem:a9a876d10757dddfb1838e531532b5506" id="r_a9a876d10757dddfb1838e531532b5506"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a9a876d10757dddfb1838e531532b5506">hasInitialMidiCCValues</a> () const</td></tr>
+<tr class="memitem:aa55c7b4bc1d4959a2fd170e2e57c66af" id="r_aa55c7b4bc1d4959a2fd170e2e57c66af"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aa55c7b4bc1d4959a2fd170e2e57c66af">clearInitialMidiCCValues</a> ()</td></tr>
+<tr class="memitem:a787059ae84ac5a6554e3bbc5a370ce0c" id="r_a787059ae84ac5a6554e3bbc5a370ce0c"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a787059ae84ac5a6554e3bbc5a370ce0c">applyInitialMidiCCValues</a> ()</td></tr>
 <tr class="memitem:a0ff935d0f3c3944592bf3f9e273c8a55" id="r_a0ff935d0f3c3944592bf3f9e273c8a55"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a0ff935d0f3c3944592bf3f9e273c8a55">onSampleRateChanged</a> () override</td></tr>
 <tr class="memitem:a0a0b4c9ad259f7b3417e429a9fbb19b5" id="r_a0a0b4c9ad259f7b3417e429a9fbb19b5"><td class="memItemLeft" align="right" valign="top">const <a class="el" href="#a0e5ad9d6b8d5a152b324548f58d28b4f">groupContainer_t</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a0a0b4c9ad259f7b3417e429a9fbb19b5">getGroups</a> () const</td></tr>
 <tr class="memitem:a105de53c0d93a5bd524572e6e32033c0" id="r_a105de53c0d93a5bd524572e6e32033c0"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a105de53c0d93a5bd524572e6e32033c0">clearGroups</a> ()</td></tr>
@@ -209,6 +213,7 @@ Public Attributes</h2></td></tr>
 <tr class="memitem:aba388c25285d89b28598630193c62199" id="r_aba388c25285d89b28598630193c62199"><td class="memItemLeft" align="right" valign="top">size_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aba388c25285d89b28598630193c62199">silenceTime</a> {0}</td></tr>
 <tr class="memitem:a9e51726c38f9d10ef362873408da8b7f" id="r_a9e51726c38f9d10ef362873408da8b7f"><td class="memItemLeft" align="right" valign="top">size_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a9e51726c38f9d10ef362873408da8b7f">silenceMax</a> {0}</td></tr>
 <tr class="memitem:a7224373a760c867fe4d15fb431e5b55c" id="r_a7224373a760c867fe4d15fb431e5b55c"><td class="memItemLeft" align="right" valign="top">std::array&lt; float, 128 &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a7224373a760c867fe4d15fb431e5b55c">midiCCValues</a> {}</td></tr>
+<tr class="memitem:a91d17976944124a15378b27883bd723b" id="r_a91d17976944124a15378b27883bd723b"><td class="memItemLeft" align="right" valign="top">std::array&lt; float, 128 &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a91d17976944124a15378b27883bd723b">initialMidiCCValues</a> {}</td></tr>
 <tr class="memitem:a078372d58c2366781ea4d5574358dff9" id="r_a078372d58c2366781ea4d5574358dff9"><td class="memItemLeft" align="right" valign="top">float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a078372d58c2366781ea4d5574358dff9">channelAT</a> {0.f}</td></tr>
 <tr class="memitem:af0b143144b9c99c08e36bd164c8a358a" id="r_af0b143144b9c99c08e36bd164c8a358a"><td class="memItemLeft" align="right" valign="top">float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af0b143144b9c99c08e36bd164c8a358a">pitchBendValue</a> {0.f}</td></tr>
 <tr class="memitem:ac09da78d75ed3a050773a2910b2ec7c2" id="r_ac09da78d75ed3a050773a2910b2ec7c2"><td class="memItemLeft" align="right" valign="top">int16_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac09da78d75ed3a050773a2910b2ec7c2">pitchBend14Bit</a> {0}</td></tr>
@@ -227,6 +232,10 @@ Public Attributes</h2></td></tr>
 <tr class="memitem:aecd543acbff4461ac91af0ab900a716f inherit pub_attribs_structscxt_1_1SampleRateSupport" id="r_aecd543acbff4461ac91af0ab900a716f"><td class="memItemLeft" align="right" valign="top">double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structscxt_1_1SampleRateSupport.html#aecd543acbff4461ac91af0ab900a716f">sampleRateInv</a> {1}</td></tr>
 <tr class="memitem:a56c05744d5ef6b301c0f586d6e818101 inherit pub_attribs_structscxt_1_1SampleRateSupport" id="r_a56c05744d5ef6b301c0f586d6e818101"><td class="memItemLeft" align="right" valign="top">double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structscxt_1_1SampleRateSupport.html#a56c05744d5ef6b301c0f586d6e818101">samplerate</a></td></tr>
 <tr class="memitem:a8c16432d74d313179ad0247b42fbd570 inherit pub_attribs_structscxt_1_1SampleRateSupport" id="r_a8c16432d74d313179ad0247b42fbd570"><td class="memItemLeft" align="right" valign="top">double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structscxt_1_1SampleRateSupport.html#a8c16432d74d313179ad0247b42fbd570">samplerate_inv</a></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pub-static-attribs" class="groupheader"><a id="pub-static-attribs" name="pub-static-attribs"></a>
+Static Public Attributes</h2></td></tr>
+<tr class="memitem:a57ea4d5bca094050db8f9578228ef9ba" id="r_a57ea4d5bca094050db8f9578228ef9ba"><td class="memItemLeft" align="right" valign="top">static constexpr float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a57ea4d5bca094050db8f9578228ef9ba">unsetInitialMidiCC</a> {-1.f}</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-inherited" class="groupheader"><a id="inherited" name="inherited"></a>
 Additional Inherited Members</h2></td></tr>
@@ -311,7 +320,7 @@ Additional Inherited Members</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">References <a class="el" href="#aae24f07a180012eec58f3d0f1197f324">configuration</a>, <a class="el" href="structscxt_1_1engine_1_1Part_1_1PartNames.html#a92bce73d6c5c8957a6f2c13c16166f56">Part::PartNames::defaultName</a>, <a class="el" href="structscxt_1_1engine_1_1Macro.html#a9be08912e7ba3234feb8615d9ab10371">Macro::defaultNameFor()</a>, <a class="el" href="#a5ff3125549f3da63858133feb3283148">groupChannelMask</a>, <a class="el" href="#aec5ed06473942871c705cd5a7685b1d4">id</a>, <a class="el" href="#a2849d97f9e68d6209109c3ef4f89fad3">macros</a>, <a class="el" href="#aaf9b45f5fc192c7ea9cba28e246050ee">names</a>, and <a class="el" href="#a77dda0242e80122644b17493adfccdb3">partNumber</a>.</p>
+<p class="reference">References <a class="el" href="#aa55c7b4bc1d4959a2fd170e2e57c66af">clearInitialMidiCCValues()</a>, <a class="el" href="#aae24f07a180012eec58f3d0f1197f324">configuration</a>, <a class="el" href="structscxt_1_1engine_1_1Part_1_1PartNames.html#a92bce73d6c5c8957a6f2c13c16166f56">Part::PartNames::defaultName</a>, <a class="el" href="structscxt_1_1engine_1_1Macro.html#a9be08912e7ba3234feb8615d9ab10371">Macro::defaultNameFor()</a>, <a class="el" href="#a5ff3125549f3da63858133feb3283148">groupChannelMask</a>, <a class="el" href="#aec5ed06473942871c705cd5a7685b1d4">id</a>, <a class="el" href="#a2849d97f9e68d6209109c3ef4f89fad3">macros</a>, <a class="el" href="#aaf9b45f5fc192c7ea9cba28e246050ee">names</a>, and <a class="el" href="#a77dda0242e80122644b17493adfccdb3">partNumber</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="structscxt_1_1engine_1_1Part_1_1MacroUILagHandler.html#ae12a7c75ee2ebc2168ac568f7e7fe706">Part::MacroUILagHandler::MacroUILagHandler()</a>.</p>
 
@@ -713,6 +722,65 @@ Additional Inherited Members</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
+
+</div>
+</div>
+<a id="a9a876d10757dddfb1838e531532b5506" name="a9a876d10757dddfb1838e531532b5506"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9a876d10757dddfb1838e531532b5506">&#9670;&#160;</a></span>hasInitialMidiCCValues()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool hasInitialMidiCCValues </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="reference">References <a class="el" href="#a91d17976944124a15378b27883bd723b">initialMidiCCValues</a>.</p>
+
+</div>
+</div>
+<a id="aa55c7b4bc1d4959a2fd170e2e57c66af" name="aa55c7b4bc1d4959a2fd170e2e57c66af"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa55c7b4bc1d4959a2fd170e2e57c66af">&#9670;&#160;</a></span>clearInitialMidiCCValues()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void clearInitialMidiCCValues </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="reference">References <a class="el" href="#a91d17976944124a15378b27883bd723b">initialMidiCCValues</a>, and <a class="el" href="#a57ea4d5bca094050db8f9578228ef9ba">unsetInitialMidiCC</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="#a5a8c3231162e5e5c29808b7abe5b1f52">Part()</a>.</p>
+
+</div>
+</div>
+<a id="a787059ae84ac5a6554e3bbc5a370ce0c" name="a787059ae84ac5a6554e3bbc5a370ce0c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a787059ae84ac5a6554e3bbc5a370ce0c">&#9670;&#160;</a></span>applyInitialMidiCCValues()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void applyInitialMidiCCValues </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="reference">References <a class="el" href="#a91d17976944124a15378b27883bd723b">initialMidiCCValues</a>, and <a class="el" href="#a7224373a760c867fe4d15fb431e5b55c">midiCCValues</a>.</p>
 
 </div>
 </div>
@@ -1404,7 +1472,47 @@ Additional Inherited Members</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="structscxt_1_1modulation_1_1GroupMatrixEndpoints_1_1Sources.html#aa1836675edeb334df67a27b566ec8870">GroupMatrixEndpoints::Sources::bind()</a>, <a class="el" href="structscxt_1_1voice_1_1modulation_1_1MatrixEndpoints_1_1Sources.html#af2fb38e19cbda6dbc3a13877ec8cddaf">MatrixEndpoints::Sources::bind()</a>, <a class="el" href="structscxt_1_1engine_1_1GTMIDI1CC.html#adfe82d8b0683d6b1b44067710e5440ca">GTMIDI1CC::conditionHolds()</a>, and <a class="el" href="namespacescxt_1_1sfz__support.html#adcf1e4458297eecd1fc1877f2317d182">scxt::sfz_support::importSFZ()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="#a787059ae84ac5a6554e3bbc5a370ce0c">applyInitialMidiCCValues()</a>, <a class="el" href="structscxt_1_1modulation_1_1GroupMatrixEndpoints_1_1Sources.html#aa1836675edeb334df67a27b566ec8870">GroupMatrixEndpoints::Sources::bind()</a>, <a class="el" href="structscxt_1_1voice_1_1modulation_1_1MatrixEndpoints_1_1Sources.html#af2fb38e19cbda6dbc3a13877ec8cddaf">MatrixEndpoints::Sources::bind()</a>, and <a class="el" href="structscxt_1_1engine_1_1GTMIDI1CC.html#adfe82d8b0683d6b1b44067710e5440ca">GTMIDI1CC::conditionHolds()</a>.</p>
+
+</div>
+</div>
+<a id="a57ea4d5bca094050db8f9578228ef9ba" name="a57ea4d5bca094050db8f9578228ef9ba"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a57ea4d5bca094050db8f9578228ef9ba">&#9670;&#160;</a></span>unsetInitialMidiCC</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">float unsetInitialMidiCC {-1.f}</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span><span class="mlabel constexpr">constexpr</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="reference">Referenced by <a class="el" href="#aa55c7b4bc1d4959a2fd170e2e57c66af">clearInitialMidiCCValues()</a>.</p>
+
+</div>
+</div>
+<a id="a91d17976944124a15378b27883bd723b" name="a91d17976944124a15378b27883bd723b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a91d17976944124a15378b27883bd723b">&#9670;&#160;</a></span>initialMidiCCValues</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::array&lt;float, 128&gt; initialMidiCCValues {}</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="reference">Referenced by <a class="el" href="#a787059ae84ac5a6554e3bbc5a370ce0c">applyInitialMidiCCValues()</a>, <a class="el" href="#aa55c7b4bc1d4959a2fd170e2e57c66af">clearInitialMidiCCValues()</a>, <a class="el" href="#a9a876d10757dddfb1838e531532b5506">hasInitialMidiCCValues()</a>, and <a class="el" href="namespacescxt_1_1sfz__support.html#adcf1e4458297eecd1fc1877f2317d182">scxt::sfz_support::importSFZ()</a>.</p>
 
 </div>
 </div>
