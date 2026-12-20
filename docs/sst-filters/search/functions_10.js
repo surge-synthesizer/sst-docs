@@ -71,13 +71,14 @@ var searchData=
   ['stringmatcherbase_68',['StringMatcherBase',['../structCatch_1_1Matchers_1_1StdString_1_1StringMatcherBase.html#a789c29743dbcfed5cf30b932af30e389',1,'Catch::Matchers::StdString::StringMatcherBase']]],
   ['stringref_69',['StringRef',['../classCatch_1_1StringRef.html#a048d5583347b59c903171ca89429641d',1,'Catch::StringRef::StringRef() noexcept=default'],['../classCatch_1_1StringRef.html#af55f08bb6413229f4086ab2dc131205c',1,'Catch::StringRef::StringRef(char const *rawChars) noexcept'],['../classCatch_1_1StringRef.html#a5fb28627ada0c388aaa379ed3441eada',1,'Catch::StringRef::StringRef(char const *rawChars, size_type size) noexcept'],['../classCatch_1_1StringRef.html#a7e51976119d9c376ff148252d7daf92f',1,'Catch::StringRef::StringRef(std::string const &amp;stdString) noexcept']]],
   ['substr_70',['substr',['../classCatch_1_1StringRef.html#a63e4620b330bb5f287311afddb0606ca',1,'Catch::StringRef']]],
-  ['supportschoice_71',['supportsChoice',['../namespacesst_1_1filtersplusplus.html#aaaadc3d6079a5e2ddbd6eae245064693',1,'sst::filtersplusplus']]],
-  ['suspend_72',['suspend',['../structsst_1_1filters_1_1Biquad_1_1BiquadFilter.html#a3605b58fb45d69d498721bc2f2a14b1c',1,'sst::filters::Biquad::BiquadFilter']]],
-  ['svfbp12aquad_73',['SVFBP12Aquad',['../namespacesst_1_1filters.html#a55df6414c59f9aa367c949f6e499b18a',1,'sst::filters']]],
-  ['svfbp24aquad_74',['SVFBP24Aquad',['../namespacesst_1_1filters.html#a3abecf3cb33b6143652e4c7722da69a7',1,'sst::filters']]],
-  ['svfhp12aquad_75',['SVFHP12Aquad',['../namespacesst_1_1filters.html#afec88b978642f916bde31181c0fc4d98',1,'sst::filters']]],
-  ['svfhp24aquad_76',['SVFHP24Aquad',['../namespacesst_1_1filters.html#ae185561b3978160f1eca67f2c376f756',1,'sst::filters']]],
-  ['svflp12aquad_77',['SVFLP12Aquad',['../namespacesst_1_1filters.html#ab52c4ef6660d0a5e7beb7ed830494cf6',1,'sst::filters']]],
-  ['svflp24aquad_78',['SVFLP24Aquad',['../namespacesst_1_1filters.html#a5862adc0664e086b17a5ff116b163f2d',1,'sst::filters']]],
-  ['symmetric_5fblackman_79',['symmetric_blackman',['../structsst_1_1filters_1_1utilities_1_1SincTable.html#afd19688f48481f9dc26e5d9f84cdba07',1,'sst::filters::utilities::SincTable']]]
+  ['subtypelabel_71',['subtypeLabel',['../namespacesst_1_1filters.html#a8a6f70f0878c9c8e5f7dee7073dfa19a',1,'sst::filters']]],
+  ['supportschoice_72',['supportsChoice',['../namespacesst_1_1filtersplusplus.html#aaaadc3d6079a5e2ddbd6eae245064693',1,'sst::filtersplusplus']]],
+  ['suspend_73',['suspend',['../structsst_1_1filters_1_1Biquad_1_1BiquadFilter.html#a3605b58fb45d69d498721bc2f2a14b1c',1,'sst::filters::Biquad::BiquadFilter']]],
+  ['svfbp12aquad_74',['SVFBP12Aquad',['../namespacesst_1_1filters.html#a55df6414c59f9aa367c949f6e499b18a',1,'sst::filters']]],
+  ['svfbp24aquad_75',['SVFBP24Aquad',['../namespacesst_1_1filters.html#a3abecf3cb33b6143652e4c7722da69a7',1,'sst::filters']]],
+  ['svfhp12aquad_76',['SVFHP12Aquad',['../namespacesst_1_1filters.html#afec88b978642f916bde31181c0fc4d98',1,'sst::filters']]],
+  ['svfhp24aquad_77',['SVFHP24Aquad',['../namespacesst_1_1filters.html#ae185561b3978160f1eca67f2c376f756',1,'sst::filters']]],
+  ['svflp12aquad_78',['SVFLP12Aquad',['../namespacesst_1_1filters.html#ab52c4ef6660d0a5e7beb7ed830494cf6',1,'sst::filters']]],
+  ['svflp24aquad_79',['SVFLP24Aquad',['../namespacesst_1_1filters.html#a5862adc0664e086b17a5ff116b163f2d',1,'sst::filters']]],
+  ['symmetric_5fblackman_80',['symmetric_blackman',['../structsst_1_1filters_1_1utilities_1_1SincTable.html#afd19688f48481f9dc26e5d9f84cdba07',1,'sst::filters::utilities::SincTable']]]
 ];
