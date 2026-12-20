@@ -215,6 +215,7 @@ Public Attributes</h2></td></tr>
 <tr class="memitem:ae2c1949c8008dfc8294744ba26fe0585" id="r_ae2c1949c8008dfc8294744ba26fe0585"><td class="memItemLeft" align="right" valign="top">int16_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae2c1949c8008dfc8294744ba26fe0585">lastProgramChange</a> {0}</td></tr>
 <tr class="memitem:afe3442445906bb95cdcaaf90d2657f6b" id="r_afe3442445906bb95cdcaaf90d2657f6b"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#afe3442445906bb95cdcaaf90d2657f6b">zoneSoloActive</a> {false}</td></tr>
 <tr class="memitem:a6dc37ce93e9f498797ec8b2248c84421" id="r_a6dc37ce93e9f498797ec8b2248c84421"><td class="memItemLeft" align="right" valign="top"><a class="el" href="structscxt_1_1engine_1_1Part_1_1MacroUILagHandler.html">scxt::engine::Part::MacroUILagHandler</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a6dc37ce93e9f498797ec8b2248c84421">this</a></td></tr>
+<tr class="memitem:a5a679b2ff8fae6380610ea82db7f7b60" id="r_a5a679b2ff8fae6380610ea82db7f7b60"><td class="memItemLeft" align="right" valign="top">sst::basic_blocks::dsp::UIComponentLagHandler&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a5a679b2ff8fae6380610ea82db7f7b60">fxUILag</a></td></tr>
 <tr class="memitem:a9058676fd6eb2e16e68041a7fdafa252" id="r_a9058676fd6eb2e16e68041a7fdafa252"><td class="memItemLeft" align="right" valign="top">sst::basic_blocks::dsp::LagCollection&lt; <a class="el" href="#a42bf42be2767479212a64b1a8a24e638ae688b77ee08a22318c206078e890da38">numLags</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a9058676fd6eb2e16e68041a7fdafa252">externalSignalLag</a></td></tr>
 <tr class="memitem:a2849d97f9e68d6209109c3ef4f89fad3" id="r_a2849d97f9e68d6209109c3ef4f89fad3"><td class="memItemLeft" align="right" valign="top">std::array&lt; <a class="el" href="structscxt_1_1engine_1_1Macro.html">Macro</a>, macrosPerPart &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a2849d97f9e68d6209109c3ef4f89fad3">macros</a></td></tr>
 <tr class="memitem:a8813e7012b337c6dedc431d536296089" id="r_a8813e7012b337c6dedc431d536296089"><td class="memItemLeft" align="right" valign="top">std::array&lt; <a class="el" href="structscxt_1_1engine_1_1BusEffectStorage.html">BusEffectStorage</a>, maxEffectsPerPart &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a8813e7012b337c6dedc431d536296089">partEffectStorage</a> {}</td></tr>
@@ -456,7 +457,7 @@ Additional Inherited Members</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">References <a class="el" href="#aae24f07a180012eec58f3d0f1197f324">configuration</a>, <a class="el" href="namespacescxt_1_1engine.html#abda9c7d4255cb9369a2cc3208fb3dec8ade3fca173319984de13b632fef6dca85">scxt::engine::DEFAULT_BUS</a>, <a class="el" href="#a9058676fd6eb2e16e68041a7fdafa252">externalSignalLag</a>, <a class="el" href="structscxt_1_1engine_1_1Engine.html#a940e98e3eaf72895735e033c95f4e440">Engine::getPatch()</a>, <a class="el" href="#aa1f512ab0fcc05612f8e3d6a4664ce9a">isActive()</a>, <a class="el" href="namespacescxt_1_1engine.html#abda9c7d4255cb9369a2cc3208fb3dec8afebebca2c506ca98f20beddd238db623">scxt::engine::PART_0</a>, <a class="el" href="#aad4257acada47dcc2aed101033744459">partEffects</a>, <a class="el" href="#a8813e7012b337c6dedc431d536296089">partEffectStorage</a>, <a class="el" href="#a77dda0242e80122644b17493adfccdb3">partNumber</a>, <a class="el" href="#a5e73a0fb9af7d95c8b53657171bfb04f">reconfigureGroupSolo()</a>, <a class="el" href="#a9e51726c38f9d10ef362873408da8b7f">silenceMax</a>, <a class="el" href="#aba388c25285d89b28598630193c62199">silenceTime</a>, and <a class="el" href="#ad6a504f646fd94396dfc509abd577fd0">soundingGroups</a>.</p>
+<p class="reference">References <a class="el" href="#aae24f07a180012eec58f3d0f1197f324">configuration</a>, <a class="el" href="namespacescxt_1_1engine.html#abda9c7d4255cb9369a2cc3208fb3dec8ade3fca173319984de13b632fef6dca85">scxt::engine::DEFAULT_BUS</a>, <a class="el" href="#a9058676fd6eb2e16e68041a7fdafa252">externalSignalLag</a>, <a class="el" href="#a5a679b2ff8fae6380610ea82db7f7b60">fxUILag</a>, <a class="el" href="structscxt_1_1engine_1_1Engine.html#a940e98e3eaf72895735e033c95f4e440">Engine::getPatch()</a>, <a class="el" href="#aa1f512ab0fcc05612f8e3d6a4664ce9a">isActive()</a>, <a class="el" href="namespacescxt_1_1engine.html#abda9c7d4255cb9369a2cc3208fb3dec8afebebca2c506ca98f20beddd238db623">scxt::engine::PART_0</a>, <a class="el" href="#aad4257acada47dcc2aed101033744459">partEffects</a>, <a class="el" href="#a8813e7012b337c6dedc431d536296089">partEffectStorage</a>, <a class="el" href="#a77dda0242e80122644b17493adfccdb3">partNumber</a>, <a class="el" href="#a5e73a0fb9af7d95c8b53657171bfb04f">reconfigureGroupSolo()</a>, <a class="el" href="#a9e51726c38f9d10ef362873408da8b7f">silenceMax</a>, <a class="el" href="#aba388c25285d89b28598630193c62199">silenceTime</a>, and <a class="el" href="#ad6a504f646fd94396dfc509abd577fd0">soundingGroups</a>.</p>
 
 </div>
 </div>
@@ -740,7 +741,7 @@ Additional Inherited Members</h2></td></tr>
 
 <p>Reimplemented from <a class="el" href="structscxt_1_1SampleRateSupport.html#a3650775b58cd69830a71bec674222a40">SampleRateSupport</a>.</p>
 
-<p class="reference">References <a class="el" href="#a9058676fd6eb2e16e68041a7fdafa252">externalSignalLag</a>, <a class="el" href="#aad4257acada47dcc2aed101033744459">partEffects</a>, and <a class="el" href="structscxt_1_1SampleRateSupport.html#a56c05744d5ef6b301c0f586d6e818101">SampleRateSupport::samplerate</a>.</p>
+<p class="reference">References <a class="el" href="#a9058676fd6eb2e16e68041a7fdafa252">externalSignalLag</a>, <a class="el" href="#a5a679b2ff8fae6380610ea82db7f7b60">fxUILag</a>, <a class="el" href="#aad4257acada47dcc2aed101033744459">partEffects</a>, and <a class="el" href="structscxt_1_1SampleRateSupport.html#a56c05744d5ef6b301c0f586d6e818101">SampleRateSupport::samplerate</a>.</p>
 
 </div>
 </div>
@@ -982,7 +983,7 @@ Additional Inherited Members</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">References <a class="el" href="namespacescxt_1_1engine.html#ae02bc1a79069839d30c329fedf98a667">scxt::engine::createEffect()</a>, <a class="el" href="#aad4257acada47dcc2aed101033744459">partEffects</a>, and <a class="el" href="#a8813e7012b337c6dedc431d536296089">partEffectStorage</a>.</p>
+<p class="reference">References <a class="el" href="namespacescxt_1_1engine.html#ae02bc1a79069839d30c329fedf98a667">scxt::engine::createEffect()</a>, <a class="el" href="#a5a679b2ff8fae6380610ea82db7f7b60">fxUILag</a>, <a class="el" href="#aad4257acada47dcc2aed101033744459">partEffects</a>, and <a class="el" href="#a8813e7012b337c6dedc431d536296089">partEffectStorage</a>.</p>
 
 </div>
 </div>
@@ -1001,7 +1002,7 @@ Additional Inherited Members</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">References <a class="el" href="namespacescxt_1_1engine.html#ae02bc1a79069839d30c329fedf98a667">scxt::engine::createEffect()</a>, <a class="el" href="#afea763dfc2e9ae748fb2ca7eca806b76">groupTriggerInstrumentState</a>, <a class="el" href="#ae212a7628c93bc10d3592a106031f7cc">guaranteeKeyswitchLatchCoherence()</a>, <a class="el" href="#aad4257acada47dcc2aed101033744459">partEffects</a>, <a class="el" href="#a8813e7012b337c6dedc431d536296089">partEffectStorage</a>, <a class="el" href="#a4f64fc5e69de6612986b9b3ab145e027">rebuildGroupChannelMask()</a>, and <a class="el" href="#ab67e5f6098b672b851c2a159a2bf14d3">sendBusEffectInfoToClient()</a>.</p>
+<p class="reference">References <a class="el" href="namespacescxt_1_1engine.html#ae02bc1a79069839d30c329fedf98a667">scxt::engine::createEffect()</a>, <a class="el" href="#a5a679b2ff8fae6380610ea82db7f7b60">fxUILag</a>, <a class="el" href="#afea763dfc2e9ae748fb2ca7eca806b76">groupTriggerInstrumentState</a>, <a class="el" href="#ae212a7628c93bc10d3592a106031f7cc">guaranteeKeyswitchLatchCoherence()</a>, <a class="el" href="#aad4257acada47dcc2aed101033744459">partEffects</a>, <a class="el" href="#a8813e7012b337c6dedc431d536296089">partEffectStorage</a>, <a class="el" href="#a4f64fc5e69de6612986b9b3ab145e027">rebuildGroupChannelMask()</a>, and <a class="el" href="#ab67e5f6098b672b851c2a159a2bf14d3">sendBusEffectInfoToClient()</a>.</p>
 
 </div>
 </div>
@@ -1496,6 +1497,22 @@ Additional Inherited Members</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
+
+</div>
+</div>
+<a id="a5a679b2ff8fae6380610ea82db7f7b60" name="a5a679b2ff8fae6380610ea82db7f7b60"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5a679b2ff8fae6380610ea82db7f7b60">&#9670;&#160;</a></span>fxUILag</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">sst::basic_blocks::dsp::UIComponentLagHandler fxUILag</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="reference">Referenced by <a class="el" href="#a0ff935d0f3c3944592bf3f9e273c8a55">onSampleRateChanged()</a>, <a class="el" href="#ab2fb9b3c06e2581c9bd45bac569964de">process()</a>, <a class="el" href="#a811f54e8a3235096db56f12a52aa33eb">setBusEffectType()</a>, and <a class="el" href="#ad68fc4333b9868ca9d97d472f58dc6e8">setupOnUnstream()</a>.</p>
 
 </div>
 </div>

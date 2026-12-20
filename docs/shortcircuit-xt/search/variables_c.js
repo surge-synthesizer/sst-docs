@@ -160,7 +160,7 @@ var searchData=
   ['mstorage_157',['mStorage',['../structscxt_1_1ui_1_1app_1_1edit__screen_1_1fxAdapter_1_1BaseClass.html#a6bbd012e7ec98f36faa79fa02b5cad99',1,'scxt::ui::app::edit_screen::fxAdapter::BaseClass']]],
   ['mtssourceavailable_158',['mtsSourceAvailable',['../structscxt_1_1engine_1_1Engine_1_1SharedUIMemoryState.html#ae5718ec8733aea08a819135b2ded97ad',1,'scxt::engine::Engine::SharedUIMemoryState']]],
   ['mtsupdatemode_159',['mtsUpdateMode',['../structscxt_1_1ui_1_1app_1_1SCXTEditor.html#a2282cdeb02ec9746961acb4ebf8461e3',1,'scxt::ui::app::SCXTEditor']]],
-  ['muilag_160',['mUILag',['../structscxt_1_1engine_1_1Group.html#af6224631cfd74675f1c9aa7107c7443a',1,'scxt::engine::Group::mUILag'],['../structscxt_1_1engine_1_1Zone.html#af6224631cfd74675f1c9aa7107c7443a',1,'scxt::engine::Zone::mUILag']]],
+  ['muilag_160',['mUILag',['../structscxt_1_1engine_1_1Bus.html#af6224631cfd74675f1c9aa7107c7443a',1,'scxt::engine::Bus::mUILag'],['../structscxt_1_1engine_1_1Group.html#af6224631cfd74675f1c9aa7107c7443a',1,'scxt::engine::Group::mUILag'],['../structscxt_1_1engine_1_1Zone.html#af6224631cfd74675f1c9aa7107c7443a',1,'scxt::engine::Zone::mUILag']]],
   ['multi_161',['MULTI',['../structscxt_1_1ui_1_1app_1_1SCXTEditor.html#abc51ba45d30d15eafe020c6b1118d470',1,'scxt::ui::app::SCXTEditor']]],
   ['multi_162',['multi',['../structscxt_1_1selection_1_1SelectionManager_1_1PatchFiles.html#a956b8f91e5102e8228cbb88eecd6d221',1,'scxt::selection::SelectionManager::PatchFiles']]],
   ['multiaddress_163',['multiAddress',['../structscxt_1_1SampleID.html#a54e9f35ec6bedc7126456412d741ca7e',1,'scxt::SampleID']]],

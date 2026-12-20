@@ -105,5 +105,6 @@ var searchData=
   ['fxpresetdirectory_102',['fxPresetDirectory',['../structscxt_1_1browser_1_1Browser.html#a7d33ac2448d1fad12c52295b4d146cae',1,'scxt::browser::Browser']]],
   ['fxslot_103',['fxSlot',['../structscxt_1_1ui_1_1app_1_1shared_1_1FXSlotBearing.html#a9bd6df87121c0c72a7557e942bb9ed14',1,'scxt::ui::app::shared::FXSlotBearing']]],
   ['fxtoggle_104',['fxToggle',['../structscxt_1_1ui_1_1app_1_1mixer__screen_1_1ChannelStrip.html#a46598f7cbbcc68951510fd7bae8aa18c',1,'scxt::ui::app::mixer_screen::ChannelStrip']]],
-  ['fxtoggleatt_105',['fxToggleAtt',['../structscxt_1_1ui_1_1app_1_1mixer__screen_1_1ChannelStrip.html#a98f54f61c4ad57fa65a1a0bedee1afa1',1,'scxt::ui::app::mixer_screen::ChannelStrip']]]
+  ['fxtoggleatt_105',['fxToggleAtt',['../structscxt_1_1ui_1_1app_1_1mixer__screen_1_1ChannelStrip.html#a98f54f61c4ad57fa65a1a0bedee1afa1',1,'scxt::ui::app::mixer_screen::ChannelStrip']]],
+  ['fxuilag_106',['fxUILag',['../structscxt_1_1engine_1_1Part.html#a5a679b2ff8fae6380610ea82db7f7b60',1,'scxt::engine::Part']]]
 ];

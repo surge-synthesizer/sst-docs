@@ -243,5 +243,6 @@ var searchData=
   ['fxslotbearing_2eh_240',['FXSlotBearing.h',['../FXSlotBearing_8h.html',1,'']]],
   ['fxslotdragaction_241',['FXSlotDragAction',['../namespacescxt_1_1messaging_1_1client.html#a3d8bf079b2b711a25e41a648ad9dd0ab',1,'scxt::messaging::client']]],
   ['fxtoggle_242',['fxToggle',['../structscxt_1_1ui_1_1app_1_1mixer__screen_1_1ChannelStrip.html#a46598f7cbbcc68951510fd7bae8aa18c',1,'scxt::ui::app::mixer_screen::ChannelStrip']]],
-  ['fxtoggleatt_243',['fxToggleAtt',['../structscxt_1_1ui_1_1app_1_1mixer__screen_1_1ChannelStrip.html#a98f54f61c4ad57fa65a1a0bedee1afa1',1,'scxt::ui::app::mixer_screen::ChannelStrip']]]
+  ['fxtoggleatt_243',['fxToggleAtt',['../structscxt_1_1ui_1_1app_1_1mixer__screen_1_1ChannelStrip.html#a98f54f61c4ad57fa65a1a0bedee1afa1',1,'scxt::ui::app::mixer_screen::ChannelStrip']]],
+  ['fxuilag_244',['fxUILag',['../structscxt_1_1engine_1_1Part.html#a5a679b2ff8fae6380610ea82db7f7b60',1,'scxt::engine::Part']]]
 ];

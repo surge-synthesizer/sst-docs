@@ -176,6 +176,7 @@ Public Attributes</h2></td></tr>
 <tr class="memitem:acce26c0d49dd7ed29d3bbc965e456267" id="r_acce26c0d49dd7ed29d3bbc965e456267"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#acce26c0d49dd7ed29d3bbc965e456267">mutedDueToSoloAway</a> {false}</td></tr>
 <tr class="memitem:a459d7e8c3f2d191a2ba7f1b4b079889c" id="r_a459d7e8c3f2d191a2ba7f1b4b079889c"><td class="memItemLeft" align="right" valign="top">std::array&lt; <a class="el" href="structscxt_1_1engine_1_1BusEffectStorage.html">BusEffectStorage</a>, <a class="el" href="#a8d61b010c37832e89b3bb0d5b627468b">maxEffectsPerBus</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a459d7e8c3f2d191a2ba7f1b4b079889c">busEffectStorage</a></td></tr>
 <tr class="memitem:a2f5dc63cc61d1200413534211b96895b" id="r_a2f5dc63cc61d1200413534211b96895b"><td class="memItemLeft" align="right" valign="top">std::array&lt; std::unique_ptr&lt; <a class="el" href="structscxt_1_1engine_1_1BusEffect.html">BusEffect</a> &gt;, <a class="el" href="#a8d61b010c37832e89b3bb0d5b627468b">maxEffectsPerBus</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a2f5dc63cc61d1200413534211b96895b">busEffects</a></td></tr>
+<tr class="memitem:af6224631cfd74675f1c9aa7107c7443a" id="r_af6224631cfd74675f1c9aa7107c7443a"><td class="memItemLeft" align="right" valign="top">sst::basic_blocks::dsp::UIComponentLagHandler&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af6224631cfd74675f1c9aa7107c7443a">mUILag</a></td></tr>
 <tr class="inherit_header pub_attribs_structscxt_1_1SampleRateSupport"><td colspan="2" onclick="javascript:dynsection.toggleInherit('pub_attribs_structscxt_1_1SampleRateSupport')"><span class="dynarrow"><span class="arrowhead closed"></span></span>Public Attributes inherited from <a class="el" href="structscxt_1_1SampleRateSupport.html">SampleRateSupport</a></td></tr>
 <tr class="memitem:a1db51609d5348ada2e931a0ad907b950 inherit pub_attribs_structscxt_1_1SampleRateSupport" id="r_a1db51609d5348ada2e931a0ad907b950"><td class="memItemLeft" align="right" valign="top">double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structscxt_1_1SampleRateSupport.html#a1db51609d5348ada2e931a0ad907b950">dsamplerate</a></td></tr>
 <tr class="memitem:a3df8ea8b9970dec454c186ae47345d68 inherit pub_attribs_structscxt_1_1SampleRateSupport" id="r_a3df8ea8b9970dec454c186ae47345d68"><td class="memItemLeft" align="right" valign="top">double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structscxt_1_1SampleRateSupport.html#a3df8ea8b9970dec454c186ae47345d68">dsamplerate_inv</a></td></tr>
@@ -249,7 +250,7 @@ Additional Inherited Members</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">References <a class="el" href="#a2f5dc63cc61d1200413534211b96895b">busEffects</a>, <a class="el" href="#a459d7e8c3f2d191a2ba7f1b4b079889c">busEffectStorage</a>, <a class="el" href="#a394bab1608fbe6134d3916745ba4530f">busSendStorage</a>, and <a class="el" href="#a8d61b010c37832e89b3bb0d5b627468b">maxEffectsPerBus</a>.</p>
+<p class="reference">References <a class="el" href="#a2f5dc63cc61d1200413534211b96895b">busEffects</a>, <a class="el" href="#a459d7e8c3f2d191a2ba7f1b4b079889c">busEffectStorage</a>, <a class="el" href="#a394bab1608fbe6134d3916745ba4530f">busSendStorage</a>, <a class="el" href="#a8d61b010c37832e89b3bb0d5b627468b">maxEffectsPerBus</a>, and <a class="el" href="#af6224631cfd74675f1c9aa7107c7443a">mUILag</a>.</p>
 
 </div>
 </div>
@@ -306,7 +307,7 @@ Additional Inherited Members</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">References <a class="el" href="#af01348699df18e6548bd4cabd5497122">address</a>, <a class="el" href="#a0aae9dc175e62a8887f90bad062a64ec">auxoutputPostVCA</a>, <a class="el" href="#a9d6b1733629e9d4255b6a79b6bc454d2">auxoutputPreFX</a>, <a class="el" href="#aa0a981f8c66c55403f4983074660a43b">auxoutputPreVCA</a>, <a class="el" href="#a3912d62943e4dd33da85326a8d5bb7c5">blockSilenceLevel</a>, <a class="el" href="#a2f5dc63cc61d1200413534211b96895b">busEffects</a>, <a class="el" href="#a459d7e8c3f2d191a2ba7f1b4b079889c">busEffectStorage</a>, <a class="el" href="#a394bab1608fbe6134d3916745ba4530f">busSendStorage</a>, <a class="el" href="#a949fa7915dc0eae6becceefa509189ac">downsampleFilter</a>, <a class="el" href="namespacescxt_1_1engine.html#aceab2fcf87c1a87461865c74f4521ec5">scxt::engine::getBusAddressLabel()</a>, <a class="el" href="#af4e259eb89bafbc8b01f223e97954afe">hasOSSignal</a>, <a class="el" href="#a0559e63e198e3376198ef65557389573">inRingout</a>, <a class="el" href="#acce26c0d49dd7ed29d3bbc965e456267">mutedDueToSoloAway</a>, <a class="el" href="#ac9ab06bf907e356785b4dfbba33daacf">output</a>, <a class="el" href="#a2e836b22ffbe44ca0e1f84ee428a2e7b">outputOS</a>, <a class="el" href="#a04bc95f9534c81f1433c3cdf9bdc2692">previousHadOSSignal</a>, <a class="el" href="utils_8h.html#a61f1d4987b64140650f38bfb7eda5e18">SCD</a>, <a class="el" href="utils_8h.html#a6bb31fe3727e25c507596ba7f1a9ecfd">SCLOG_IF</a>, <a class="el" href="#acbb276fdec71a67665412e3d5566d35d">silenceMaxSelf</a>, <a class="el" href="#ad0034f376c6cf077d0b92d9961a49bae">silenceMaxUpstreamBusses</a>, <a class="el" href="#aba388c25285d89b28598630193c62199">silenceTime</a>, <a class="el" href="#adad2848913cb5129834c01bd190dce5a">vuFalloff</a>, <a class="el" href="#a7d60c5458b7ff2d21a7c417224fa3073">vuLevel</a>, <a class="el" href="#a5ac76b84f60012bc857425b9119c3a77">wasInRingout</a>, and <a class="el" href="#aed1cb2175f1660300f747666fb27cb99">wasSilent</a>.</p>
+<p class="reference">References <a class="el" href="#af01348699df18e6548bd4cabd5497122">address</a>, <a class="el" href="#a0aae9dc175e62a8887f90bad062a64ec">auxoutputPostVCA</a>, <a class="el" href="#a9d6b1733629e9d4255b6a79b6bc454d2">auxoutputPreFX</a>, <a class="el" href="#aa0a981f8c66c55403f4983074660a43b">auxoutputPreVCA</a>, <a class="el" href="#a3912d62943e4dd33da85326a8d5bb7c5">blockSilenceLevel</a>, <a class="el" href="#a2f5dc63cc61d1200413534211b96895b">busEffects</a>, <a class="el" href="#a459d7e8c3f2d191a2ba7f1b4b079889c">busEffectStorage</a>, <a class="el" href="#a394bab1608fbe6134d3916745ba4530f">busSendStorage</a>, <a class="el" href="#a949fa7915dc0eae6becceefa509189ac">downsampleFilter</a>, <a class="el" href="namespacescxt_1_1engine.html#aceab2fcf87c1a87461865c74f4521ec5">scxt::engine::getBusAddressLabel()</a>, <a class="el" href="#af4e259eb89bafbc8b01f223e97954afe">hasOSSignal</a>, <a class="el" href="#a0559e63e198e3376198ef65557389573">inRingout</a>, <a class="el" href="#af6224631cfd74675f1c9aa7107c7443a">mUILag</a>, <a class="el" href="#acce26c0d49dd7ed29d3bbc965e456267">mutedDueToSoloAway</a>, <a class="el" href="#ac9ab06bf907e356785b4dfbba33daacf">output</a>, <a class="el" href="#a2e836b22ffbe44ca0e1f84ee428a2e7b">outputOS</a>, <a class="el" href="#a04bc95f9534c81f1433c3cdf9bdc2692">previousHadOSSignal</a>, <a class="el" href="utils_8h.html#a61f1d4987b64140650f38bfb7eda5e18">SCD</a>, <a class="el" href="utils_8h.html#a6bb31fe3727e25c507596ba7f1a9ecfd">SCLOG_IF</a>, <a class="el" href="#acbb276fdec71a67665412e3d5566d35d">silenceMaxSelf</a>, <a class="el" href="#ad0034f376c6cf077d0b92d9961a49bae">silenceMaxUpstreamBusses</a>, <a class="el" href="#aba388c25285d89b28598630193c62199">silenceTime</a>, <a class="el" href="#adad2848913cb5129834c01bd190dce5a">vuFalloff</a>, <a class="el" href="#a7d60c5458b7ff2d21a7c417224fa3073">vuLevel</a>, <a class="el" href="#a5ac76b84f60012bc857425b9119c3a77">wasInRingout</a>, and <a class="el" href="#aed1cb2175f1660300f747666fb27cb99">wasSilent</a>.</p>
 
 </div>
 </div>
@@ -378,7 +379,7 @@ Additional Inherited Members</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">References <a class="el" href="#a2f5dc63cc61d1200413534211b96895b">busEffects</a>, <a class="el" href="#a459d7e8c3f2d191a2ba7f1b4b079889c">busEffectStorage</a>, <a class="el" href="namespacescxt_1_1engine.html#ae02bc1a79069839d30c329fedf98a667">scxt::engine::createEffect()</a>, and <a class="el" href="#a8d61b010c37832e89b3bb0d5b627468b">maxEffectsPerBus</a>.</p>
+<p class="reference">References <a class="el" href="#a2f5dc63cc61d1200413534211b96895b">busEffects</a>, <a class="el" href="#a459d7e8c3f2d191a2ba7f1b4b079889c">busEffectStorage</a>, <a class="el" href="namespacescxt_1_1engine.html#ae02bc1a79069839d30c329fedf98a667">scxt::engine::createEffect()</a>, <a class="el" href="#a8d61b010c37832e89b3bb0d5b627468b">maxEffectsPerBus</a>, and <a class="el" href="#af6224631cfd74675f1c9aa7107c7443a">mUILag</a>.</p>
 
 </div>
 </div>
@@ -397,7 +398,7 @@ Additional Inherited Members</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">References <a class="el" href="#a2f5dc63cc61d1200413534211b96895b">busEffects</a>, <a class="el" href="#a459d7e8c3f2d191a2ba7f1b4b079889c">busEffectStorage</a>, <a class="el" href="namespacescxt_1_1engine.html#ae02bc1a79069839d30c329fedf98a667">scxt::engine::createEffect()</a>, <a class="el" href="#a8d61b010c37832e89b3bb0d5b627468b">maxEffectsPerBus</a>, and <a class="el" href="#ab67e5f6098b672b851c2a159a2bf14d3">sendBusEffectInfoToClient()</a>.</p>
+<p class="reference">References <a class="el" href="#a2f5dc63cc61d1200413534211b96895b">busEffects</a>, <a class="el" href="#a459d7e8c3f2d191a2ba7f1b4b079889c">busEffectStorage</a>, <a class="el" href="namespacescxt_1_1engine.html#ae02bc1a79069839d30c329fedf98a667">scxt::engine::createEffect()</a>, <a class="el" href="#a8d61b010c37832e89b3bb0d5b627468b">maxEffectsPerBus</a>, <a class="el" href="#af6224631cfd74675f1c9aa7107c7443a">mUILag</a>, and <a class="el" href="#ab67e5f6098b672b851c2a159a2bf14d3">sendBusEffectInfoToClient()</a>.</p>
 
 </div>
 </div>
@@ -489,7 +490,7 @@ Additional Inherited Members</h2></td></tr>
 
 <p>Reimplemented from <a class="el" href="structscxt_1_1SampleRateSupport.html#a3650775b58cd69830a71bec674222a40">SampleRateSupport</a>.</p>
 
-<p class="reference">References <a class="el" href="#a2f5dc63cc61d1200413534211b96895b">busEffects</a>.</p>
+<p class="reference">References <a class="el" href="#a2f5dc63cc61d1200413534211b96895b">busEffects</a>, <a class="el" href="#af6224631cfd74675f1c9aa7107c7443a">mUILag</a>, and <a class="el" href="structscxt_1_1SampleRateSupport.html#a2bd79d2ab2dfb6aeaf75c2878ad30e1f">SampleRateSupport::sampleRate</a>.</p>
 
 </div>
 </div>
@@ -514,7 +515,7 @@ Additional Inherited Members</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="#a3b5c763b7aa56cded3e0ec30e5b35e14">initializeAfterUnstream()</a>, <a class="el" href="#a6978c084f6d48b500720cac6116a3838">resetBus()</a>, <a class="el" href="#a3f62c23c70c6fc10e99e92026dcd3337">sendAllBusEffectInfoToClient()</a>, and <a class="el" href="#a811f54e8a3235096db56f12a52aa33eb">setBusEffectType()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="#a3b5c763b7aa56cded3e0ec30e5b35e14">initializeAfterUnstream()</a>, <a class="el" href="#a6978c084f6d48b500720cac6116a3838">resetBus()</a>, <a class="el" href="#a3f62c23c70c6fc10e99e92026dcd3337">sendAllBusEffectInfoToClient()</a>, <a class="el" href="namespacescxt_1_1messaging_1_1client.html#a9fd2450ea15a8ddda81074da87e190c5">scxt::messaging::client::setBusEffectParam()</a>, and <a class="el" href="#a811f54e8a3235096db56f12a52aa33eb">setBusEffectType()</a>.</p>
 
 </div>
 </div>
@@ -891,6 +892,22 @@ Additional Inherited Members</h2></td></tr>
 </div><div class="memdoc">
 
 <p class="reference">Referenced by <a class="el" href="#a3b5c763b7aa56cded3e0ec30e5b35e14">initializeAfterUnstream()</a>, <a class="el" href="#a0ff935d0f3c3944592bf3f9e273c8a55">onSampleRateChanged()</a>, <a class="el" href="#a2e9c5136d19b1a95fc427e0852deab5c">process()</a>, <a class="el" href="#a6978c084f6d48b500720cac6116a3838">resetBus()</a>, <a class="el" href="#ab67e5f6098b672b851c2a159a2bf14d3">sendBusEffectInfoToClient()</a>, and <a class="el" href="#a811f54e8a3235096db56f12a52aa33eb">setBusEffectType()</a>.</p>
+
+</div>
+</div>
+<a id="af6224631cfd74675f1c9aa7107c7443a" name="af6224631cfd74675f1c9aa7107c7443a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af6224631cfd74675f1c9aa7107c7443a">&#9670;&#160;</a></span>mUILag</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">sst::basic_blocks::dsp::UIComponentLagHandler mUILag</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="reference">Referenced by <a class="el" href="#a3b5c763b7aa56cded3e0ec30e5b35e14">initializeAfterUnstream()</a>, <a class="el" href="#a0ff935d0f3c3944592bf3f9e273c8a55">onSampleRateChanged()</a>, <a class="el" href="#a2e9c5136d19b1a95fc427e0852deab5c">process()</a>, <a class="el" href="#a6978c084f6d48b500720cac6116a3838">resetBus()</a>, and <a class="el" href="#a811f54e8a3235096db56f12a52aa33eb">setBusEffectType()</a>.</p>
 
 </div>
 </div>
