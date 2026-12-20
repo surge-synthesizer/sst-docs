@@ -184,6 +184,7 @@ Functions</h2></td></tr>
 <tr class="memitem:a7305bcfdb6f21d7c66daa28a52d499b6 template"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a7305bcfdb6f21d7c66daa28a52d499b6">hardclip_block8</a> (float *x)</td></tr>
 <tr class="memitem:ad431caeec17d8a36b30bb9921a312cae" id="r_ad431caeec17d8a36b30bb9921a312cae"><td class="memItemLeft" align="right" valign="top">float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ad431caeec17d8a36b30bb9921a312cae">correlated_noise_o2mk2_supplied_value</a> (float &amp;lastval, float &amp;lastval2, float correlation, const float bipolarUniformRandValue)</td></tr>
 <tr class="memitem:a3f60d46ce011d4d89d74d2c9f9c36e2a" id="r_a3f60d46ce011d4d89d74d2c9f9c36e2a"><td class="memItemLeft" align="right" valign="top">float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a3f60d46ce011d4d89d74d2c9f9c36e2a">correlated_noise_o2mk2_suppliedrng</a> (float &amp;lastval, float &amp;lastval2, float correlation, std::function&lt; float()&gt; &amp;urng)</td></tr>
+<tr class="memitem:acbb2764b521df2395c6434b00310b239" id="r_acbb2764b521df2395c6434b00310b239"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#acbb2764b521df2395c6434b00310b239">prepareEBOscillators</a> (double sr)</td></tr>
 <tr class="memitem:aa291474ee6d46cca8fd79910fc91ffc3" id="r_aa291474ee6d46cca8fd79910fc91ffc3"><td class="memItemLeft" align="right" valign="top">float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aa291474ee6d46cca8fd79910fc91ffc3">fastsin</a> (float x) noexcept</td></tr>
 <tr class="memitem:a34a9e8d62a72adc94d27e34045f7d176" id="r_a34a9e8d62a72adc94d27e34045f7d176"><td class="memItemLeft" align="right" valign="top"><a class="el" href="setup_8h.html#a298583abc774cf6ab0874a33658faf3a">SIMD_M128</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a34a9e8d62a72adc94d27e34045f7d176">fastsinSSE</a> (<a class="el" href="setup_8h.html#a298583abc774cf6ab0874a33658faf3a">SIMD_M128</a> x) noexcept</td></tr>
 <tr class="memitem:ae69b578f17b86da3ef2bc936cc55936c" id="r_ae69b578f17b86da3ef2bc936cc55936c"><td class="memItemLeft" align="right" valign="top">float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae69b578f17b86da3ef2bc936cc55936c">fastcos</a> (float x) noexcept</td></tr>
@@ -450,6 +451,25 @@ template&lt;size_t blockSize&gt; </div>
 <p class="reference">References <a class="el" href="#ad431caeec17d8a36b30bb9921a312cae">correlated_noise_o2mk2_supplied_value()</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="structsst_1_1basic__blocks_1_1modulators_1_1SimpleLFO.html#ac3eb913b485a3dcf8f9969d7b563e4ec">SimpleLFO&lt; SRProvider, BLOCK_SIZE, clampDeform &gt;::attackForDisplay()</a>, <a class="el" href="structsst_1_1basic__blocks_1_1modulators_1_1SimpleLFO.html#acead93feb77555ba8f1c006cbb8f1a3b">SimpleLFO&lt; SRProvider, BLOCK_SIZE, clampDeform &gt;::process_block()</a>, and <a class="el" href="structsst_1_1basic__blocks_1_1modulators_1_1SimpleLFO.html#a8dc2f9f23b4f07e86ce2dfddaa91524a">SimpleLFO&lt; SRProvider, BLOCK_SIZE, clampDeform &gt;::restartRandomSequence()</a>.</p>
+
+</div>
+</div>
+<a id="acbb2764b521df2395c6434b00310b239" name="acbb2764b521df2395c6434b00310b239"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#acbb2764b521df2395c6434b00310b239">&#9670;&#160;</a></span>prepareEBOscillators()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void prepareEBOscillators </td>
+          <td>(</td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>sr</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="reference">References <a class="el" href="structsst_1_1basic__blocks_1_1dsp_1_1CoeffHolder.html#a3a5bc3235581f834ef9d0b10ea2e3cf2">CoeffHolder::getPoleDataForSampleRate()</a>.</p>
 
 </div>
 </div>
