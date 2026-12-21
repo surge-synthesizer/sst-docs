@@ -130,6 +130,7 @@ Public Types</h2></td></tr>
 Public Member Functions</h2></td></tr>
 <tr class="memitem:a56a58c24172c3cae88d6b03387535a0b" id="r_a56a58c24172c3cae88d6b03387535a0b"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a56a58c24172c3cae88d6b03387535a0b">HasModulators</a> (T *that, sst::basic_blocks::dsp::RNG &amp;extrng)</td></tr>
 <tr class="memitem:a31f9720712a490acf59a08bd036a3eb8" id="r_a31f9720712a490acf59a08bd036a3eb8"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a31f9720712a490acf59a08bd036a3eb8">setHasModulatorsSampleRate</a> (double sr, double sri)</td></tr>
+<tr class="memitem:a367d3074fa784f30ea353ee46655c8c8" id="r_a367d3074fa784f30ea353ee46655c8c8"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a367d3074fa784f30ea353ee46655c8c8">resetRetriggerPriors</a> ()</td></tr>
 <tr class="memitem:a51bf8c9799a19ae68e01ada2648ea689" id="r_a51bf8c9799a19ae68e01ada2648ea689"><td class="memTemplParams" colspan="2">template&lt;typename Endpoints&gt; </td></tr>
 <tr class="memitem:a51bf8c9799a19ae68e01ada2648ea689 template"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a51bf8c9799a19ae68e01ada2648ea689">updateRetriggers</a> (Endpoints *endpoints)</td></tr>
 <tr class="memitem:ac096a5dc036a083d2bed55ec3f03b259" id="r_ac096a5dc036a083d2bed55ec3f03b259"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac096a5dc036a083d2bed55ec3f03b259">startStepLFO</a> (int i, const <a class="el" href="structscxt_1_1modulation_1_1ModulatorStorage.html">modulation::ModulatorStorage</a> &amp;ms, const sst::basic_blocks::modulators::Transport &amp;transport, sst::basic_blocks::dsp::RNG &amp;rng)</td></tr>
@@ -313,6 +314,27 @@ template&lt;typename T, size_t egsPerObject&gt; </div>
 
 </div>
 </div>
+<a id="a367d3074fa784f30ea353ee46655c8c8" name="a367d3074fa784f30ea353ee46655c8c8"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a367d3074fa784f30ea353ee46655c8c8">&#9670;&#160;</a></span>resetRetriggerPriors()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename T, size_t egsPerObject&gt; </div>
+      <table class="memname">
+        <tr>
+          <td class="memname">void resetRetriggerPriors </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="reference">References <a class="el" href="#aa64a6e9ade922602fb90e599cc1cf6e5">doEGRetrigger</a>, <a class="el" href="#a7b38fccf5b83e6829bb1a5e08c9308d0">doLFORetrigger</a>, <a class="el" href="#adaa0b9261c652c13e82de4f10adf6179">lastEGRetrigger</a>, and <a class="el" href="#a07f0b6fc0d65e3843f8b351497cc042f">lastLFORetrigger</a>.</p>
+
+</div>
+</div>
 <a id="a51bf8c9799a19ae68e01ada2648ea689" name="a51bf8c9799a19ae68e01ada2648ea689"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a51bf8c9799a19ae68e01ada2648ea689">&#9670;&#160;</a></span>updateRetriggers()</h2>
 
@@ -332,7 +354,7 @@ template&lt;typename Endpoints&gt; </div>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">References <a class="el" href="#aa64a6e9ade922602fb90e599cc1cf6e5">doEGRetrigger</a>, <a class="el" href="#a7b38fccf5b83e6829bb1a5e08c9308d0">doLFORetrigger</a>, <a class="el" href="#adaa0b9261c652c13e82de4f10adf6179">lastEGRetrigger</a>, <a class="el" href="#a07f0b6fc0d65e3843f8b351497cc042f">lastLFORetrigger</a>, and <a class="el" href="#a2adfc9a3a87179beb53f407dc4953363">lfosPerObject</a>.</p>
+<p class="reference">References <a class="el" href="#aa64a6e9ade922602fb90e599cc1cf6e5">doEGRetrigger</a>, <a class="el" href="#a7b38fccf5b83e6829bb1a5e08c9308d0">doLFORetrigger</a>, <a class="el" href="#adaa0b9261c652c13e82de4f10adf6179">lastEGRetrigger</a>, <a class="el" href="#a07f0b6fc0d65e3843f8b351497cc042f">lastLFORetrigger</a>, <a class="el" href="#a2adfc9a3a87179beb53f407dc4953363">lfosPerObject</a>, and <a class="el" href="namespacescxt_1_1datamodel.html#a224073e6ceafe50dcb58a94082dea73d">scxt::datamodel::triggerFires()</a>.</p>
 
 </div>
 </div>
@@ -949,7 +971,7 @@ template&lt;typename T, size_t egsPerObject&gt; </div>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="#a51bf8c9799a19ae68e01ada2648ea689">updateRetriggers()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="#a367d3074fa784f30ea353ee46655c8c8">resetRetriggerPriors()</a>, and <a class="el" href="#a51bf8c9799a19ae68e01ada2648ea689">updateRetriggers()</a>.</p>
 
 </div>
 </div>
@@ -967,7 +989,7 @@ template&lt;typename T, size_t egsPerObject&gt; </div>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="#a51bf8c9799a19ae68e01ada2648ea689">updateRetriggers()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="#a367d3074fa784f30ea353ee46655c8c8">resetRetriggerPriors()</a>, and <a class="el" href="#a51bf8c9799a19ae68e01ada2648ea689">updateRetriggers()</a>.</p>
 
 </div>
 </div>
@@ -985,7 +1007,7 @@ template&lt;typename T, size_t egsPerObject&gt; </div>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="#ad72c384b86f93d98770b5f947a9216c9">processLFOBlock()</a>, and <a class="el" href="#a51bf8c9799a19ae68e01ada2648ea689">updateRetriggers()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="#ad72c384b86f93d98770b5f947a9216c9">processLFOBlock()</a>, <a class="el" href="#a367d3074fa784f30ea353ee46655c8c8">resetRetriggerPriors()</a>, and <a class="el" href="#a51bf8c9799a19ae68e01ada2648ea689">updateRetriggers()</a>.</p>
 
 </div>
 </div>
@@ -1003,7 +1025,7 @@ template&lt;typename T, size_t egsPerObject&gt; </div>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="#a51bf8c9799a19ae68e01ada2648ea689">updateRetriggers()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="#a367d3074fa784f30ea353ee46655c8c8">resetRetriggerPriors()</a>, and <a class="el" href="#a51bf8c9799a19ae68e01ada2648ea689">updateRetriggers()</a>.</p>
 
 </div>
 </div>

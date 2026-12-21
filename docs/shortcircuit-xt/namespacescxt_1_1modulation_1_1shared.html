@@ -155,7 +155,8 @@ Functions</h2></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-var-members" class="groupheader"><a id="var-members" name="var-members"></a>
 Variables</h2></td></tr>
-<tr class="memitem:ae25d84547e849aa56cdad79251362489" id="r_ae25d84547e849aa56cdad79251362489"><td class="memItemLeft" align="right" valign="top">const <a class="el" href="namespacescxt_1_1datamodel.html#a1eb273f3bb8f42c854ab0983b6ec8255">datamodel::pmd</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae25d84547e849aa56cdad79251362489">retriggerMetadata</a> = <a class="el" href="namespacescxt_1_1datamodel.html#a1eb273f3bb8f42c854ab0983b6ec8255">datamodel::pmd</a>().withName(&quot;Retrigger&quot;).<a class="el" href="zone_8h.html#a5a255dab8071023fbeb1bf953372eb79">asPercent</a>()</td></tr>
+<tr class="memitem:abcb8d907ddc85afdc7784abdb9680e83" id="r_abcb8d907ddc85afdc7784abdb9680e83"><td class="memItemLeft" align="right" valign="top">float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#abcb8d907ddc85afdc7784abdb9680e83">depthIndependentUnitDepth</a> {1.f}</td></tr>
+<tr class="memitem:ae25d84547e849aa56cdad79251362489" id="r_ae25d84547e849aa56cdad79251362489"><td class="memItemLeft" align="right" valign="top">const <a class="el" href="namespacescxt_1_1datamodel.html#a1eb273f3bb8f42c854ab0983b6ec8255">datamodel::pmd</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae25d84547e849aa56cdad79251362489">retriggerMetadata</a></td></tr>
 </table>
 <a name="doc-typedef-members" id="doc-typedef-members"></a><h2 id="header-doc-typedef-members" class="groupheader">Typedef Documentation</h2>
 <a id="a3177610fd265d6f36dcfbbf448f52aa7" name="a3177610fd265d6f36dcfbbf448f52aa7"></a>
@@ -548,7 +549,7 @@ template&lt;typename Matrix, typename P&gt; </div>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">References <a class="el" href="namespacescxt_1_1datamodel.html#a54a9795575fc8fbedbeb92cfa38c08cf">scxt::datamodel::describeValue()</a>, and <a class="el" href="utils_8h.html#a6bb31fe3727e25c507596ba7f1a9ecfd">SCLOG_IF</a>.</p>
+<p class="reference">References <a class="el" href="#abcb8d907ddc85afdc7784abdb9680e83">depthIndependentUnitDepth</a>, <a class="el" href="namespacescxt_1_1datamodel.html#a54a9795575fc8fbedbeb92cfa38c08cf">scxt::datamodel::describeValue()</a>, <a class="el" href="namespacescxt_1_1datamodel.html#a15a64adc0a19cbdd200c755f298168bd">scxt::datamodel::isDepthIndependent()</a>, and <a class="el" href="utils_8h.html#a6bb31fe3727e25c507596ba7f1a9ecfd">SCLOG_IF</a>.</p>
 
 </div>
 </div>
@@ -583,6 +584,22 @@ template&lt;typename SR&gt; </div>
 </div>
 </div>
 <a name="doc-var-members" id="doc-var-members"></a><h2 id="header-doc-var-members" class="groupheader">Variable Documentation</h2>
+<a id="abcb8d907ddc85afdc7784abdb9680e83" name="abcb8d907ddc85afdc7784abdb9680e83"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#abcb8d907ddc85afdc7784abdb9680e83">&#9670;&#160;</a></span>depthIndependentUnitDepth</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">float depthIndependentUnitDepth {1.f}</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="reference">Referenced by <a class="el" href="#a5ae72bfc548ab477437be49967de39d2">bindEl()</a>.</p>
+
+</div>
+</div>
 <a id="ae25d84547e849aa56cdad79251362489" name="ae25d84547e849aa56cdad79251362489"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#ae25d84547e849aa56cdad79251362489">&#9670;&#160;</a></span>retriggerMetadata</h2>
 
@@ -590,11 +607,16 @@ template&lt;typename SR&gt; </div>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">const <a class="el" href="namespacescxt_1_1datamodel.html#a1eb273f3bb8f42c854ab0983b6ec8255">datamodel::pmd</a> retriggerMetadata = <a class="el" href="namespacescxt_1_1datamodel.html#a1eb273f3bb8f42c854ab0983b6ec8255">datamodel::pmd</a>().withName(&quot;Retrigger&quot;).<a class="el" href="zone_8h.html#a5a255dab8071023fbeb1bf953372eb79">asPercent</a>()</td>
+          <td class="memname">const <a class="el" href="namespacescxt_1_1datamodel.html#a1eb273f3bb8f42c854ab0983b6ec8255">datamodel::pmd</a> retriggerMetadata</td>
         </tr>
       </table>
 </div><div class="memdoc">
-
+<b>Initial value:</b><div class="fragment"><div class="line">=</div>
+<div class="line">    <a class="code hl_function" href="namespacescxt_1_1datamodel.html#a46d834508a69b6136c84c65f41780c1d">datamodel::withIsTrigger</a>(<a class="code hl_typedef" href="namespacescxt_1_1datamodel.html#a1eb273f3bb8f42c854ab0983b6ec8255">datamodel::pmd</a>().withName(<span class="stringliteral">&quot;Retrigger&quot;</span>).<a class="code hl_function" href="zone_8h.html#a5a255dab8071023fbeb1bf953372eb79">asPercent</a>())</div>
+<div class="ttc" id="anamespacescxt_1_1datamodel_html_a1eb273f3bb8f42c854ab0983b6ec8255"><div class="ttname"><a href="namespacescxt_1_1datamodel.html#a1eb273f3bb8f42c854ab0983b6ec8255">scxt::datamodel::pmd</a></div><div class="ttdeci">sst::basic_blocks::params::ParamMetaData pmd</div><div class="ttdef"><b>Definition</b> metadata.h:42</div></div>
+<div class="ttc" id="anamespacescxt_1_1datamodel_html_a46d834508a69b6136c84c65f41780c1d"><div class="ttname"><a href="namespacescxt_1_1datamodel.html#a46d834508a69b6136c84c65f41780c1d">scxt::datamodel::withIsTrigger</a></div><div class="ttdeci">pmd withIsTrigger(const pmd &amp;p)</div><div class="ttdef"><b>Definition</b> metadata.h:57</div></div>
+<div class="ttc" id="azone_8h_html_a5a255dab8071023fbeb1bf953372eb79"><div class="ttname"><a href="zone_8h.html#a5a255dab8071023fbeb1bf953372eb79">asPercent</a></div><div class="ttdeci">asPercent() .withRange(0.f</div></div>
+</div><!-- fragment -->
 <p class="reference">Referenced by <a class="el" href="structscxt_1_1modulation_1_1shared_1_1EGTargetEndpointData.html#ae39e453ff1f031193c33ea7eb5acc0d3">EGTargetEndpointData&lt; TG, 'genv'&gt;::baseBind()</a>, and <a class="el" href="structscxt_1_1modulation_1_1shared_1_1LFOTargetEndpointData.html#a1805de2ef9851844c05c5828122cc581">LFOTargetEndpointData&lt; TG, gn &gt;::baseBind()</a>.</p>
 
 </div>
