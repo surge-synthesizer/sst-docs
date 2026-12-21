@@ -122,7 +122,7 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:a8fa8ca2fcbaff9291c9f76bc27e94350" id="r_a8fa8ca2fcbaff9291c9f76bc27e94350"><td class="memItemLeft" align="right" valign="top">virtual&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a8fa8ca2fcbaff9291c9f76bc27e94350">~BusEffect</a> ()=default</td></tr>
 <tr class="memitem:a860581cb39d37129498e2c637519555a" id="r_a860581cb39d37129498e2c637519555a"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a860581cb39d37129498e2c637519555a">init</a> (bool defaultsOverrideStorage)=0</td></tr>
 <tr class="memitem:a1853e9123a12f59a9f16ef41973bdcd5" id="r_a1853e9123a12f59a9f16ef41973bdcd5"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a1853e9123a12f59a9f16ef41973bdcd5">process</a> (float *__restrict L, float *__restrict R)=0</td></tr>
-<tr class="memitem:a386c330fe29fda17c44bfe8df779cbb5" id="r_a386c330fe29fda17c44bfe8df779cbb5"><td class="memItemLeft" align="right" valign="top">virtual size_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a386c330fe29fda17c44bfe8df779cbb5">silentSamplesLength</a> ()=0</td></tr>
+<tr class="memitem:a3bcd5a545b53ba740402b6cb472fb232" id="r_a3bcd5a545b53ba740402b6cb472fb232"><td class="memItemLeft" align="right" valign="top">virtual size_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a3bcd5a545b53ba740402b6cb472fb232">getSilentSamplesLength</a> ()=0</td></tr>
 <tr class="memitem:a6754f31844ad3b106f108f290dd3017b" id="r_a6754f31844ad3b106f108f290dd3017b"><td class="memItemLeft" align="right" valign="top">virtual <a class="el" href="namespacescxt_1_1datamodel.html#a1eb273f3bb8f42c854ab0983b6ec8255">datamodel::pmd</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a6754f31844ad3b106f108f290dd3017b">paramAt</a> (int i) const =0</td></tr>
 <tr class="memitem:a3db76123c963e30dad063ad0fb9a4ee7" id="r_a3db76123c963e30dad063ad0fb9a4ee7"><td class="memItemLeft" align="right" valign="top">virtual int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a3db76123c963e30dad063ad0fb9a4ee7">numParams</a> () const =0</td></tr>
 <tr class="memitem:afb9b9597c0ba3fe6fe15494f4bacbfeb" id="r_afb9b9597c0ba3fe6fe15494f4bacbfeb"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#afb9b9597c0ba3fe6fe15494f4bacbfeb">onSampleRateChanged</a> ()=0</td></tr>
@@ -246,8 +246,8 @@ Public Attributes</h2></td></tr>
 
 </div>
 </div>
-<a id="a386c330fe29fda17c44bfe8df779cbb5" name="a386c330fe29fda17c44bfe8df779cbb5"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a386c330fe29fda17c44bfe8df779cbb5">&#9670;&#160;</a></span>silentSamplesLength()</h2>
+<a id="a3bcd5a545b53ba740402b6cb472fb232" name="a3bcd5a545b53ba740402b6cb472fb232"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3bcd5a545b53ba740402b6cb472fb232">&#9670;&#160;</a></span>getSilentSamplesLength()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -256,7 +256,7 @@ Public Attributes</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">virtual size_t silentSamplesLength </td>
+          <td class="memname">virtual size_t getSilentSamplesLength </td>
           <td>(</td>
           <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
           <td></td>
@@ -269,7 +269,7 @@ Public Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>Implemented in <a class="el" href="structscxt_1_1engine_1_1LiftedProcessorEffect.html#a913c5aa80d0c02453860ebaccf567d4d">LiftedProcessorEffect</a>.</p>
+<p>Implemented in <a class="el" href="structscxt_1_1engine_1_1LiftedProcessorEffect.html#a92169f49aa457b9f86895be700f0b3f4">LiftedProcessorEffect</a>.</p>
 
 </div>
 </div>

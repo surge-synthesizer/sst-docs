@@ -135,7 +135,7 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:a22176c7a07d62218763b41ca8aaa09f0" id="r_a22176c7a07d62218763b41ca8aaa09f0"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a22176c7a07d62218763b41ca8aaa09f0">~LiftedProcessorEffect</a> () override</td></tr>
 <tr class="memitem:a4b9af348af26b8fd32067ce0f3522771" id="r_a4b9af348af26b8fd32067ce0f3522771"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a4b9af348af26b8fd32067ce0f3522771">init</a> (bool defaultsOverrideStorage) override</td></tr>
 <tr class="memitem:aa0fbb82275294a386da3020e5a07849b" id="r_aa0fbb82275294a386da3020e5a07849b"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aa0fbb82275294a386da3020e5a07849b">process</a> (float *__restrict L, float *__restrict R) override</td></tr>
-<tr class="memitem:a913c5aa80d0c02453860ebaccf567d4d" id="r_a913c5aa80d0c02453860ebaccf567d4d"><td class="memItemLeft" align="right" valign="top">size_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a913c5aa80d0c02453860ebaccf567d4d">silentSamplesLength</a> () override</td></tr>
+<tr class="memitem:a92169f49aa457b9f86895be700f0b3f4" id="r_a92169f49aa457b9f86895be700f0b3f4"><td class="memItemLeft" align="right" valign="top">size_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a92169f49aa457b9f86895be700f0b3f4">getSilentSamplesLength</a> () override</td></tr>
 <tr class="memitem:a106c59ee221552afe0a94185fc50e4b2" id="r_a106c59ee221552afe0a94185fc50e4b2"><td class="memItemLeft" align="right" valign="top"><a class="el" href="namespacescxt_1_1datamodel.html#a1eb273f3bb8f42c854ab0983b6ec8255">datamodel::pmd</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a106c59ee221552afe0a94185fc50e4b2">paramAt</a> (int i) const override</td></tr>
 <tr class="memitem:a963fac470025902b57f0b0eae437c50a" id="r_a963fac470025902b57f0b0eae437c50a"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a963fac470025902b57f0b0eae437c50a">numParams</a> () const override</td></tr>
 <tr class="memitem:a0ff935d0f3c3944592bf3f9e273c8a55" id="r_a0ff935d0f3c3944592bf3f9e273c8a55"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a0ff935d0f3c3944592bf3f9e273c8a55">onSampleRateChanged</a> () override</td></tr>
@@ -325,8 +325,8 @@ Additional Inherited Members</h2></td></tr>
 
 </div>
 </div>
-<a id="a913c5aa80d0c02453860ebaccf567d4d" name="a913c5aa80d0c02453860ebaccf567d4d"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a913c5aa80d0c02453860ebaccf567d4d">&#9670;&#160;</a></span>silentSamplesLength()</h2>
+<a id="a92169f49aa457b9f86895be700f0b3f4" name="a92169f49aa457b9f86895be700f0b3f4"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a92169f49aa457b9f86895be700f0b3f4">&#9670;&#160;</a></span>getSilentSamplesLength()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -335,7 +335,7 @@ Additional Inherited Members</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">size_t silentSamplesLength </td>
+          <td class="memname">size_t getSilentSamplesLength </td>
           <td>(</td>
           <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
           <td></td>
@@ -348,7 +348,7 @@ Additional Inherited Members</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>Implements <a class="el" href="structscxt_1_1engine_1_1BusEffect.html#a386c330fe29fda17c44bfe8df779cbb5">BusEffect</a>.</p>
+<p>Implements <a class="el" href="structscxt_1_1engine_1_1BusEffect.html#a3bcd5a545b53ba740402b6cb472fb232">BusEffect</a>.</p>
 
 <p class="reference">References <a class="el" href="#af2fe7794f85e16b4e57ec9b69f11666e">proc</a>.</p>
 
@@ -1016,7 +1016,7 @@ Additional Inherited Members</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="#a65bf30b60c1787920f7d70c9cd39a239">launchProcessor()</a>, <a class="el" href="#a5e1e9b9ea56c227109ddbd4a08d1b1f9">LiftedProcessorEffect()</a>, <a class="el" href="#a0ff935d0f3c3944592bf3f9e273c8a55">onSampleRateChanged()</a>, <a class="el" href="#aa0fbb82275294a386da3020e5a07849b">process()</a>, <a class="el" href="#a913c5aa80d0c02453860ebaccf567d4d">silentSamplesLength()</a>, and <a class="el" href="#a22176c7a07d62218763b41ca8aaa09f0">~LiftedProcessorEffect()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="#a92169f49aa457b9f86895be700f0b3f4">getSilentSamplesLength()</a>, <a class="el" href="#a65bf30b60c1787920f7d70c9cd39a239">launchProcessor()</a>, <a class="el" href="#a5e1e9b9ea56c227109ddbd4a08d1b1f9">LiftedProcessorEffect()</a>, <a class="el" href="#a0ff935d0f3c3944592bf3f9e273c8a55">onSampleRateChanged()</a>, <a class="el" href="#aa0fbb82275294a386da3020e5a07849b">process()</a>, and <a class="el" href="#a22176c7a07d62218763b41ca8aaa09f0">~LiftedProcessorEffect()</a>.</p>
 
 </div>
 </div>

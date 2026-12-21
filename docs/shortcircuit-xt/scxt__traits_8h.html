@@ -303,7 +303,7 @@ Functions</h2></td></tr>
 <div class="line">        <span class="keyword">template</span> &lt;<span class="keyword">template</span> &lt;<span class="keyword">typename</span>...&gt; <span class="keyword">class </span>Traits&gt;                                             \</div>
 <div class="line">        <span class="keyword">static</span> <span class="keywordtype">void</span> assign(tao::json::basic_value&lt;Traits&gt; &amp;v, <span class="keyword">const</span> rt_t &amp;from)                    \</div>
 <div class="line">        {                                                                                          \</div>
-<div class="line">            <span class="keyword">using </span>val_t = tao::json::basic_value&lt;Traits&gt;;                                          \</div>
+<div class="line">            <span class="keyword">using </span>val_t [[maybe_unused]] = tao::json::basic_value&lt;Traits&gt;;                         \</div>
 <div class="line">            [[maybe_unused]] <span class="keyword">auto</span> &amp;t = from;                                                       \</div>
 <div class="line">            assignBlock                                                                            \</div>
 <div class="line">        }                                                                                          \</div>
