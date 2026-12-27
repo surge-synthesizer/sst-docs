@@ -14,12 +14,13 @@ var searchData=
   ['valuequad_11',['valueQuad',['../structsst_1_1basic__blocks_1_1modulators_1_1FXModControl.html#a9852b5be3fefab3f75439c8ee5f68a72',1,'sst::basic_blocks::modulators::FXModControl']]],
   ['valuequadsse_12',['valueQuadSSE',['../structsst_1_1basic__blocks_1_1modulators_1_1FXModControl.html#a4a3744bd7554358c316bf74b6a8e5fdf',1,'sst::basic_blocks::modulators::FXModControl']]],
   ['valuestereo_13',['valueStereo',['../structsst_1_1basic__blocks_1_1modulators_1_1FXModControl.html#a67550c07eda0b92efab150a3a35c6ff1',1,'sst::basic_blocks::modulators::FXModControl']]],
-  ['valuetoalternatestring_14',['valueToAlternateString',['../structsst_1_1basic__blocks_1_1params_1_1ParamMetaData.html#a397942380339543581ed8d60c39718fe',1,'sst::basic_blocks::params::ParamMetaData']]],
-  ['valuetostring_15',['valueToString',['../structsst_1_1basic__blocks_1_1params_1_1ParamMetaData.html#ae1d4ee398f822f08c0176cf4b182e1dc',1,'sst::basic_blocks::params::ParamMetaData']]],
-  ['valuetotheb_16',['valueToTheB',['../structsst_1_1basic__blocks_1_1params_1_1ParamMetaData.html#ac5cd3559be2f85dcadb9a4120381914b',1,'sst::basic_blocks::params::ParamMetaData']]],
-  ['valup_17',['valUp',['../structsst_1_1basic__blocks_1_1params_1_1ParamMetaData_1_1ModulationDisplay.html#a4b47c56ec49fa9cc07d7ede1ce3d257f',1,'sst::basic_blocks::params::ParamMetaData::ModulationDisplay']]],
-  ['version_18',['version',['../structsst_1_1basic__blocks_1_1params_1_1ParamMetaData.html#aa38fd391d6e9522074df6743fcd3d323',1,'sst::basic_blocks::params::ParamMetaData']]],
-  ['vu_5fpeak_19',['vu_peak',['../structsst_1_1basic__blocks_1_1dsp_1_1VUPeak.html#a3f47be1deaf6ea40c46e6f2cd47d92e0',1,'sst::basic_blocks::dsp::VUPeak']]],
-  ['vupeak_20',['VUPeak',['../structsst_1_1basic__blocks_1_1dsp_1_1VUPeak.html',1,'VUPeak'],['../structsst_1_1basic__blocks_1_1dsp_1_1VUPeak.html#ae8631e2c4419d3c678322b3cf43b874c',1,'sst::basic_blocks::dsp::VUPeak::VUPeak()']]],
-  ['vupeak_2eh_21',['VUPeak.h',['../VUPeak_8h.html',1,'']]]
+  ['valuestereo180_14',['valueStereo180',['../structsst_1_1basic__blocks_1_1modulators_1_1FXModControl.html#af2598a067e675a34e0292427201703c9',1,'sst::basic_blocks::modulators::FXModControl']]],
+  ['valuetoalternatestring_15',['valueToAlternateString',['../structsst_1_1basic__blocks_1_1params_1_1ParamMetaData.html#a397942380339543581ed8d60c39718fe',1,'sst::basic_blocks::params::ParamMetaData']]],
+  ['valuetostring_16',['valueToString',['../structsst_1_1basic__blocks_1_1params_1_1ParamMetaData.html#ae1d4ee398f822f08c0176cf4b182e1dc',1,'sst::basic_blocks::params::ParamMetaData']]],
+  ['valuetotheb_17',['valueToTheB',['../structsst_1_1basic__blocks_1_1params_1_1ParamMetaData.html#ac5cd3559be2f85dcadb9a4120381914b',1,'sst::basic_blocks::params::ParamMetaData']]],
+  ['valup_18',['valUp',['../structsst_1_1basic__blocks_1_1params_1_1ParamMetaData_1_1ModulationDisplay.html#a4b47c56ec49fa9cc07d7ede1ce3d257f',1,'sst::basic_blocks::params::ParamMetaData::ModulationDisplay']]],
+  ['version_19',['version',['../structsst_1_1basic__blocks_1_1params_1_1ParamMetaData.html#aa38fd391d6e9522074df6743fcd3d323',1,'sst::basic_blocks::params::ParamMetaData']]],
+  ['vu_5fpeak_20',['vu_peak',['../structsst_1_1basic__blocks_1_1dsp_1_1VUPeak.html#a3f47be1deaf6ea40c46e6f2cd47d92e0',1,'sst::basic_blocks::dsp::VUPeak']]],
+  ['vupeak_21',['VUPeak',['../structsst_1_1basic__blocks_1_1dsp_1_1VUPeak.html',1,'VUPeak'],['../structsst_1_1basic__blocks_1_1dsp_1_1VUPeak.html#ae8631e2c4419d3c678322b3cf43b874c',1,'sst::basic_blocks::dsp::VUPeak::VUPeak()']]],
+  ['vupeak_2eh_22',['VUPeak.h',['../VUPeak_8h.html',1,'']]]
 ];

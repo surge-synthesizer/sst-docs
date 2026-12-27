@@ -9,8 +9,9 @@ var searchData=
   ['valuequad_6',['valueQuad',['../structsst_1_1basic__blocks_1_1modulators_1_1FXModControl.html#a9852b5be3fefab3f75439c8ee5f68a72',1,'sst::basic_blocks::modulators::FXModControl']]],
   ['valuequadsse_7',['valueQuadSSE',['../structsst_1_1basic__blocks_1_1modulators_1_1FXModControl.html#a4a3744bd7554358c316bf74b6a8e5fdf',1,'sst::basic_blocks::modulators::FXModControl']]],
   ['valuestereo_8',['valueStereo',['../structsst_1_1basic__blocks_1_1modulators_1_1FXModControl.html#a67550c07eda0b92efab150a3a35c6ff1',1,'sst::basic_blocks::modulators::FXModControl']]],
-  ['valuetoalternatestring_9',['valueToAlternateString',['../structsst_1_1basic__blocks_1_1params_1_1ParamMetaData.html#a397942380339543581ed8d60c39718fe',1,'sst::basic_blocks::params::ParamMetaData']]],
-  ['valuetostring_10',['valueToString',['../structsst_1_1basic__blocks_1_1params_1_1ParamMetaData.html#ae1d4ee398f822f08c0176cf4b182e1dc',1,'sst::basic_blocks::params::ParamMetaData']]],
-  ['valuetotheb_11',['valueToTheB',['../structsst_1_1basic__blocks_1_1params_1_1ParamMetaData.html#ac5cd3559be2f85dcadb9a4120381914b',1,'sst::basic_blocks::params::ParamMetaData']]],
-  ['vupeak_12',['VUPeak',['../structsst_1_1basic__blocks_1_1dsp_1_1VUPeak.html#ae8631e2c4419d3c678322b3cf43b874c',1,'sst::basic_blocks::dsp::VUPeak']]]
+  ['valuestereo180_9',['valueStereo180',['../structsst_1_1basic__blocks_1_1modulators_1_1FXModControl.html#af2598a067e675a34e0292427201703c9',1,'sst::basic_blocks::modulators::FXModControl']]],
+  ['valuetoalternatestring_10',['valueToAlternateString',['../structsst_1_1basic__blocks_1_1params_1_1ParamMetaData.html#a397942380339543581ed8d60c39718fe',1,'sst::basic_blocks::params::ParamMetaData']]],
+  ['valuetostring_11',['valueToString',['../structsst_1_1basic__blocks_1_1params_1_1ParamMetaData.html#ae1d4ee398f822f08c0176cf4b182e1dc',1,'sst::basic_blocks::params::ParamMetaData']]],
+  ['valuetotheb_12',['valueToTheB',['../structsst_1_1basic__blocks_1_1params_1_1ParamMetaData.html#ac5cd3559be2f85dcadb9a4120381914b',1,'sst::basic_blocks::params::ParamMetaData']]],
+  ['vupeak_13',['VUPeak',['../structsst_1_1basic__blocks_1_1dsp_1_1VUPeak.html#ae8631e2c4419d3c678322b3cf43b874c',1,'sst::basic_blocks::dsp::VUPeak']]]
 ];

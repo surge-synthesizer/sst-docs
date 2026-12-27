@@ -131,6 +131,8 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:adcb961551844d16e661560eac8387a72" id="r_adcb961551844d16e661560eac8387a72"><td class="memItemLeft" align="right" valign="top">float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#adcb961551844d16e661560eac8387a72">nextValueInBlock</a> ()</td></tr>
 <tr class="memitem:a67550c07eda0b92efab150a3a35c6ff1" id="r_a67550c07eda0b92efab150a3a35c6ff1"><td class="memItemLeft" align="right" valign="top">std::array&lt; float, 2 &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a67550c07eda0b92efab150a3a35c6ff1">valueStereo</a> () const noexcept</td></tr>
 <tr class="memitem:a0c42a3b99e60fa02f631e11eb50b700c" id="r_a0c42a3b99e60fa02f631e11eb50b700c"><td class="memItemLeft" align="right" valign="top">std::array&lt; float, 2 &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a0c42a3b99e60fa02f631e11eb50b700c">nextStereoValueInBlock</a> ()</td></tr>
+<tr class="memitem:af2598a067e675a34e0292427201703c9" id="r_af2598a067e675a34e0292427201703c9"><td class="memItemLeft" align="right" valign="top">std::array&lt; float, 2 &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af2598a067e675a34e0292427201703c9">valueStereo180</a> () const noexcept</td></tr>
+<tr class="memitem:a5e47a281dd304103ed03403c2a997411" id="r_a5e47a281dd304103ed03403c2a997411"><td class="memItemLeft" align="right" valign="top">std::array&lt; float, 2 &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a5e47a281dd304103ed03403c2a997411">nextStereo180ValueInBlock</a> ()</td></tr>
 <tr class="memitem:a9852b5be3fefab3f75439c8ee5f68a72" id="r_a9852b5be3fefab3f75439c8ee5f68a72"><td class="memItemLeft" align="right" valign="top">std::array&lt; float, 4 &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a9852b5be3fefab3f75439c8ee5f68a72">valueQuad</a> () const noexcept</td></tr>
 <tr class="memitem:a38f81a67238a42ac1753f27857aae33c" id="r_a38f81a67238a42ac1753f27857aae33c"><td class="memItemLeft" align="right" valign="top">std::array&lt; float, 4 &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a38f81a67238a42ac1753f27857aae33c">nextQuadValueInBlock</a> ()</td></tr>
 <tr class="memitem:a4a3744bd7554358c316bf74b6a8e5fdf" id="r_a4a3744bd7554358c316bf74b6a8e5fdf"><td class="memItemLeft" align="right" valign="top"><a class="el" href="setup_8h.html#a298583abc774cf6ab0874a33658faf3a">SIMD_M128</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a4a3744bd7554358c316bf74b6a8e5fdf">valueQuadSSE</a> () const noexcept</td></tr>
@@ -405,6 +407,58 @@ template&lt;int blockSize, <a class="el" href="namespacesst_1_1basic__blocks_1_1
 
 </div>
 </div>
+<a id="af2598a067e675a34e0292427201703c9" name="af2598a067e675a34e0292427201703c9"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af2598a067e675a34e0292427201703c9">&#9670;&#160;</a></span>valueStereo180()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;int blockSize, <a class="el" href="namespacesst_1_1basic__blocks_1_1modulators.html#ab1dcb13cd20aa56c093fb42d1b0f9756">RandomBehavior</a> RB = rnd_dual_stereo, bool externalSineTable = false&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::array&lt; float, 2 &gt; valueStereo180 </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="reference">References <a class="el" href="namespacesst_1_1basic__blocks_1_1modulators.html#ab1dcb13cd20aa56c093fb42d1b0f9756a214dbf105bf934144193b647c3154496">sst::basic_blocks::modulators::rnd_dual_stereo</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="#a5e47a281dd304103ed03403c2a997411">nextStereo180ValueInBlock()</a>.</p>
+
+</div>
+</div>
+<a id="a5e47a281dd304103ed03403c2a997411" name="a5e47a281dd304103ed03403c2a997411"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5e47a281dd304103ed03403c2a997411">&#9670;&#160;</a></span>nextStereo180ValueInBlock()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;int blockSize, <a class="el" href="namespacesst_1_1basic__blocks_1_1modulators.html#ab1dcb13cd20aa56c093fb42d1b0f9756">RandomBehavior</a> RB = rnd_dual_stereo, bool externalSineTable = false&gt; </div>
+      <table class="memname">
+        <tr>
+          <td class="memname">std::array&lt; float, 2 &gt; nextStereo180ValueInBlock </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="reference">References <a class="el" href="#a2e9c5136d19b1a95fc427e0852deab5c">process()</a>, and <a class="el" href="#af2598a067e675a34e0292427201703c9">valueStereo180()</a>.</p>
+
+</div>
+</div>
 <a id="a9852b5be3fefab3f75439c8ee5f68a72" name="a9852b5be3fefab3f75439c8ee5f68a72"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a9852b5be3fefab3f75439c8ee5f68a72">&#9670;&#160;</a></span>valueQuad()</h2>
 
@@ -524,7 +578,7 @@ template&lt;int blockSize, <a class="el" href="namespacesst_1_1basic__blocks_1_1
       </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="#a38f81a67238a42ac1753f27857aae33c">nextQuadValueInBlock()</a>, <a class="el" href="#ab3a3a07d98e2de11d5a34a4b55bdfc00">nextQuadValueInBlockSSE()</a>, <a class="el" href="#a0c42a3b99e60fa02f631e11eb50b700c">nextStereoValueInBlock()</a>, and <a class="el" href="#adcb961551844d16e661560eac8387a72">nextValueInBlock()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="#a38f81a67238a42ac1753f27857aae33c">nextQuadValueInBlock()</a>, <a class="el" href="#ab3a3a07d98e2de11d5a34a4b55bdfc00">nextQuadValueInBlockSSE()</a>, <a class="el" href="#a5e47a281dd304103ed03403c2a997411">nextStereo180ValueInBlock()</a>, <a class="el" href="#a0c42a3b99e60fa02f631e11eb50b700c">nextStereoValueInBlock()</a>, and <a class="el" href="#adcb961551844d16e661560eac8387a72">nextValueInBlock()</a>.</p>
 
 </div>
 </div>
