@@ -99,13 +99,15 @@ $(function() {
 <a href="#namespaces">Namespaces</a> &#124;
 <a href="#nested-classes">Classes</a> &#124;
 <a href="#concepts">Concepts</a> &#124;
-<a href="#typedef-members">Typedefs</a>  </div>
+<a href="#typedef-members">Typedefs</a> &#124;
+<a href="#enum-members">Enumerations</a>  </div>
   <div class="headertitle"><div class="title">sst::basic_blocks::tables Namespace Reference</div></div>
 </div><!--header-->
 <div class="contents">
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-namespaces" class="groupheader"><a id="namespaces" name="namespaces"></a>
 Namespaces</h2></td></tr>
+<tr class="memitem:lut_5Ffunctions" id="r_lut_5Ffunctions"><td class="memItemLeft" align="right" valign="top">namespace &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacesst_1_1basic__blocks_1_1tables_1_1lut__functions.html">lut_functions</a></td></tr>
 <tr class="memitem:temposync" id="r_temposync"><td class="memItemLeft" align="right" valign="top">namespace &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacesst_1_1basic__blocks_1_1tables_1_1temposync.html">temposync</a></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-nested-classes" class="groupheader"><a id="nested-classes" name="nested-classes"></a>
@@ -115,6 +117,7 @@ Classes</h2></td></tr>
 <tr class="memitem:ExpTimeProvider" id="r_ExpTimeProvider"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structsst_1_1basic__blocks_1_1tables_1_1ExpTimeProvider.html">ExpTimeProvider</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight"><a class="el" href="structsst_1_1basic__blocks_1_1tables_1_1ExpTimeProvider.html" title="ExpTimeProvider provides a lookup table for converting a 0..1 parameter into a time value using the e...">ExpTimeProvider</a> provides a lookup table for converting a 0..1 parameter into a time value using the exponential mapping:  <a href="structsst_1_1basic__blocks_1_1tables_1_1ExpTimeProvider.html#details">More...</a><br /></td></tr>
 <tr class="memitem:TwentyFiveSecondExpConstants" id="r_TwentyFiveSecondExpConstants"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structsst_1_1basic__blocks_1_1tables_1_1TwentyFiveSecondExpConstants.html">TwentyFiveSecondExpConstants</a></td></tr>
+<tr class="memitem:GenericLinearLUT" id="r_GenericLinearLUT"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structsst_1_1basic__blocks_1_1tables_1_1GenericLinearLUT.html">GenericLinearLUT</a></td></tr>
 <tr class="memitem:SimpleSineProvider" id="r_SimpleSineProvider"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structsst_1_1basic__blocks_1_1tables_1_1SimpleSineProvider.html">SimpleSineProvider</a></td></tr>
 <tr class="memitem:SurgeSincTableProvider" id="r_SurgeSincTableProvider"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structsst_1_1basic__blocks_1_1tables_1_1SurgeSincTableProvider.html">SurgeSincTableProvider</a></td></tr>
 <tr class="memitem:ShortcircuitSincTableProvider" id="r_ShortcircuitSincTableProvider"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structsst_1_1basic__blocks_1_1tables_1_1ShortcircuitSincTableProvider.html">ShortcircuitSincTableProvider</a></td></tr>
@@ -129,6 +132,19 @@ Concepts</h2></td></tr>
 <tr class="heading"><td colspan="2"><h2 id="header-typedef-members" class="groupheader"><a id="typedef-members" name="typedef-members"></a>
 Typedefs</h2></td></tr>
 <tr class="memitem:a4fcca6c63c87ad26d3b024575fc6bf5c" id="r_a4fcca6c63c87ad26d3b024575fc6bf5c"><td class="memItemLeft" align="right" valign="top">using&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a4fcca6c63c87ad26d3b024575fc6bf5c">TwentyFiveSecondExpTable</a> = <a class="el" href="structsst_1_1basic__blocks_1_1tables_1_1ExpTimeProvider.html">ExpTimeProvider</a>&lt;<a class="el" href="structsst_1_1basic__blocks_1_1tables_1_1TwentyFiveSecondExpConstants.html">TwentyFiveSecondExpConstants</a>&gt;</td></tr>
+<tr class="memitem:a6f26c39e2a463f10c62b1cb8bcd3fb43" id="r_a6f26c39e2a463f10c62b1cb8bcd3fb43"><td class="memTemplParams" colspan="2">template&lt;size_t N&gt; </td></tr>
+<tr class="memitem:a6f26c39e2a463f10c62b1cb8bcd3fb43 template"><td class="memItemLeft" align="right" valign="top">using&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a6f26c39e2a463f10c62b1cb8bcd3fb43">Sin01PhaseLUT</a> = <a class="el" href="structsst_1_1basic__blocks_1_1tables_1_1GenericLinearLUT.html">GenericLinearLUT</a>&lt;N, <a class="el" href="structsst_1_1basic__blocks_1_1tables_1_1lut__functions_1_1Sin01Phase.html">lut_functions::Sin01Phase</a>&gt;</td></tr>
+<tr class="memitem:a8e9d045f30c9d8a70e1fe2abe0777fb6" id="r_a8e9d045f30c9d8a70e1fe2abe0777fb6"><td class="memTemplParams" colspan="2">template&lt;size_t N&gt; </td></tr>
+<tr class="memitem:a8e9d045f30c9d8a70e1fe2abe0777fb6 template"><td class="memItemLeft" align="right" valign="top">using&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a8e9d045f30c9d8a70e1fe2abe0777fb6">SinRadiansLUT</a> = <a class="el" href="structsst_1_1basic__blocks_1_1tables_1_1GenericLinearLUT.html">GenericLinearLUT</a>&lt;N, <a class="el" href="structsst_1_1basic__blocks_1_1tables_1_1lut__functions_1_1SinRadians.html">lut_functions::SinRadians</a>&gt;</td></tr>
+<tr class="memitem:a666bf652e14a057037592f6237608fc9" id="r_a666bf652e14a057037592f6237608fc9"><td class="memTemplParams" colspan="2">template&lt;size_t N, int Sigmas = 4&gt; </td></tr>
+<tr class="memitem:a666bf652e14a057037592f6237608fc9 template"><td class="memItemLeft" align="right" valign="top">using&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a666bf652e14a057037592f6237608fc9">GaussianLUT</a> = <a class="el" href="structsst_1_1basic__blocks_1_1tables_1_1GenericLinearLUT.html">GenericLinearLUT</a>&lt;N, <a class="el" href="structsst_1_1basic__blocks_1_1tables_1_1lut__functions_1_1Gaussian.html">lut_functions::Gaussian</a>&lt;Sigmas&gt;&gt;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-enum-members" class="groupheader"><a id="enum-members" name="enum-members"></a>
+Enumerations</h2></td></tr>
+<tr class="memitem:a228d4f3f5f233a90165598bd1e576b5e" id="r_a228d4f3f5f233a90165598bd1e576b5e"><td class="memItemLeft" align="right" valign="top">enum class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a228d4f3f5f233a90165598bd1e576b5e">LUTEnds</a> { <a class="el" href="#a228d4f3f5f233a90165598bd1e576b5eae1c8555fcf0ea2bb648a6fd527d658c0">WRAP</a>
+, <a class="el" href="#a228d4f3f5f233a90165598bd1e576b5ead7d2cf8012f5e74ecbc14c5fa05e1254">HOLD_ENDS</a>
+, <a class="el" href="#a228d4f3f5f233a90165598bd1e576b5ea127e66c16ff327f6bcd8502fe2622d29">ZERO_OUTSIDE</a>
+ }</td></tr>
 </table>
 <a name="doc-typedef-members" id="doc-typedef-members"></a><h2 id="header-doc-typedef-members" class="groupheader">Typedef Documentation</h2>
 <a id="a4fcca6c63c87ad26d3b024575fc6bf5c" name="a4fcca6c63c87ad26d3b024575fc6bf5c"></a>
@@ -142,6 +158,82 @@ Typedefs</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
+
+</div>
+</div>
+<a id="a6f26c39e2a463f10c62b1cb8bcd3fb43" name="a6f26c39e2a463f10c62b1cb8bcd3fb43"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6f26c39e2a463f10c62b1cb8bcd3fb43">&#9670;&#160;</a></span>Sin01PhaseLUT</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;size_t N&gt; </div>
+      <table class="memname">
+        <tr>
+          <td class="memname">using <a class="el" href="#a6f26c39e2a463f10c62b1cb8bcd3fb43">Sin01PhaseLUT</a> = <a class="el" href="structsst_1_1basic__blocks_1_1tables_1_1GenericLinearLUT.html">GenericLinearLUT</a>&lt;N, <a class="el" href="structsst_1_1basic__blocks_1_1tables_1_1lut__functions_1_1Sin01Phase.html">lut_functions::Sin01Phase</a>&gt;</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a8e9d045f30c9d8a70e1fe2abe0777fb6" name="a8e9d045f30c9d8a70e1fe2abe0777fb6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8e9d045f30c9d8a70e1fe2abe0777fb6">&#9670;&#160;</a></span>SinRadiansLUT</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;size_t N&gt; </div>
+      <table class="memname">
+        <tr>
+          <td class="memname">using <a class="el" href="#a8e9d045f30c9d8a70e1fe2abe0777fb6">SinRadiansLUT</a> = <a class="el" href="structsst_1_1basic__blocks_1_1tables_1_1GenericLinearLUT.html">GenericLinearLUT</a>&lt;N, <a class="el" href="structsst_1_1basic__blocks_1_1tables_1_1lut__functions_1_1SinRadians.html">lut_functions::SinRadians</a>&gt;</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a666bf652e14a057037592f6237608fc9" name="a666bf652e14a057037592f6237608fc9"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a666bf652e14a057037592f6237608fc9">&#9670;&#160;</a></span>GaussianLUT</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;size_t N, int Sigmas = 4&gt; </div>
+      <table class="memname">
+        <tr>
+          <td class="memname">using <a class="el" href="#a666bf652e14a057037592f6237608fc9">GaussianLUT</a> = <a class="el" href="structsst_1_1basic__blocks_1_1tables_1_1GenericLinearLUT.html">GenericLinearLUT</a>&lt;N, <a class="el" href="structsst_1_1basic__blocks_1_1tables_1_1lut__functions_1_1Gaussian.html">lut_functions::Gaussian</a>&lt;Sigmas&gt;&gt;</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a name="doc-enum-members" id="doc-enum-members"></a><h2 id="header-doc-enum-members" class="groupheader">Enumeration Type Documentation</h2>
+<a id="a228d4f3f5f233a90165598bd1e576b5e" name="a228d4f3f5f233a90165598bd1e576b5e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a228d4f3f5f233a90165598bd1e576b5e">&#9670;&#160;</a></span>LUTEnds</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">enum class <a class="el" href="#a228d4f3f5f233a90165598bd1e576b5e">LUTEnds</a></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel strong">strong</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<table class="fieldtable">
+<tr><th colspan="2">Enumerator</th></tr><tr><td class="fieldname"><a id="a228d4f3f5f233a90165598bd1e576b5eae1c8555fcf0ea2bb648a6fd527d658c0" name="a228d4f3f5f233a90165598bd1e576b5eae1c8555fcf0ea2bb648a6fd527d658c0"></a>WRAP&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="a228d4f3f5f233a90165598bd1e576b5ead7d2cf8012f5e74ecbc14c5fa05e1254" name="a228d4f3f5f233a90165598bd1e576b5ead7d2cf8012f5e74ecbc14c5fa05e1254"></a>HOLD_ENDS&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="a228d4f3f5f233a90165598bd1e576b5ea127e66c16ff327f6bcd8502fe2622d29" name="a228d4f3f5f233a90165598bd1e576b5ea127e66c16ff327f6bcd8502fe2622d29"></a>ZERO_OUTSIDE&#160;</td><td class="fielddoc"></td></tr>
+</table>
 
 </div>
 </div>

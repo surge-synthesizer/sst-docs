@@ -14,6 +14,7 @@ var searchData=
   ['sst_3a_3abasic_5fblocks_3a_3aparams_3a_3adetail_11',['detail',['../namespacesst_1_1basic__blocks_1_1params_1_1detail.html',1,'sst::basic_blocks::params']]],
   ['sst_3a_3abasic_5fblocks_3a_3asimd_12',['simd',['../namespacesst_1_1basic__blocks_1_1simd.html',1,'sst::basic_blocks']]],
   ['sst_3a_3abasic_5fblocks_3a_3atables_13',['tables',['../namespacesst_1_1basic__blocks_1_1tables.html',1,'sst::basic_blocks']]],
-  ['sst_3a_3abasic_5fblocks_3a_3atables_3a_3atemposync_14',['temposync',['../namespacesst_1_1basic__blocks_1_1tables_1_1temposync.html',1,'sst::basic_blocks::tables']]],
-  ['sst_3a_3abasic_5fblocks_3a_3atables_3a_3atemposync_3a_3adetail_15',['detail',['../namespacesst_1_1basic__blocks_1_1tables_1_1temposync_1_1detail.html',1,'sst::basic_blocks::tables::temposync']]]
+  ['sst_3a_3abasic_5fblocks_3a_3atables_3a_3alut_5ffunctions_14',['lut_functions',['../namespacesst_1_1basic__blocks_1_1tables_1_1lut__functions.html',1,'sst::basic_blocks::tables']]],
+  ['sst_3a_3abasic_5fblocks_3a_3atables_3a_3atemposync_15',['temposync',['../namespacesst_1_1basic__blocks_1_1tables_1_1temposync.html',1,'sst::basic_blocks::tables']]],
+  ['sst_3a_3abasic_5fblocks_3a_3atables_3a_3atemposync_3a_3adetail_16',['detail',['../namespacesst_1_1basic__blocks_1_1tables_1_1temposync_1_1detail.html',1,'sst::basic_blocks::tables::temposync']]]
 ];
