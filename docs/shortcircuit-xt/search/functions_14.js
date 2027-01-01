@@ -61,5 +61,6 @@ var searchData=
   ['updatezoneorgroupindexedmembervalue_58',['updateZoneOrGroupIndexedMemberValue',['../namespacescxt_1_1messaging_1_1client_1_1detail.html#ae11502781e6d2ad26324ae25aa5a7b37',1,'scxt::messaging::client::detail']]],
   ['updatezoneorgroupmembervalue_59',['updateZoneOrGroupMemberValue',['../namespacescxt_1_1messaging_1_1client_1_1detail.html#ac587c0d3c23744bb11e0b5a33355dc4a',1,'scxt::messaging::client::detail']]],
   ['uponelevel_60',['upOneLevel',['../structscxt_1_1ui_1_1app_1_1browser__ui_1_1DriveFSArea.html#aa796bc0c1e998a616ef9ad0fc6718cc0',1,'scxt::ui::app::browser_ui::DriveFSArea']]],
-  ['usesoutputbus_61',['usesOutputBus',['../structscxt_1_1engine_1_1Patch.html#a3593acfa183792579850360902d994c5',1,'scxt::engine::Patch']]]
+  ['userpresets_61',['userPresets',['../namespacescxt_1_1browser_1_1fx__presets.html#aa55308458c60353140330cdfb5ac1650',1,'scxt::browser::fx_presets::userPresets(const fs::path &amp;root, dproc::ProcessorType t)'],['../namespacescxt_1_1browser_1_1fx__presets.html#a6c0961457442e81e314a151bd2d0f767',1,'scxt::browser::fx_presets::userPresets(const fs::path &amp;root, engine::AvailableBusEffects t)'],['../namespacescxt_1_1browser_1_1fx__presets.html#a276fe8fa8718cdd2ba9a2034a9d3c65b',1,'scxt::browser::fx_presets::userPresets(const fs::path &amp;root, dsp::processor::ProcessorType)']]],
+  ['usesoutputbus_62',['usesOutputBus',['../structscxt_1_1engine_1_1Patch.html#a3593acfa183792579850360902d994c5',1,'scxt::engine::Patch']]]
 ];

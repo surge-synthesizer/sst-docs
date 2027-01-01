@@ -6,5 +6,8 @@ var searchData=
   ['filesystem_5fcasesupport_2ecpp_3',['filesystem_casesupport.cpp',['../filesystem__casesupport_8cpp.html',1,'']]],
   ['filesystem_5fcasesupport_2eh_4',['filesystem_casesupport.h',['../filesystem__casesupport_8h.html',1,'']]],
   ['filesystem_5fimport_2eh_5',['filesystem_import.h',['../filesystem__import_8h.html',1,'']]],
-  ['fxslotbearing_2eh_6',['FXSlotBearing.h',['../FXSlotBearing_8h.html',1,'']]]
+  ['fx_5fpresets_2ecpp_6',['fx_presets.cpp',['../fx__presets_8cpp.html',1,'']]],
+  ['fx_5fpresets_2eh_7',['fx_presets.h',['../fx__presets_8h.html',1,'']]],
+  ['fxpresetfiles_2eh_8',['FxPresetFiles.h',['../FxPresetFiles_8h.html',1,'']]],
+  ['fxslotbearing_2eh_9',['FXSlotBearing.h',['../FXSlotBearing_8h.html',1,'']]]
 ];

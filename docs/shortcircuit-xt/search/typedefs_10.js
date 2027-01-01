@@ -10,7 +10,7 @@ var searchData=
   ['savemultipayload_5ft_7',['saveMultiPayload_t',['../namespacescxt_1_1messaging_1_1client.html#abd742dc45590b1e56f431a1a6869c38f',1,'scxt::messaging::client']]],
   ['savepartpayload_5ft_8',['savePartPayload_t',['../namespacescxt_1_1messaging_1_1client.html#a2aeceb7a154e2c01424546ea921c249c',1,'scxt::messaging::client']]],
   ['sclkbmpayload_5ft_9',['sclKbmPayload_t',['../namespacescxt_1_1messaging_1_1client.html#a5b26c06bb182424425e71ce634aca374',1,'scxt::messaging::client']]],
-  ['scxt_5fvalue_10',['scxt_value',['../namespacescxt_1_1json.html#ac446571383e62306252614eafda63f0c',1,'scxt::json']]],
+  ['scxt_5fvalue_10',['scxt_value',['../namespacescxt_1_1json.html#ac446571383e62306252614eafda63f0c',1,'scxt::json::scxt_value'],['../namespacescxt_1_1browser_1_1fx__presets.html#ac446571383e62306252614eafda63f0c',1,'scxt::browser::fx_presets::scxt_value']]],
   ['section_5ft_11',['section_t',['../structscxt_1_1sfz__support_1_1SFZParser.html#a2aa18da9bb0a12059cd70a89405ec766',1,'scxt::sfz_support::SFZParser']]],
   ['selectedstatemessage_5ft_12',['selectedStateMessage_t',['../namespacescxt_1_1messaging_1_1client.html#a51647e060056b894530b58087698c4b1',1,'scxt::messaging::client']]],
   ['selectedzones_5ft_13',['selectedZones_t',['../structscxt_1_1selection_1_1SelectionManager.html#a021ed9ebefe1a4392cfe832bff1e9e09',1,'scxt::selection::SelectionManager']]],

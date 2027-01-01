@@ -208,6 +208,7 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:aa12ccf209461cd189eed430d9f2d2e7a" id="r_aa12ccf209461cd189eed430d9f2d2e7a"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aa12ccf209461cd189eed430d9f2d2e7a">processorBypassToggled</a> (int which)</td></tr>
 <tr class="memitem:a70813794c6dc73fbd5150da4f2b5e558" id="r_a70813794c6dc73fbd5150da4f2b5e558"><td class="memItemLeft" align="right" valign="top">std::function&lt; void()&gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a70813794c6dc73fbd5150da4f2b5e558">makeComingSoon</a> (const std::string &amp;feature=&quot;This feature&quot;)</td></tr>
 <tr class="memitem:a50b34a83bb055183bd11e882c6e6cf48" id="r_a50b34a83bb055183bd11e882c6e6cf48"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a50b34a83bb055183bd11e882c6e6cf48">promptOKCancel</a> (const std::string &amp;title, const std::string &amp;message, std::function&lt; void()&gt; onOK, std::function&lt; void()&gt; onCancel=[]() {})</td></tr>
+<tr class="memitem:a20f7eec6446fc7ad5a01d8f285194f44" id="r_a20f7eec6446fc7ad5a01d8f285194f44"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a20f7eec6446fc7ad5a01d8f285194f44">promptYesNo</a> (const std::string &amp;title, const std::string &amp;message, std::function&lt; void()&gt; onYes, std::function&lt; void()&gt; onNo=[]() {})</td></tr>
 <tr class="memitem:a43fe41d677a286de535c25e87eaf5b6b" id="r_a43fe41d677a286de535c25e87eaf5b6b"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a43fe41d677a286de535c25e87eaf5b6b">displayError</a> (const std::string &amp;title, const std::string &amp;message)</td></tr>
 <tr class="memitem:aaee4b337a9e4e190184f440b1b68ab21" id="r_aaee4b337a9e4e190184f440b1b68ab21"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aaee4b337a9e4e190184f440b1b68ab21">keyPressed</a> (const juce::KeyPress &amp;key) override</td></tr>
 <tr class="memitem:a7f99405e658aa71e9671b3fc9a8ae670" id="r_a7f99405e658aa71e9671b3fc9a8ae670"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a7f99405e658aa71e9671b3fc9a8ae670">handleGlobalKeyCommand</a> (<a class="el" href="namespacescxt_1_1ui_1_1app.html#a84db4db89f72ceb0a07e95474bf5cd6a">KeyCommands</a> command)</td></tr>
@@ -1984,6 +1985,39 @@ Protected Member Functions</h2></td></tr>
 
 </div>
 </div>
+<a id="a20f7eec6446fc7ad5a01d8f285194f44" name="a20f7eec6446fc7ad5a01d8f285194f44"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a20f7eec6446fc7ad5a01d8f285194f44">&#9670;&#160;</a></span>promptYesNo()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void promptYesNo </td>
+          <td>(</td>
+          <td class="paramtype">const std::string &amp;</td>          <td class="paramname"><span class="paramname"><em>title</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const std::string &amp;</td>          <td class="paramname"><span class="paramname"><em>message</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">std::function&lt; void()&gt;</td>          <td class="paramname"><span class="paramname"><em>onYes</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">std::function&lt; void()&gt;</td>          <td class="paramname"><span class="paramname"><em>onNo</em></span><span class="paramdefsep"> = </span><span class="paramdefval">[]()&#160;{}</span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="reference">Referenced by <a class="el" href="namespacescxt_1_1ui_1_1app_1_1shared.html#ab1e8a3dc3ab3b96629097b05ce9f365a">scxt::ui::app::shared::confirmFxChange()</a>.</p>
+
+</div>
+</div>
 <a id="a43fe41d677a286de535c25e87eaf5b6b" name="a43fe41d677a286de535c25e87eaf5b6b"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a43fe41d677a286de535c25e87eaf5b6b">&#9670;&#160;</a></span>displayError()</h2>
 
@@ -2305,7 +2339,7 @@ template&lt;typename A&gt; </div>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="#ae5e7b91083cfb0cc4ea6eb53ccc7bf92">addUIThemesMenu()</a>, <a class="el" href="structscxt_1_1ui_1_1app_1_1KeyBindings.html#a08943765f5655c99fe84eb22690af015">KeyBindings::KeyBindings()</a>, <a class="el" href="#aaf435c5e56eefc34bf7bf6a8c0b8ab2b">promptForLoadTheme()</a>, <a class="el" href="#aae5b9def162bf4a62f5d71b0744ea950">promptForSaveTheme()</a>, and <a class="el" href="#ad95b205c245a10f77432fa6c9ceb282b">SCXTEditor()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="#ae5e7b91083cfb0cc4ea6eb53ccc7bf92">addUIThemesMenu()</a>, <a class="el" href="namespacescxt_1_1ui_1_1app_1_1shared.html#abc99d2b52af9582ca7f260e58eef03bb">scxt::ui::app::shared::chooseFxPresetToLoad()</a>, <a class="el" href="namespacescxt_1_1ui_1_1app_1_1shared.html#a754c26dac91066b30c70a87c8852345e">scxt::ui::app::shared::chooseFxPresetToSave()</a>, <a class="el" href="structscxt_1_1ui_1_1app_1_1KeyBindings.html#a08943765f5655c99fe84eb22690af015">KeyBindings::KeyBindings()</a>, <a class="el" href="#aaf435c5e56eefc34bf7bf6a8c0b8ab2b">promptForLoadTheme()</a>, <a class="el" href="#aae5b9def162bf4a62f5d71b0744ea950">promptForSaveTheme()</a>, and <a class="el" href="#ad95b205c245a10f77432fa6c9ceb282b">SCXTEditor()</a>.</p>
 
 </div>
 </div>
@@ -3338,7 +3372,7 @@ template&lt;typename A&gt; </div>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="#a1e8e080567df7c91bacaa36e4b93e3dc">promptForLoadInstrumentIntoSelectedPart()</a>, <a class="el" href="#a781b16809e68e819e0a2586d012c496c">promptForLoadKBM()</a>, <a class="el" href="#a290364fbf812848d9b7a849b9c38fc63">promptForLoadSamples()</a>, <a class="el" href="#adf00a5133102b2aefc8f2f7b77ade743">promptForLoadSCL()</a>, <a class="el" href="#aaf435c5e56eefc34bf7bf6a8c0b8ab2b">promptForLoadTheme()</a>, and <a class="el" href="#aae5b9def162bf4a62f5d71b0744ea950">promptForSaveTheme()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="namespacescxt_1_1ui_1_1app_1_1shared.html#abc99d2b52af9582ca7f260e58eef03bb">scxt::ui::app::shared::chooseFxPresetToLoad()</a>, <a class="el" href="namespacescxt_1_1ui_1_1app_1_1shared.html#a754c26dac91066b30c70a87c8852345e">scxt::ui::app::shared::chooseFxPresetToSave()</a>, <a class="el" href="#a1e8e080567df7c91bacaa36e4b93e3dc">promptForLoadInstrumentIntoSelectedPart()</a>, <a class="el" href="#a781b16809e68e819e0a2586d012c496c">promptForLoadKBM()</a>, <a class="el" href="#a290364fbf812848d9b7a849b9c38fc63">promptForLoadSamples()</a>, <a class="el" href="#adf00a5133102b2aefc8f2f7b77ade743">promptForLoadSCL()</a>, <a class="el" href="#aaf435c5e56eefc34bf7bf6a8c0b8ab2b">promptForLoadTheme()</a>, and <a class="el" href="#aae5b9def162bf4a62f5d71b0744ea950">promptForSaveTheme()</a>.</p>
 
 </div>
 </div>

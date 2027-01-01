@@ -203,8 +203,9 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:aa871aa958cb921d9d2b565ffb38b3eee" id="r_aa871aa958cb921d9d2b565ffb38b3eee"><td class="memItemLeft" align="right" valign="top">std::string&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aa871aa958cb921d9d2b565ffb38b3eee">getErrorString</a> () const</td></tr>
 <tr class="memitem:a52e6029cf9f5f7cb7ef4357ceced7366" id="r_a52e6029cf9f5f7cb7ef4357ceced7366"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a52e6029cf9f5f7cb7ef4357ceced7366">sanitizeMeta</a> ()</td></tr>
 <tr class="memitem:a842642423340ec7ba50683ee41e7fb2d" id="r_a842642423340ec7ba50683ee41e7fb2d"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a842642423340ec7ba50683ee41e7fb2d">init_grains</a> ()</td></tr>
-<tr class="memitem:a2f36c6bd1e2cb8c2fb7700b3e02323d9" id="r_a2f36c6bd1e2cb8c2fb7700b3e02323d9"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a2f36c6bd1e2cb8c2fb7700b3e02323d9">allocateI16</a> (int Channel, int Samples)</td></tr>
-<tr class="memitem:ade0a9d114e674920602962fa587dd33d" id="r_ade0a9d114e674920602962fa587dd33d"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ade0a9d114e674920602962fa587dd33d">allocateF32</a> (int Channel, int Samples)</td></tr>
+<tr class="memitem:a15b0945f9bf3192c918c9407ba3b4a7e" id="r_a15b0945f9bf3192c918c9407ba3b4a7e"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a15b0945f9bf3192c918c9407ba3b4a7e">freeSampleData</a> (int Channel)</td></tr>
+<tr class="memitem:a2b74089e05dc82b9c02b45b81aebee19" id="r_a2b74089e05dc82b9c02b45b81aebee19"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a2b74089e05dc82b9c02b45b81aebee19">allocateI16</a> (int Channel, int64_t Samples)</td></tr>
+<tr class="memitem:ad1cd5194df8398fca6947716a1e70fc0" id="r_ad1cd5194df8398fca6947716a1e70fc0"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ad1cd5194df8398fca6947716a1e70fc0">allocateF32</a> (int Channel, int64_t Samples)</td></tr>
 <tr class="memitem:a6eb706df5cfb7cdaac2a1814895d3113" id="r_a6eb706df5cfb7cdaac2a1814895d3113"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a6eb706df5cfb7cdaac2a1814895d3113">load_data_ui8</a> (int channel, void *data, unsigned int samplesize, unsigned int stride)</td></tr>
 <tr class="memitem:a0a7a064f79fc54a39a290672159f4444" id="r_a0a7a064f79fc54a39a290672159f4444"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a0a7a064f79fc54a39a290672159f4444">load_data_i8</a> (int channel, void *data, unsigned int samplesize, unsigned int stride)</td></tr>
 <tr class="memitem:abb7897f4d31b6c2a864e02070478acaa" id="r_abb7897f4d31b6c2a864e02070478acaa"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#abb7897f4d31b6c2a864e02070478acaa">load_data_i16</a> (int channel, void *data, unsigned int samplesize, unsigned int stride)</td></tr>
@@ -1260,11 +1261,35 @@ Additional Inherited Members</h2></td></tr>
 
 </div>
 </div>
-<a id="a2f36c6bd1e2cb8c2fb7700b3e02323d9" name="a2f36c6bd1e2cb8c2fb7700b3e02323d9"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a2f36c6bd1e2cb8c2fb7700b3e02323d9">&#9670;&#160;</a></span>allocateI16()</h2>
+<a id="a15b0945f9bf3192c918c9407ba3b4a7e" name="a15b0945f9bf3192c918c9407ba3b4a7e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a15b0945f9bf3192c918c9407ba3b4a7e">&#9670;&#160;</a></span>freeSampleData()</h2>
 
 <div class="memitem">
 <div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void freeSampleData </td>
+          <td>(</td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>Channel</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="reference">References <a class="el" href="#a9c47eedcffc3a50e34e61ecfcce05100">sampleData</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="#ad1cd5194df8398fca6947716a1e70fc0">allocateF32()</a>, and <a class="el" href="#a2b74089e05dc82b9c02b45b81aebee19">allocateI16()</a>.</p>
+
+</div>
+</div>
+<a id="a2b74089e05dc82b9c02b45b81aebee19" name="a2b74089e05dc82b9c02b45b81aebee19"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2b74089e05dc82b9c02b45b81aebee19">&#9670;&#160;</a></span>allocateI16()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
       <table class="memname">
         <tr>
           <td class="memname">bool allocateI16 </td>
@@ -1274,22 +1299,30 @@ Additional Inherited Members</h2></td></tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>Samples</em></span>&#160;)</td>
+          <td class="paramtype">int64_t</td>          <td class="paramname"><span class="paramname"><em>Samples</em></span>&#160;)</td>
         </tr>
       </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel nodiscard">nodiscard</span></span>  </td>
+  </tr>
+</table>
 </div><div class="memdoc">
 
-<p class="reference">References <a class="el" href="#a1c8b18f3d81c2eb76de467806f5962efa844aea818b750799f7dfce50284f717f">BD_I16</a>, and <a class="el" href="#a9c47eedcffc3a50e34e61ecfcce05100">sampleData</a>.</p>
+<p class="reference">References <a class="el" href="#a1c8b18f3d81c2eb76de467806f5962efa844aea818b750799f7dfce50284f717f">BD_I16</a>, <a class="el" href="#a15b0945f9bf3192c918c9407ba3b4a7e">freeSampleData()</a>, and <a class="el" href="#a9c47eedcffc3a50e34e61ecfcce05100">sampleData</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="#abb7897f4d31b6c2a864e02070478acaa">load_data_i16()</a>, <a class="el" href="#aa200bb549294f784db86e4f8e7abda99">load_data_i16BE()</a>, <a class="el" href="#a0a7a064f79fc54a39a290672159f4444">load_data_i8()</a>, and <a class="el" href="#a6eb706df5cfb7cdaac2a1814895d3113">load_data_ui8()</a>.</p>
 
 </div>
 </div>
-<a id="ade0a9d114e674920602962fa587dd33d" name="ade0a9d114e674920602962fa587dd33d"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ade0a9d114e674920602962fa587dd33d">&#9670;&#160;</a></span>allocateF32()</h2>
+<a id="ad1cd5194df8398fca6947716a1e70fc0" name="ad1cd5194df8398fca6947716a1e70fc0"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad1cd5194df8398fca6947716a1e70fc0">&#9670;&#160;</a></span>allocateF32()</h2>
 
 <div class="memitem">
 <div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
       <table class="memname">
         <tr>
           <td class="memname">bool allocateF32 </td>
@@ -1299,12 +1332,17 @@ Additional Inherited Members</h2></td></tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>Samples</em></span>&#160;)</td>
+          <td class="paramtype">int64_t</td>          <td class="paramname"><span class="paramname"><em>Samples</em></span>&#160;)</td>
         </tr>
       </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel nodiscard">nodiscard</span></span>  </td>
+  </tr>
+</table>
 </div><div class="memdoc">
 
-<p class="reference">References <a class="el" href="#a19239b66ec52ebeddd79a851fbaedd4d">BD_F32</a>, and <a class="el" href="#a9c47eedcffc3a50e34e61ecfcce05100">sampleData</a>.</p>
+<p class="reference">References <a class="el" href="#a19239b66ec52ebeddd79a851fbaedd4d">BD_F32</a>, <a class="el" href="#a15b0945f9bf3192c918c9407ba3b4a7e">freeSampleData()</a>, and <a class="el" href="#a9c47eedcffc3a50e34e61ecfcce05100">sampleData</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="#a2ba56ec1d997b841fe0761237ee09c01">load_data_f32()</a>, <a class="el" href="#a4739891a8aae0ca6ce2e7044ac6e7922">load_data_f32BE()</a>, <a class="el" href="#ae3fe8918046951e4958450c6355eaf56">load_data_f64()</a>, <a class="el" href="#a9c7d0c0845cac4214de4af7905d17168">load_data_f64BE()</a>, <a class="el" href="#a2646e9f03627dde205937e6f1c522fc9">load_data_i24()</a>, <a class="el" href="#acfc0cccbcc3a7776d711872c2b2e2e87">load_data_i24BE()</a>, <a class="el" href="#a994fadba5c892d6d87363a1f2b908927">load_data_i32()</a>, and <a class="el" href="#a28d49a811cca57465abd4e4233af1879">load_data_i32BE()</a>.</p>
 
@@ -1339,7 +1377,7 @@ Additional Inherited Members</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">References <a class="el" href="#a2f36c6bd1e2cb8c2fb7700b3e02323d9">allocateI16()</a>, and <a class="el" href="#a47b1b72e0a9381ff047f07e259de4411">GetSamplePtrI16()</a>.</p>
+<p class="reference">References <a class="el" href="#a2b74089e05dc82b9c02b45b81aebee19">allocateI16()</a>, and <a class="el" href="#a47b1b72e0a9381ff047f07e259de4411">GetSamplePtrI16()</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="#ab6df1e060a8e485ed793298bc1490dde">parse_riff_wave()</a>.</p>
 
@@ -1374,7 +1412,7 @@ Additional Inherited Members</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">References <a class="el" href="#a2f36c6bd1e2cb8c2fb7700b3e02323d9">allocateI16()</a>, and <a class="el" href="#a47b1b72e0a9381ff047f07e259de4411">GetSamplePtrI16()</a>.</p>
+<p class="reference">References <a class="el" href="#a2b74089e05dc82b9c02b45b81aebee19">allocateI16()</a>, and <a class="el" href="#a47b1b72e0a9381ff047f07e259de4411">GetSamplePtrI16()</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="#a072bd655324ff507c2928595f6ca1591">parse_aiff()</a>.</p>
 
@@ -1409,7 +1447,7 @@ Additional Inherited Members</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">References <a class="el" href="#a2f36c6bd1e2cb8c2fb7700b3e02323d9">allocateI16()</a>, and <a class="el" href="#a47b1b72e0a9381ff047f07e259de4411">GetSamplePtrI16()</a>.</p>
+<p class="reference">References <a class="el" href="#a2b74089e05dc82b9c02b45b81aebee19">allocateI16()</a>, and <a class="el" href="#a47b1b72e0a9381ff047f07e259de4411">GetSamplePtrI16()</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="#a89451fbc0d55f1436ac6cfae4c5d6d0a">loadFromGIG()</a>, <a class="el" href="#a11e311eb4bfc1acbd3d19a46c7f12199">loadFromSF2()</a>, <a class="el" href="#a072bd655324ff507c2928595f6ca1591">parse_aiff()</a>, and <a class="el" href="#ab6df1e060a8e485ed793298bc1490dde">parse_riff_wave()</a>.</p>
 
@@ -1444,7 +1482,7 @@ Additional Inherited Members</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">References <a class="el" href="#a2f36c6bd1e2cb8c2fb7700b3e02323d9">allocateI16()</a>, and <a class="el" href="#a47b1b72e0a9381ff047f07e259de4411">GetSamplePtrI16()</a>.</p>
+<p class="reference">References <a class="el" href="#a2b74089e05dc82b9c02b45b81aebee19">allocateI16()</a>, and <a class="el" href="#a47b1b72e0a9381ff047f07e259de4411">GetSamplePtrI16()</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="#a072bd655324ff507c2928595f6ca1591">parse_aiff()</a>.</p>
 
@@ -1479,7 +1517,7 @@ Additional Inherited Members</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">References <a class="el" href="#ade0a9d114e674920602962fa587dd33d">allocateF32()</a>, and <a class="el" href="#a71ddc1e578fdb71651691eb2ad994805">GetSamplePtrF32()</a>.</p>
+<p class="reference">References <a class="el" href="#ad1cd5194df8398fca6947716a1e70fc0">allocateF32()</a>, and <a class="el" href="#a71ddc1e578fdb71651691eb2ad994805">GetSamplePtrF32()</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="#a11e311eb4bfc1acbd3d19a46c7f12199">loadFromSF2()</a>, <a class="el" href="#a072bd655324ff507c2928595f6ca1591">parse_aiff()</a>, and <a class="el" href="#ab6df1e060a8e485ed793298bc1490dde">parse_riff_wave()</a>.</p>
 
@@ -1514,7 +1552,7 @@ Additional Inherited Members</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">References <a class="el" href="#ade0a9d114e674920602962fa587dd33d">allocateF32()</a>, and <a class="el" href="#a71ddc1e578fdb71651691eb2ad994805">GetSamplePtrF32()</a>.</p>
+<p class="reference">References <a class="el" href="#ad1cd5194df8398fca6947716a1e70fc0">allocateF32()</a>, and <a class="el" href="#a71ddc1e578fdb71651691eb2ad994805">GetSamplePtrF32()</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="#a072bd655324ff507c2928595f6ca1591">parse_aiff()</a>.</p>
 
@@ -1549,7 +1587,7 @@ Additional Inherited Members</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">References <a class="el" href="#ade0a9d114e674920602962fa587dd33d">allocateF32()</a>, and <a class="el" href="#a71ddc1e578fdb71651691eb2ad994805">GetSamplePtrF32()</a>.</p>
+<p class="reference">References <a class="el" href="#ad1cd5194df8398fca6947716a1e70fc0">allocateF32()</a>, and <a class="el" href="#a71ddc1e578fdb71651691eb2ad994805">GetSamplePtrF32()</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="#a072bd655324ff507c2928595f6ca1591">parse_aiff()</a>, and <a class="el" href="#ab6df1e060a8e485ed793298bc1490dde">parse_riff_wave()</a>.</p>
 
@@ -1584,7 +1622,7 @@ Additional Inherited Members</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">References <a class="el" href="#ade0a9d114e674920602962fa587dd33d">allocateF32()</a>, and <a class="el" href="#a71ddc1e578fdb71651691eb2ad994805">GetSamplePtrF32()</a>.</p>
+<p class="reference">References <a class="el" href="#ad1cd5194df8398fca6947716a1e70fc0">allocateF32()</a>, and <a class="el" href="#a71ddc1e578fdb71651691eb2ad994805">GetSamplePtrF32()</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="#a072bd655324ff507c2928595f6ca1591">parse_aiff()</a>.</p>
 
@@ -1619,7 +1657,7 @@ Additional Inherited Members</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">References <a class="el" href="#ade0a9d114e674920602962fa587dd33d">allocateF32()</a>, and <a class="el" href="#a71ddc1e578fdb71651691eb2ad994805">GetSamplePtrF32()</a>.</p>
+<p class="reference">References <a class="el" href="#ad1cd5194df8398fca6947716a1e70fc0">allocateF32()</a>, and <a class="el" href="#a71ddc1e578fdb71651691eb2ad994805">GetSamplePtrF32()</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="#ab6df1e060a8e485ed793298bc1490dde">parse_riff_wave()</a>.</p>
 
@@ -1654,7 +1692,7 @@ Additional Inherited Members</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">References <a class="el" href="#ade0a9d114e674920602962fa587dd33d">allocateF32()</a>, and <a class="el" href="#a71ddc1e578fdb71651691eb2ad994805">GetSamplePtrF32()</a>.</p>
+<p class="reference">References <a class="el" href="#ad1cd5194df8398fca6947716a1e70fc0">allocateF32()</a>, and <a class="el" href="#a71ddc1e578fdb71651691eb2ad994805">GetSamplePtrF32()</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="#ab6df1e060a8e485ed793298bc1490dde">parse_riff_wave()</a>.</p>
 
@@ -1689,7 +1727,7 @@ Additional Inherited Members</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">References <a class="el" href="#ade0a9d114e674920602962fa587dd33d">allocateF32()</a>, and <a class="el" href="#a71ddc1e578fdb71651691eb2ad994805">GetSamplePtrF32()</a>.</p>
+<p class="reference">References <a class="el" href="#ad1cd5194df8398fca6947716a1e70fc0">allocateF32()</a>, and <a class="el" href="#a71ddc1e578fdb71651691eb2ad994805">GetSamplePtrF32()</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="#a072bd655324ff507c2928595f6ca1591">parse_aiff()</a>.</p>
 
@@ -1724,7 +1762,7 @@ Additional Inherited Members</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">References <a class="el" href="#ade0a9d114e674920602962fa587dd33d">allocateF32()</a>, and <a class="el" href="#a71ddc1e578fdb71651691eb2ad994805">GetSamplePtrF32()</a>.</p>
+<p class="reference">References <a class="el" href="#ad1cd5194df8398fca6947716a1e70fc0">allocateF32()</a>, and <a class="el" href="#a71ddc1e578fdb71651691eb2ad994805">GetSamplePtrF32()</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="#a072bd655324ff507c2928595f6ca1591">parse_aiff()</a>.</p>
 
@@ -1899,7 +1937,7 @@ Additional Inherited Members</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="#ade0a9d114e674920602962fa587dd33d">allocateF32()</a>, <a class="el" href="#a2f36c6bd1e2cb8c2fb7700b3e02323d9">allocateI16()</a>, <a class="el" href="#a71ddc1e578fdb71651691eb2ad994805">GetSamplePtrF32()</a>, <a class="el" href="#a47b1b72e0a9381ff047f07e259de4411">GetSamplePtrI16()</a>, <a class="el" href="#a072bd655324ff507c2928595f6ca1591">parse_aiff()</a>, and <a class="el" href="#a9874a6b8164422b468d2a947b4c8884e">~Sample()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="#ad1cd5194df8398fca6947716a1e70fc0">allocateF32()</a>, <a class="el" href="#a2b74089e05dc82b9c02b45b81aebee19">allocateI16()</a>, <a class="el" href="#a15b0945f9bf3192c918c9407ba3b4a7e">freeSampleData()</a>, <a class="el" href="#a71ddc1e578fdb71651691eb2ad994805">GetSamplePtrF32()</a>, <a class="el" href="#a47b1b72e0a9381ff047f07e259de4411">GetSamplePtrI16()</a>, <a class="el" href="#a072bd655324ff507c2928595f6ca1591">parse_aiff()</a>, and <a class="el" href="#a9874a6b8164422b468d2a947b4c8884e">~Sample()</a>.</p>
 
 </div>
 </div>
@@ -1915,7 +1953,7 @@ Additional Inherited Members</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="#ade0a9d114e674920602962fa587dd33d">allocateF32()</a>, <a class="el" href="#ac90944a20944d91c5684897cdd4f7464">bitDepthByteSize()</a>, <a class="el" href="#a9fcbf9f12eb0b722f9b3e546af725c58">bitDepthName()</a>, <a class="el" href="namespacescxt_1_1dsp_1_1sample__analytics.html#a3f541869bebdbc599aaccc165dcec5a0">scxt::dsp::sample_analytics::computeMaxRMSInBlock()</a>, <a class="el" href="namespacescxt_1_1dsp_1_1sample__analytics.html#acb125eff744110fcf42747e8cc351c99">scxt::dsp::sample_analytics::computePeak()</a>, <a class="el" href="namespacescxt_1_1dsp_1_1sample__analytics.html#ac2c870bd01e1c643fefd038d5ef48712">scxt::dsp::sample_analytics::computeRMS()</a>, <a class="el" href="#a22e373804ceb5b911404af654e417d6f">dumpInformationToLog()</a>, <a class="el" href="#a71ddc1e578fdb71651691eb2ad994805">GetSamplePtrF32()</a>, <a class="el" href="structscxt_1_1voice_1_1Voice.html#aeca16b311de58f7114aa6bea4e58f40e">Voice::initializeGenerator()</a>, <a class="el" href="structscxt_1_1voice_1_1PreviewVoice_1_1Details.html#a1b19b73b565c67041f1379b29f4c4209">PreviewVoice::Details::initiateGD()</a>, <a class="el" href="namespacescxt_1_1dsp_1_1sample__analytics.html#a6f90c2f8eebe87c537218f3cd2dc619f">scxt::dsp::sample_analytics::nearestZeroCrossing()</a>, <a class="el" href="structscxt_1_1ui_1_1app_1_1edit__screen_1_1SampleWaveform.html#abd07aa8b0053f50d8ab58713fc8accef">SampleWaveform::rebuildEnvelopePaths()</a>, and <a class="el" href="namespacescxt_1_1patch__io.html#acdd1c668771eef4bc2637e7f0435f990">scxt::patch_io::saveSubSample()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="#ad1cd5194df8398fca6947716a1e70fc0">allocateF32()</a>, <a class="el" href="#ac90944a20944d91c5684897cdd4f7464">bitDepthByteSize()</a>, <a class="el" href="#a9fcbf9f12eb0b722f9b3e546af725c58">bitDepthName()</a>, <a class="el" href="namespacescxt_1_1dsp_1_1sample__analytics.html#a3f541869bebdbc599aaccc165dcec5a0">scxt::dsp::sample_analytics::computeMaxRMSInBlock()</a>, <a class="el" href="namespacescxt_1_1dsp_1_1sample__analytics.html#acb125eff744110fcf42747e8cc351c99">scxt::dsp::sample_analytics::computePeak()</a>, <a class="el" href="namespacescxt_1_1dsp_1_1sample__analytics.html#ac2c870bd01e1c643fefd038d5ef48712">scxt::dsp::sample_analytics::computeRMS()</a>, <a class="el" href="#a22e373804ceb5b911404af654e417d6f">dumpInformationToLog()</a>, <a class="el" href="#a71ddc1e578fdb71651691eb2ad994805">GetSamplePtrF32()</a>, <a class="el" href="structscxt_1_1voice_1_1Voice.html#aeca16b311de58f7114aa6bea4e58f40e">Voice::initializeGenerator()</a>, <a class="el" href="structscxt_1_1voice_1_1PreviewVoice_1_1Details.html#a1b19b73b565c67041f1379b29f4c4209">PreviewVoice::Details::initiateGD()</a>, <a class="el" href="namespacescxt_1_1dsp_1_1sample__analytics.html#a6f90c2f8eebe87c537218f3cd2dc619f">scxt::dsp::sample_analytics::nearestZeroCrossing()</a>, <a class="el" href="structscxt_1_1ui_1_1app_1_1edit__screen_1_1SampleWaveform.html#abd07aa8b0053f50d8ab58713fc8accef">SampleWaveform::rebuildEnvelopePaths()</a>, and <a class="el" href="namespacescxt_1_1patch__io.html#acdd1c668771eef4bc2637e7f0435f990">scxt::patch_io::saveSubSample()</a>.</p>
 
 </div>
 </div>

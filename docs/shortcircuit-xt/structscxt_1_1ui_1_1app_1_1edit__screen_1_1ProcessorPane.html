@@ -159,7 +159,7 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:ac8cea698a94ed2a2a9a7ac5d4b9974f0" id="r_ac8cea698a94ed2a2a9a7ac5d4b9974f0"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac8cea698a94ed2a2a9a7ac5d4b9974f0">showPresetsMenu</a> ()</td></tr>
 <tr class="memitem:af8ad5805971d996ed630c997490bdbae" id="r_af8ad5805971d996ed630c997490bdbae"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af8ad5805971d996ed630c997490bdbae">savePreset</a> ()</td></tr>
 <tr class="memitem:a59871f0b6ad9878427e723d8b18e2d5c" id="r_a59871f0b6ad9878427e723d8b18e2d5c"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a59871f0b6ad9878427e723d8b18e2d5c">loadPreset</a> ()</td></tr>
-<tr class="memitem:a5050a5807270877798981e21b07457d7" id="r_a5050a5807270877798981e21b07457d7"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a5050a5807270877798981e21b07457d7">applyPresetXML</a> (const std::string &amp;)</td></tr>
+<tr class="memitem:aaf96bea03f033babc07108c7e97dbe7f" id="r_aaf96bea03f033babc07108c7e97dbe7f"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aaf96bea03f033babc07108c7e97dbe7f">applyPreset</a> (const std::string &amp;)</td></tr>
 <tr class="memitem:ad8e3d11b28ab80532e6147590edb9c70" id="r_ad8e3d11b28ab80532e6147590edb9c70"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ad8e3d11b28ab80532e6147590edb9c70">isInterestedInDragSource</a> (const SourceDetails &amp;dragSourceDetails) override</td></tr>
 <tr class="memitem:a94bc74bd81412cf9d6641ec73a97bdcd" id="r_a94bc74bd81412cf9d6641ec73a97bdcd"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a94bc74bd81412cf9d6641ec73a97bdcd">itemDropped</a> (const SourceDetails &amp;dragSourceDetails) override</td></tr>
 <tr class="memitem:aff3b7ed050a2fc96b1e4e2750e83fbaf" id="r_aff3b7ed050a2fc96b1e4e2750e83fbaf"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aff3b7ed050a2fc96b1e4e2750e83fbaf">itemDragEnter</a> (const SourceDetails &amp;dragSourceDetails) override</td></tr>
@@ -388,7 +388,7 @@ Public Attributes</h2></td></tr>
 
 <p class="reference">References <a class="el" href="namespacescxt_1_1ui_1_1connectors.html#aa06edf37fc61297d764936452b265413">scxt::ui::connectors::addGuiStep()</a>, <a class="el" href="#a215c27451017446dda36f868e0ec4d33">bypassAttachment</a>, <a class="el" href="namespacescxt_1_1ui_1_1connectors.html#ac5d9c7be119769aedb68a145c86605a3">scxt::ui::connectors::configureUpdater()</a>, <a class="el" href="#aea1bc4314167d1e8761369f577859261">createWidgetAttachedTo()</a>, <a class="el" href="#a3c9d83c2aabbdc8faf1a3f16fc7e1bef">deactivateAttachments</a>, <a class="el" href="namespacescxt_1_1datamodel.html#a54a9795575fc8fbedbeb92cfa38c08cf">scxt::datamodel::describeValue()</a>, <a class="el" href="structscxt_1_1ui_1_1app_1_1HasEditor.html#a7a92928a81039469a2ce959b39d89d2b">HasEditor::editor</a>, <a class="el" href="#ae5ba91ef0e114a3998a6f39d48b88a40">floatAttachments</a>, <a class="el" href="#a939e6c38aa559753e093d013c46efb7c">forZone</a>, <a class="el" href="#a750b5d744c39a06bfb13e6eb010e35d0">index</a>, <a class="el" href="#aadec846cb7fc4a1430f81ee6951a0332">intAttachments</a>, <a class="el" href="#af880f91209777fca16e58bc432a53db0">jsonDefinitions</a>, <a class="el" href="#a1115c9be1cf39b2045c1c98853f75262">keytrackAttackment</a>, <a class="el" href="#a5f3246c9cd35db0eff99e4a26868bb80">layoutControls()</a>, <a class="el" href="#a4eaccf96c546b182323d7e081c21873a">layoutControlsEBWaveforms()</a>, <a class="el" href="#aa5c97a110924661d519e91b66459760e">layoutControlsEQGraphic()</a>, <a class="el" href="#a263ed91c60d765d12cec604e510940d6">layoutControlsEQMorph()</a>, <a class="el" href="#acece4ab416db894ddcb11333fa7fe290">layoutControlsWithJsonEngine()</a>, <a class="el" href="#a5fa0a643d0878a39de833d1976689dc0">mixAttachment</a>, <a class="el" href="#a581dbaaea7fbc70a6916c087d0dda2e8">mixEditor</a>, <a class="el" href="#a0d40d0e1090a3c118e124fd899093893">multiButton</a>, <a class="el" href="#ae08340949d0487b09d11cc2971023860">multiLabel</a>, <a class="el" href="#a4dca11df18f11d9bf09a7026317ce5b6">multiName</a>, <a class="el" href="#a86f630e02e302a7352d16a8ba1cb323c">multiZone</a>, <a class="el" href="#a612c55316430e5847e5934b9b595f391">processorControlDescription</a>, <a class="el" href="#aa637bbe6d308016fd340febad4972649">processorView</a>, <a class="el" href="namespacescxt_1_1dsp_1_1processor.html#a6264934da00ac4586e42daee39664b1fa578307659b0b1933007f3fe4534880f0">scxt::dsp::processor::proct_eq_6band</a>, <a class="el" href="namespacescxt_1_1dsp_1_1processor.html#a6264934da00ac4586e42daee39664b1fa530acf2a65fb84cb9cc47cd90ef3c281">scxt::dsp::processor::proct_eq_morph</a>, <a class="el" href="namespacescxt_1_1dsp_1_1processor.html#a6264934da00ac4586e42daee39664b1fab6080b828311d406f61ea40920cfecf7">scxt::dsp::processor::proct_none</a>, <a class="el" href="namespacescxt_1_1dsp_1_1processor.html#a6264934da00ac4586e42daee39664b1fa083a5980f7079b4b8ada97f83a4ecd92">scxt::dsp::processor::proct_osc_EBWaveforms</a>, <a class="el" href="#a1a17ffb5b1df1ec2eb6eb4330aba180c">reapplyStyle()</a>, <a class="el" href="#a2abd6bbb3f512f367d9d60a3b7a47b04">rebuildControlsFromDescription()</a>, <a class="el" href="#a97e66265ae125dfde83201a131ee043a">resetControls()</a>, <a class="el" href="structscxt_1_1ui_1_1app_1_1HasEditor.html#a3a5c220394e639a91b7a0b5f6006a339">HasEditor::sendToSerialization()</a>, <a class="el" href="structscxt_1_1ui_1_1app_1_1HasEditor.html#ac9a9c8907b6f21b02412cc3cecaae378">HasEditor::setupFloatWidget()</a>, and <a class="el" href="#abf0a0ec62827ffdebb0a93bb4b5ba0cb">temposyncAttachment</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="#a5050a5807270877798981e21b07457d7">applyPresetXML()</a>, <a class="el" href="#a2abd6bbb3f512f367d9d60a3b7a47b04">rebuildControlsFromDescription()</a>, <a class="el" href="#a31cc081b3c77bc8855de79094fc1da42">resized()</a>, and <a class="el" href="#afe8459a665fda378906a93a4491dc9da">setProcessorControlDescriptionAndStorage()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="#aaf96bea03f033babc07108c7e97dbe7f">applyPreset()</a>, <a class="el" href="#a2abd6bbb3f512f367d9d60a3b7a47b04">rebuildControlsFromDescription()</a>, <a class="el" href="#a31cc081b3c77bc8855de79094fc1da42">resized()</a>, and <a class="el" href="#afe8459a665fda378906a93a4491dc9da">setProcessorControlDescriptionAndStorage()</a>.</p>
 
 </div>
 </div>
@@ -836,7 +836,7 @@ template&lt;typename T = sst::jucegui::components::Label&gt; </div>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">References <a class="el" href="structscxt_1_1ui_1_1app_1_1HasEditor.html#a7a92928a81039469a2ce959b39d89d2b">HasEditor::editor</a>, <a class="el" href="namespacescxt.html#a606be123afc606046b0b1d315f755cf1">scxt::extensionMatches()</a>, <a class="el" href="#a939e6c38aa559753e093d013c46efb7c">forZone</a>, <a class="el" href="namespacescxt_1_1dsp_1_1processor.html#ab409dd604779f7a7491d37cd224b244a">scxt::dsp::processor::getProcessorName()</a>, <a class="el" href="namespacescxt_1_1dsp_1_1processor.html#a5bb6bfeba27299cfd2060f8c74e22482">scxt::dsp::processor::getProcessorSSTVoiceDisplayName()</a>, <a class="el" href="namespacescxt_1_1dsp_1_1processor.html#afaeebbfec93b018862e723ba9dfbfd82">scxt::dsp::processor::getProcessorStreamingName()</a>, <a class="el" href="#a612c55316430e5847e5934b9b595f391">processorControlDescription</a>, <a class="el" href="#aa637bbe6d308016fd340febad4972649">processorView</a>, and <a class="el" href="#ac8cea698a94ed2a2a9a7ac5d4b9974f0">showPresetsMenu()</a>.</p>
+<p class="reference">References <a class="el" href="structscxt_1_1ui_1_1app_1_1HasEditor.html#a7a92928a81039469a2ce959b39d89d2b">HasEditor::editor</a>, <a class="el" href="#a939e6c38aa559753e093d013c46efb7c">forZone</a>, <a class="el" href="namespacescxt_1_1dsp_1_1processor.html#afaeebbfec93b018862e723ba9dfbfd82">scxt::dsp::processor::getProcessorStreamingName()</a>, <a class="el" href="#a86f630e02e302a7352d16a8ba1cb323c">multiZone</a>, <a class="el" href="#a612c55316430e5847e5934b9b595f391">processorControlDescription</a>, <a class="el" href="#aa637bbe6d308016fd340febad4972649">processorView</a>, <a class="el" href="namespacescxt_1_1dsp_1_1processor.html#a6264934da00ac4586e42daee39664b1fab6080b828311d406f61ea40920cfecf7">scxt::dsp::processor::proct_none</a>, and <a class="el" href="#ac8cea698a94ed2a2a9a7ac5d4b9974f0">showPresetsMenu()</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="#ac8cea698a94ed2a2a9a7ac5d4b9974f0">showPresetsMenu()</a>.</p>
 
@@ -857,7 +857,7 @@ template&lt;typename T = sst::jucegui::components::Label&gt; </div>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">References <a class="el" href="structscxt_1_1ui_1_1app_1_1HasEditor.html#a7a92928a81039469a2ce959b39d89d2b">HasEditor::editor</a>, <a class="el" href="namespacescxt_1_1dsp_1_1processor.html#ab409dd604779f7a7491d37cd224b244a">scxt::dsp::processor::getProcessorName()</a>, <a class="el" href="namespacescxt_1_1ui_1_1app_1_1shared.html#af85a4bc91e2613eca7e995012f3dc82c">scxt::ui::app::shared::guaranteeExtension()</a>, <a class="el" href="#aa637bbe6d308016fd340febad4972649">processorView</a>, and <a class="el" href="#af8ad5805971d996ed630c997490bdbae">savePreset()</a>.</p>
+<p class="reference">References <a class="el" href="namespacescxt_1_1ui_1_1app_1_1shared.html#a754c26dac91066b30c70a87c8852345e">scxt::ui::app::shared::chooseFxPresetToSave()</a>, <a class="el" href="structscxt_1_1ui_1_1app_1_1HasEditor.html#a7a92928a81039469a2ce959b39d89d2b">HasEditor::editor</a>, <a class="el" href="#aa637bbe6d308016fd340febad4972649">processorView</a>, and <a class="el" href="#af8ad5805971d996ed630c997490bdbae">savePreset()</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="#af8ad5805971d996ed630c997490bdbae">savePreset()</a>.</p>
 
@@ -878,30 +878,30 @@ template&lt;typename T = sst::jucegui::components::Label&gt; </div>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">References <a class="el" href="structscxt_1_1ui_1_1app_1_1HasEditor.html#a7a92928a81039469a2ce959b39d89d2b">HasEditor::editor</a>, <a class="el" href="namespacescxt_1_1dsp_1_1processor.html#ab409dd604779f7a7491d37cd224b244a">scxt::dsp::processor::getProcessorName()</a>, <a class="el" href="#a59871f0b6ad9878427e723d8b18e2d5c">loadPreset()</a>, and <a class="el" href="#aa637bbe6d308016fd340febad4972649">processorView</a>.</p>
+<p class="reference">References <a class="el" href="namespacescxt_1_1ui_1_1app_1_1shared.html#abc99d2b52af9582ca7f260e58eef03bb">scxt::ui::app::shared::chooseFxPresetToLoad()</a>, <a class="el" href="structscxt_1_1ui_1_1app_1_1HasEditor.html#a7a92928a81039469a2ce959b39d89d2b">HasEditor::editor</a>, <a class="el" href="#a59871f0b6ad9878427e723d8b18e2d5c">loadPreset()</a>, and <a class="el" href="#aa637bbe6d308016fd340febad4972649">processorView</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="#a59871f0b6ad9878427e723d8b18e2d5c">loadPreset()</a>.</p>
 
 </div>
 </div>
-<a id="a5050a5807270877798981e21b07457d7" name="a5050a5807270877798981e21b07457d7"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a5050a5807270877798981e21b07457d7">&#9670;&#160;</a></span>applyPresetXML()</h2>
+<a id="aaf96bea03f033babc07108c7e97dbe7f" name="aaf96bea03f033babc07108c7e97dbe7f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aaf96bea03f033babc07108c7e97dbe7f">&#9670;&#160;</a></span>applyPreset()</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">void applyPresetXML </td>
+          <td class="memname">void applyPreset </td>
           <td>(</td>
-          <td class="paramtype">const std::string &amp;</td>          <td class="paramname"><span class="paramname"><em>str</em></span></td><td>)</td>
+          <td class="paramtype">const std::string &amp;</td>          <td class="paramname"><span class="paramname"><em>content</em></span></td><td>)</td>
           <td></td>
         </tr>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">References <a class="el" href="#a5050a5807270877798981e21b07457d7">applyPresetXML()</a>, <a class="el" href="structscxt_1_1ui_1_1app_1_1HasEditor.html#a7a92928a81039469a2ce959b39d89d2b">HasEditor::editor</a>, <a class="el" href="#a939e6c38aa559753e093d013c46efb7c">forZone</a>, <a class="el" href="namespacescxt_1_1dsp_1_1processor.html#ac8eb79f6aca9d8e504f596b291f7ad62">scxt::dsp::processor::getProcessorStreamingVersion()</a>, <a class="el" href="#a750b5d744c39a06bfb13e6eb010e35d0">index</a>, <a class="el" href="#aa637bbe6d308016fd340febad4972649">processorView</a>, <a class="el" href="#a2abd6bbb3f512f367d9d60a3b7a47b04">rebuildControlsFromDescription()</a>, and <a class="el" href="structscxt_1_1ui_1_1app_1_1HasEditor.html#a3a5c220394e639a91b7a0b5f6006a339">HasEditor::sendToSerialization()</a>.</p>
+<p class="reference">References <a class="el" href="#aaf96bea03f033babc07108c7e97dbe7f">applyPreset()</a>, <a class="el" href="namespacescxt_1_1ui_1_1app_1_1shared.html#ab1e8a3dc3ab3b96629097b05ce9f365a">scxt::ui::app::shared::confirmFxChange()</a>, <a class="el" href="structscxt_1_1ui_1_1app_1_1HasEditor.html#a7a92928a81039469a2ce959b39d89d2b">HasEditor::editor</a>, <a class="el" href="#a939e6c38aa559753e093d013c46efb7c">forZone</a>, <a class="el" href="#a750b5d744c39a06bfb13e6eb010e35d0">index</a>, <a class="el" href="#a86f630e02e302a7352d16a8ba1cb323c">multiZone</a>, <a class="el" href="#aa637bbe6d308016fd340febad4972649">processorView</a>, <a class="el" href="#a2abd6bbb3f512f367d9d60a3b7a47b04">rebuildControlsFromDescription()</a>, and <a class="el" href="structscxt_1_1ui_1_1app_1_1HasEditor.html#a3a5c220394e639a91b7a0b5f6006a339">HasEditor::sendToSerialization()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="#a5050a5807270877798981e21b07457d7">applyPresetXML()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="#aaf96bea03f033babc07108c7e97dbe7f">applyPreset()</a>.</p>
 
 </div>
 </div>
@@ -1159,7 +1159,7 @@ template&lt;typename T = sst::jucegui::components::Label&gt; </div>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="#a5050a5807270877798981e21b07457d7">applyPresetXML()</a>, <a class="el" href="structscxt_1_1ui_1_1app_1_1edit__screen_1_1EqDisplaySupport.html#ae4e488002f59fd15cca70969ef017268">EqDisplaySupport&lt; Proc, nSub &gt;::EqDisplaySupport()</a>, <a class="el" href="#a82ab722096ba358f273fea0a3241ac4d">handleKeyCommand()</a>, <a class="el" href="#a59871f0b6ad9878427e723d8b18e2d5c">loadPreset()</a>, <a class="el" href="#a6478defe240e40263a447fd19cdb6df3">pasteFromEditorClipboard()</a>, <a class="el" href="#a2abd6bbb3f512f367d9d60a3b7a47b04">rebuildControlsFromDescription()</a>, <a class="el" href="#af8ad5805971d996ed630c997490bdbae">savePreset()</a>, <a class="el" href="#afe8459a665fda378906a93a4491dc9da">setProcessorControlDescriptionAndStorage()</a>, <a class="el" href="#ac8cea698a94ed2a2a9a7ac5d4b9974f0">showPresetsMenu()</a>, and <a class="el" href="structscxt_1_1ui_1_1app_1_1edit__screen_1_1SinePlusDisplay.html#a51e87d0f10503c3dca631000721c3e3e">SinePlusDisplay&lt; sst::voice_effects::generator::SinePlus&lt; fxAdapter, true &gt; &gt;::SinePlusDisplay()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="#aaf96bea03f033babc07108c7e97dbe7f">applyPreset()</a>, <a class="el" href="structscxt_1_1ui_1_1app_1_1edit__screen_1_1EqDisplaySupport.html#ae4e488002f59fd15cca70969ef017268">EqDisplaySupport&lt; Proc, nSub &gt;::EqDisplaySupport()</a>, <a class="el" href="#a82ab722096ba358f273fea0a3241ac4d">handleKeyCommand()</a>, <a class="el" href="#a59871f0b6ad9878427e723d8b18e2d5c">loadPreset()</a>, <a class="el" href="#a6478defe240e40263a447fd19cdb6df3">pasteFromEditorClipboard()</a>, <a class="el" href="#a2abd6bbb3f512f367d9d60a3b7a47b04">rebuildControlsFromDescription()</a>, <a class="el" href="#af8ad5805971d996ed630c997490bdbae">savePreset()</a>, <a class="el" href="#afe8459a665fda378906a93a4491dc9da">setProcessorControlDescriptionAndStorage()</a>, <a class="el" href="#ac8cea698a94ed2a2a9a7ac5d4b9974f0">showPresetsMenu()</a>, and <a class="el" href="structscxt_1_1ui_1_1app_1_1edit__screen_1_1SinePlusDisplay.html#a51e87d0f10503c3dca631000721c3e3e">SinePlusDisplay&lt; sst::voice_effects::generator::SinePlus&lt; fxAdapter, true &gt; &gt;::SinePlusDisplay()</a>.</p>
 
 </div>
 </div>
@@ -1191,7 +1191,7 @@ template&lt;typename T = sst::jucegui::components::Label&gt; </div>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="#a5050a5807270877798981e21b07457d7">applyPresetXML()</a>, <a class="el" href="#a82ab722096ba358f273fea0a3241ac4d">handleKeyCommand()</a>, <a class="el" href="#a94bc74bd81412cf9d6641ec73a97bdcd">itemDropped()</a>, <a class="el" href="#a6478defe240e40263a447fd19cdb6df3">pasteFromEditorClipboard()</a>, <a class="el" href="#ac07de0bc9c1f3bca8200ce9132398466">ProcessorPane()</a>, and <a class="el" href="#a2abd6bbb3f512f367d9d60a3b7a47b04">rebuildControlsFromDescription()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="#aaf96bea03f033babc07108c7e97dbe7f">applyPreset()</a>, <a class="el" href="#a82ab722096ba358f273fea0a3241ac4d">handleKeyCommand()</a>, <a class="el" href="#a94bc74bd81412cf9d6641ec73a97bdcd">itemDropped()</a>, <a class="el" href="#a6478defe240e40263a447fd19cdb6df3">pasteFromEditorClipboard()</a>, <a class="el" href="#ac07de0bc9c1f3bca8200ce9132398466">ProcessorPane()</a>, and <a class="el" href="#a2abd6bbb3f512f367d9d60a3b7a47b04">rebuildControlsFromDescription()</a>.</p>
 
 </div>
 </div>
@@ -1207,7 +1207,7 @@ template&lt;typename T = sst::jucegui::components::Label&gt; </div>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="#a5050a5807270877798981e21b07457d7">applyPresetXML()</a>, <a class="el" href="#a82ab722096ba358f273fea0a3241ac4d">handleKeyCommand()</a>, <a class="el" href="#a94bc74bd81412cf9d6641ec73a97bdcd">itemDropped()</a>, <a class="el" href="#a6478defe240e40263a447fd19cdb6df3">pasteFromEditorClipboard()</a>, <a class="el" href="#ac07de0bc9c1f3bca8200ce9132398466">ProcessorPane()</a>, <a class="el" href="#a1a17ffb5b1df1ec2eb6eb4330aba180c">reapplyStyle()</a>, <a class="el" href="#a2abd6bbb3f512f367d9d60a3b7a47b04">rebuildControlsFromDescription()</a>, <a class="el" href="#ac8cea698a94ed2a2a9a7ac5d4b9974f0">showPresetsMenu()</a>, and <a class="el" href="#aa137e81ab1e613949cc0ac3988f81762">showProcessorTypeMenu()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="#aaf96bea03f033babc07108c7e97dbe7f">applyPreset()</a>, <a class="el" href="#a82ab722096ba358f273fea0a3241ac4d">handleKeyCommand()</a>, <a class="el" href="#a94bc74bd81412cf9d6641ec73a97bdcd">itemDropped()</a>, <a class="el" href="#a6478defe240e40263a447fd19cdb6df3">pasteFromEditorClipboard()</a>, <a class="el" href="#ac07de0bc9c1f3bca8200ce9132398466">ProcessorPane()</a>, <a class="el" href="#a1a17ffb5b1df1ec2eb6eb4330aba180c">reapplyStyle()</a>, <a class="el" href="#a2abd6bbb3f512f367d9d60a3b7a47b04">rebuildControlsFromDescription()</a>, <a class="el" href="#ac8cea698a94ed2a2a9a7ac5d4b9974f0">showPresetsMenu()</a>, and <a class="el" href="#aa137e81ab1e613949cc0ac3988f81762">showProcessorTypeMenu()</a>.</p>
 
 </div>
 </div>
@@ -1239,7 +1239,7 @@ template&lt;typename T = sst::jucegui::components::Label&gt; </div>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="#a82ab722096ba358f273fea0a3241ac4d">handleKeyCommand()</a>, <a class="el" href="#a2abd6bbb3f512f367d9d60a3b7a47b04">rebuildControlsFromDescription()</a>, and <a class="el" href="#afe8459a665fda378906a93a4491dc9da">setProcessorControlDescriptionAndStorage()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="#aaf96bea03f033babc07108c7e97dbe7f">applyPreset()</a>, <a class="el" href="#a82ab722096ba358f273fea0a3241ac4d">handleKeyCommand()</a>, <a class="el" href="#a2abd6bbb3f512f367d9d60a3b7a47b04">rebuildControlsFromDescription()</a>, <a class="el" href="#afe8459a665fda378906a93a4491dc9da">setProcessorControlDescriptionAndStorage()</a>, and <a class="el" href="#ac8cea698a94ed2a2a9a7ac5d4b9974f0">showPresetsMenu()</a>.</p>
 
 </div>
 </div>

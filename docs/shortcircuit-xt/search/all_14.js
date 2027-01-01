@@ -118,11 +118,12 @@ var searchData=
   ['user_5fdefaults_2eh_115',['user_defaults.h',['../user__defaults_8h.html',1,'']]],
   ['user_5fpatches_116',['USER_PATCHES',['../structscxt_1_1browser_1_1Browser.html#ae86133b3570377b07d67e67aa9ed8e86ac980ddfd9a2d908cb1845397df2146ad',1,'scxt::browser::Browser']]],
   ['userdirectory_117',['userDirectory',['../structscxt_1_1browser_1_1Browser.html#af968b3af9937e9ef2df84cf21680f2da',1,'scxt::browser::Browser']]],
-  ['usesoftwarerenderer_118',['useSoftwareRenderer',['../namespacescxt_1_1infrastructure.html#a4028cef548b8de808e09d66ff5d004f4a79d6bc569382bc1f292e484ccf35e1e9',1,'scxt::infrastructure']]],
-  ['usesoutput_119',['usesOutput',['../structscxt_1_1engine_1_1Patch_1_1Busses.html#acacbaa71e6c2dd30cd164103bb8d7cec',1,'scxt::engine::Patch::Busses']]],
-  ['usesoutputbus_120',['usesOutputBus',['../structscxt_1_1engine_1_1Patch.html#a3593acfa183792579850360902d994c5',1,'scxt::engine::Patch']]],
-  ['usewaveendian_121',['useWaveEndian',['../classscxt_1_1sample_1_1loaders_1_1RIFFMemFile.html#a67470c6dd1c7483bcc2cf05f3e7aed9a',1,'scxt::sample::loaders::RIFFMemFile']]],
-  ['utils_2ecpp_122',['utils.cpp',['../utils_8cpp.html',1,'']]],
-  ['utils_2eh_123',['utils.h',['../utils_8h.html',1,'']]],
-  ['utils_5ftraits_2eh_124',['utils_traits.h',['../utils__traits_8h.html',1,'']]]
+  ['userpresets_118',['userPresets',['../namespacescxt_1_1browser_1_1fx__presets.html#aa55308458c60353140330cdfb5ac1650',1,'scxt::browser::fx_presets::userPresets(const fs::path &amp;root, dproc::ProcessorType t)'],['../namespacescxt_1_1browser_1_1fx__presets.html#a6c0961457442e81e314a151bd2d0f767',1,'scxt::browser::fx_presets::userPresets(const fs::path &amp;root, engine::AvailableBusEffects t)'],['../namespacescxt_1_1browser_1_1fx__presets.html#a276fe8fa8718cdd2ba9a2034a9d3c65b',1,'scxt::browser::fx_presets::userPresets(const fs::path &amp;root, dsp::processor::ProcessorType)']]],
+  ['usesoftwarerenderer_119',['useSoftwareRenderer',['../namespacescxt_1_1infrastructure.html#a4028cef548b8de808e09d66ff5d004f4a79d6bc569382bc1f292e484ccf35e1e9',1,'scxt::infrastructure']]],
+  ['usesoutput_120',['usesOutput',['../structscxt_1_1engine_1_1Patch_1_1Busses.html#acacbaa71e6c2dd30cd164103bb8d7cec',1,'scxt::engine::Patch::Busses']]],
+  ['usesoutputbus_121',['usesOutputBus',['../structscxt_1_1engine_1_1Patch.html#a3593acfa183792579850360902d994c5',1,'scxt::engine::Patch']]],
+  ['usewaveendian_122',['useWaveEndian',['../classscxt_1_1sample_1_1loaders_1_1RIFFMemFile.html#a67470c6dd1c7483bcc2cf05f3e7aed9a',1,'scxt::sample::loaders::RIFFMemFile']]],
+  ['utils_2ecpp_123',['utils.cpp',['../utils_8cpp.html',1,'']]],
+  ['utils_2eh_124',['utils.h',['../utils_8h.html',1,'']]],
+  ['utils_5ftraits_2eh_125',['utils_traits.h',['../utils__traits_8h.html',1,'']]]
 ];

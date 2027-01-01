@@ -13,12 +13,13 @@ var searchData=
   ['boolmsg_5ft_10',['boolMsg_t',['../structscxt_1_1ui_1_1app_1_1edit__screen_1_1GroupSettingsCard.html#a3532e1382c7177f9d761173ede853801',1,'scxt::ui::app::edit_screen::GroupSettingsCard']]],
   ['booltoggle_5ft_11',['boolToggle_t',['../structscxt_1_1ui_1_1app_1_1edit__screen_1_1VariantDisplay.html#a429e4edf075834f30b5177b8efc9320b',1,'scxt::ui::app::edit_screen::VariantDisplay']]],
   ['browserqueuerefreshpayload_5ft_12',['browserQueueRefreshPayload_t',['../namespacescxt_1_1messaging_1_1client.html#a9958feae879ec5010b1ced25e6a8c4c2',1,'scxt::messaging::client']]],
-  ['buseffectfulldata_5ft_13',['busEffectFullData_t',['../namespacescxt_1_1messaging_1_1client.html#a4984da2b80498879de96aced7df9e30c',1,'scxt::messaging::client']]],
-  ['busfx_5ft_14',['busFX_t',['../structscxt_1_1ui_1_1app_1_1mixer__screen_1_1MixerScreen.html#a230a6979917628b4c1939999f28af46b',1,'scxt::ui::app::mixer_screen::MixerScreen']]],
-  ['busfxswap_5ft_15',['busFxSwap_t',['../namespacescxt_1_1messaging_1_1client.html#ac3fbe49874e58ac12055ce579b876f9a',1,'scxt::messaging::client']]],
-  ['buspartsfx_5ft_16',['busPartsFX_t',['../structscxt_1_1ui_1_1app_1_1mixer__screen_1_1MixerScreen.html#a46c438ebcfa3cdb704492b45424d5160',1,'scxt::ui::app::mixer_screen::MixerScreen']]],
-  ['busremapfn_5ft_17',['busRemapFn_t',['../namespacescxt_1_1engine.html#a8ff3b6ee1771f9e0212b6350dcd84844',1,'scxt::engine']]],
-  ['bussend_5ft_18',['busSend_t',['../structscxt_1_1ui_1_1app_1_1mixer__screen_1_1MixerScreen.html#a344973e430001ad1b212297882e9839b',1,'scxt::ui::app::mixer_screen::MixerScreen']]],
-  ['bussenddata_5ft_19',['busSendData_t',['../namespacescxt_1_1messaging_1_1client.html#a4d413957416a70f34fc1da5cb15b1dae',1,'scxt::messaging::client']]],
-  ['bytedata_5ft_20',['byteData_t',['../namespacescxt_1_1exs__support.html#a6ff9d665fa11ba6a0f8628135488c741',1,'scxt::exs_support']]]
+  ['bus_5ft_13',['bus_t',['../namespacescxt_1_1browser_1_1fx__presets.html#ad1050d8f8b409712ae7d0a051861f060',1,'scxt::browser::fx_presets']]],
+  ['buseffectfulldata_5ft_14',['busEffectFullData_t',['../namespacescxt_1_1messaging_1_1client.html#a4984da2b80498879de96aced7df9e30c',1,'scxt::messaging::client']]],
+  ['busfx_5ft_15',['busFX_t',['../structscxt_1_1ui_1_1app_1_1mixer__screen_1_1MixerScreen.html#a230a6979917628b4c1939999f28af46b',1,'scxt::ui::app::mixer_screen::MixerScreen']]],
+  ['busfxswap_5ft_16',['busFxSwap_t',['../namespacescxt_1_1messaging_1_1client.html#ac3fbe49874e58ac12055ce579b876f9a',1,'scxt::messaging::client']]],
+  ['buspartsfx_5ft_17',['busPartsFX_t',['../structscxt_1_1ui_1_1app_1_1mixer__screen_1_1MixerScreen.html#a46c438ebcfa3cdb704492b45424d5160',1,'scxt::ui::app::mixer_screen::MixerScreen']]],
+  ['busremapfn_5ft_18',['busRemapFn_t',['../namespacescxt_1_1engine.html#a8ff3b6ee1771f9e0212b6350dcd84844',1,'scxt::engine']]],
+  ['bussend_5ft_19',['busSend_t',['../structscxt_1_1ui_1_1app_1_1mixer__screen_1_1MixerScreen.html#a344973e430001ad1b212297882e9839b',1,'scxt::ui::app::mixer_screen::MixerScreen']]],
+  ['bussenddata_5ft_20',['busSendData_t',['../namespacescxt_1_1messaging_1_1client.html#a4d413957416a70f34fc1da5cb15b1dae',1,'scxt::messaging::client']]],
+  ['bytedata_5ft_21',['byteData_t',['../namespacescxt_1_1exs__support.html#a6ff9d665fa11ba6a0f8628135488c741',1,'scxt::exs_support']]]
 ];

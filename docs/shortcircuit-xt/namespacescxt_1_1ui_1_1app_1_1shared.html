@@ -118,8 +118,6 @@ Classes</h2></td></tr>
 <tr class="memitem:MenuValueTypeinBase" id="r_MenuValueTypeinBase"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structscxt_1_1ui_1_1app_1_1shared_1_1MenuValueTypeinBase.html">MenuValueTypeinBase</a></td></tr>
 <tr class="memitem:MenuValueTypein" id="r_MenuValueTypein"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structscxt_1_1ui_1_1app_1_1shared_1_1MenuValueTypein.html">MenuValueTypein</a></td></tr>
 <tr class="memitem:InstrumentPrompt" id="r_InstrumentPrompt"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structscxt_1_1ui_1_1app_1_1shared_1_1InstrumentPrompt.html">InstrumentPrompt</a></td></tr>
-<tr class="memitem:PresetProviderAdapter" id="r_PresetProviderAdapter"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structscxt_1_1ui_1_1app_1_1shared_1_1PresetProviderAdapter.html">PresetProviderAdapter</a></td></tr>
-<tr class="memitem:PresetReceiverAdapter" id="r_PresetReceiverAdapter"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structscxt_1_1ui_1_1app_1_1shared_1_1PresetReceiverAdapter.html">PresetReceiverAdapter</a></td></tr>
 <tr class="memitem:PartSidebarCard" id="r_PartSidebarCard"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structscxt_1_1ui_1_1app_1_1shared_1_1PartSidebarCard.html">PartSidebarCard</a></td></tr>
 <tr class="memitem:SampleDropSource" id="r_SampleDropSource"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structscxt_1_1ui_1_1app_1_1shared_1_1SampleDropSource.html">SampleDropSource</a></td></tr>
 <tr class="memitem:MacroValueAttachment" id="r_MacroValueAttachment"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structscxt_1_1ui_1_1app_1_1shared_1_1MacroValueAttachment.html">MacroValueAttachment</a></td></tr>
@@ -138,6 +136,12 @@ Typedefs</h2></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-func-members" class="groupheader"><a id="func-members" name="func-members"></a>
 Functions</h2></td></tr>
+<tr class="memitem:acf8c5f5a558340097d9982a6b0f5a07c" id="r_acf8c5f5a558340097d9982a6b0f5a07c"><td class="memItemLeft" align="right" valign="top">std::string&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#acf8c5f5a558340097d9982a6b0f5a07c">readPresetFile</a> (const fs::path &amp;p)</td></tr>
+<tr class="memitem:a754c26dac91066b30c70a87c8852345e" id="r_a754c26dac91066b30c70a87c8852345e"><td class="memTemplParams" colspan="2">template&lt;typename Pane&gt; </td></tr>
+<tr class="memitem:a754c26dac91066b30c70a87c8852345e template"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a754c26dac91066b30c70a87c8852345e">chooseFxPresetToSave</a> (Pane *pane, <a class="el" href="structscxt_1_1ui_1_1app_1_1SCXTEditor.html">SCXTEditor</a> *editor, const std::string &amp;folder, std::function&lt; std::string()&gt; content)</td></tr>
+<tr class="memitem:abc99d2b52af9582ca7f260e58eef03bb" id="r_abc99d2b52af9582ca7f260e58eef03bb"><td class="memTemplParams" colspan="2">template&lt;typename Pane&gt; </td></tr>
+<tr class="memitem:abc99d2b52af9582ca7f260e58eef03bb template"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#abc99d2b52af9582ca7f260e58eef03bb">chooseFxPresetToLoad</a> (Pane *pane, <a class="el" href="structscxt_1_1ui_1_1app_1_1SCXTEditor.html">SCXTEditor</a> *editor, const std::string &amp;folder, std::function&lt; void(const std::string &amp;)&gt; apply)</td></tr>
+<tr class="memitem:ab1e8a3dc3ab3b96629097b05ce9f365a" id="r_ab1e8a3dc3ab3b96629097b05ce9f365a"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ab1e8a3dc3ab3b96629097b05ce9f365a">confirmFxChange</a> (<a class="el" href="structscxt_1_1ui_1_1app_1_1SCXTEditor.html">SCXTEditor</a> *editor, const std::string &amp;slot, const std::string &amp;from, const std::string &amp;to, std::function&lt; void()&gt; change)</td></tr>
 <tr class="memitem:ac42d6366747425b6ab2c0cfc660c7026" id="r_ac42d6366747425b6ab2c0cfc660c7026"><td class="memItemLeft" align="right" valign="top"><a class="el" href="namespacescxt_1_1messaging_1_1client.html#a3d8bf079b2b711a25e41a648ad9dd0ab">scxt::messaging::client::FXSlotDragAction</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac42d6366747425b6ab2c0cfc660c7026">fxDragActionFor</a> (bool commandDown, bool shiftDown)</td></tr>
 <tr class="memitem:ad781c424a8b7b79fb7aa8380361cd795" id="r_ad781c424a8b7b79fb7aa8380361cd795"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ad781c424a8b7b79fb7aa8380361cd795">promptForMultiInstrument</a> (<a class="el" href="structscxt_1_1ui_1_1app_1_1SCXTEditor.html">SCXTEditor</a> *editor, const std::vector&lt; <a class="el" href="structscxt_1_1sample_1_1compound_1_1CompoundElement.html">sample::compound::CompoundElement</a> &gt; &amp;inst, std::function&lt; void(const <a class="el" href="structscxt_1_1sample_1_1compound_1_1CompoundElement.html">sample::compound::CompoundElement</a> &amp;)&gt; onSelected)</td></tr>
 <tr class="memitem:a69cfe8942708573b529ed8f45c73067d" id="r_a69cfe8942708573b529ed8f45c73067d"><td class="memTemplParams" colspan="2">template&lt;typename T&gt; </td></tr>
@@ -208,6 +212,139 @@ Functions</h2></td></tr>
 </div>
 </div>
 <a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Function Documentation</h2>
+<a id="acf8c5f5a558340097d9982a6b0f5a07c" name="acf8c5f5a558340097d9982a6b0f5a07c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#acf8c5f5a558340097d9982a6b0f5a07c">&#9670;&#160;</a></span>readPresetFile()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::string readPresetFile </td>
+          <td>(</td>
+          <td class="paramtype">const fs::path &amp;</td>          <td class="paramname"><span class="paramname"><em>p</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="reference">References <a class="el" href="#af4bc6e999b0fe8a6118cdff7fb28fab5">fsPathToJuceFile()</a>.</p>
+
+</div>
+</div>
+<a id="a754c26dac91066b30c70a87c8852345e" name="a754c26dac91066b30c70a87c8852345e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a754c26dac91066b30c70a87c8852345e">&#9670;&#160;</a></span>chooseFxPresetToSave()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename Pane&gt; </div>
+      <table class="memname">
+        <tr>
+          <td class="memname">void chooseFxPresetToSave </td>
+          <td>(</td>
+          <td class="paramtype">Pane *</td>          <td class="paramname"><span class="paramname"><em>pane</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="structscxt_1_1ui_1_1app_1_1SCXTEditor.html">SCXTEditor</a> *</td>          <td class="paramname"><span class="paramname"><em>editor</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const std::string &amp;</td>          <td class="paramname"><span class="paramname"><em>folder</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">std::function&lt; std::string()&gt;</td>          <td class="paramname"><span class="paramname"><em>content</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="reference">References <a class="el" href="structscxt_1_1ui_1_1app_1_1SCXTEditor.html#a9d6ef11fa6e2b571998706844b6c6c2b">SCXTEditor::browser</a>, <a class="el" href="structscxt_1_1ui_1_1app_1_1SCXTEditor.html#ae16161ec3acd5a45aed07f0ecabed5a6">SCXTEditor::fileChooser</a>, <a class="el" href="#af4bc6e999b0fe8a6118cdff7fb28fab5">fsPathToJuceFile()</a>, <a class="el" href="structscxt_1_1browser_1_1Browser.html#a7d33ac2448d1fad12c52295b4d146cae">Browser::fxPresetDirectory</a>, and <a class="el" href="#af85a4bc91e2613eca7e995012f3dc82c">guaranteeExtension()</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="structscxt_1_1ui_1_1app_1_1edit__screen_1_1ProcessorPane.html#af8ad5805971d996ed630c997490bdbae">ProcessorPane::savePreset()</a>, and <a class="el" href="structscxt_1_1ui_1_1app_1_1shared_1_1PartEffectsPane.html#af8ad5805971d996ed630c997490bdbae">PartEffectsPane&lt; forBus &gt;::savePreset()</a>.</p>
+
+</div>
+</div>
+<a id="abc99d2b52af9582ca7f260e58eef03bb" name="abc99d2b52af9582ca7f260e58eef03bb"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#abc99d2b52af9582ca7f260e58eef03bb">&#9670;&#160;</a></span>chooseFxPresetToLoad()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename Pane&gt; </div>
+      <table class="memname">
+        <tr>
+          <td class="memname">void chooseFxPresetToLoad </td>
+          <td>(</td>
+          <td class="paramtype">Pane *</td>          <td class="paramname"><span class="paramname"><em>pane</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="structscxt_1_1ui_1_1app_1_1SCXTEditor.html">SCXTEditor</a> *</td>          <td class="paramname"><span class="paramname"><em>editor</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const std::string &amp;</td>          <td class="paramname"><span class="paramname"><em>folder</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">std::function&lt; void(const std::string &amp;)&gt;</td>          <td class="paramname"><span class="paramname"><em>apply</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="reference">References <a class="el" href="structscxt_1_1ui_1_1app_1_1SCXTEditor.html#a9d6ef11fa6e2b571998706844b6c6c2b">SCXTEditor::browser</a>, <a class="el" href="structscxt_1_1ui_1_1app_1_1SCXTEditor.html#ae16161ec3acd5a45aed07f0ecabed5a6">SCXTEditor::fileChooser</a>, <a class="el" href="#af4bc6e999b0fe8a6118cdff7fb28fab5">fsPathToJuceFile()</a>, and <a class="el" href="structscxt_1_1browser_1_1Browser.html#a7d33ac2448d1fad12c52295b4d146cae">Browser::fxPresetDirectory</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="structscxt_1_1ui_1_1app_1_1edit__screen_1_1ProcessorPane.html#a59871f0b6ad9878427e723d8b18e2d5c">ProcessorPane::loadPreset()</a>, and <a class="el" href="structscxt_1_1ui_1_1app_1_1shared_1_1PartEffectsPane.html#a59871f0b6ad9878427e723d8b18e2d5c">PartEffectsPane&lt; forBus &gt;::loadPreset()</a>.</p>
+
+</div>
+</div>
+<a id="ab1e8a3dc3ab3b96629097b05ce9f365a" name="ab1e8a3dc3ab3b96629097b05ce9f365a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab1e8a3dc3ab3b96629097b05ce9f365a">&#9670;&#160;</a></span>confirmFxChange()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void confirmFxChange </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="structscxt_1_1ui_1_1app_1_1SCXTEditor.html">SCXTEditor</a> *</td>          <td class="paramname"><span class="paramname"><em>editor</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const std::string &amp;</td>          <td class="paramname"><span class="paramname"><em>slot</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const std::string &amp;</td>          <td class="paramname"><span class="paramname"><em>from</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const std::string &amp;</td>          <td class="paramname"><span class="paramname"><em>to</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">std::function&lt; void()&gt;</td>          <td class="paramname"><span class="paramname"><em>change</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="reference">References <a class="el" href="structscxt_1_1ui_1_1app_1_1SCXTEditor.html#a20f7eec6446fc7ad5a01d8f285194f44">SCXTEditor::promptYesNo()</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="structscxt_1_1ui_1_1app_1_1edit__screen_1_1ProcessorPane.html#aaf96bea03f033babc07108c7e97dbe7f">ProcessorPane::applyPreset()</a>, and <a class="el" href="structscxt_1_1ui_1_1app_1_1shared_1_1PartEffectsPane.html#aaf96bea03f033babc07108c7e97dbe7f">PartEffectsPane&lt; forBus &gt;::applyPreset()</a>.</p>
+
+</div>
+</div>
 <a id="ac42d6366747425b6ab2c0cfc660c7026" name="ac42d6366747425b6ab2c0cfc660c7026"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#ac42d6366747425b6ab2c0cfc660c7026">&#9670;&#160;</a></span>fxDragActionFor()</h2>
 
@@ -868,7 +1005,7 @@ template&lt;typename T&gt; </div>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="#a3067346eaf10ac3f38a99aa43951eec5">currentFolderFor()</a>, <a class="el" href="structscxt_1_1ui_1_1app_1_1shared_1_1HeaderRegion.html#afef17200c037d189ebc99832e997b575">HeaderRegion::doChooseStartupPatch()</a>, <a class="el" href="#af85a4bc91e2613eca7e995012f3dc82c">guaranteeExtension()</a>, <a class="el" href="#a69cfe8942708573b529ed8f45c73067d">lastSaveDirectory()</a>, and <a class="el" href="structscxt_1_1ui_1_1app_1_1edit__screen_1_1VariantDisplay.html#a5593ee2fe26ca21a44d2eef06eb967e9">VariantDisplay::showFileBrowser()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="#abc99d2b52af9582ca7f260e58eef03bb">chooseFxPresetToLoad()</a>, <a class="el" href="#a754c26dac91066b30c70a87c8852345e">chooseFxPresetToSave()</a>, <a class="el" href="#a3067346eaf10ac3f38a99aa43951eec5">currentFolderFor()</a>, <a class="el" href="structscxt_1_1ui_1_1app_1_1shared_1_1HeaderRegion.html#afef17200c037d189ebc99832e997b575">HeaderRegion::doChooseStartupPatch()</a>, <a class="el" href="#af85a4bc91e2613eca7e995012f3dc82c">guaranteeExtension()</a>, <a class="el" href="#a69cfe8942708573b529ed8f45c73067d">lastSaveDirectory()</a>, <a class="el" href="#acf8c5f5a558340097d9982a6b0f5a07c">readPresetFile()</a>, and <a class="el" href="structscxt_1_1ui_1_1app_1_1edit__screen_1_1VariantDisplay.html#a5593ee2fe26ca21a44d2eef06eb967e9">VariantDisplay::showFileBrowser()</a>.</p>
 
 </div>
 </div>
@@ -893,7 +1030,7 @@ template&lt;typename T&gt; </div>
 
 <p class="reference">References <a class="el" href="#af4bc6e999b0fe8a6118cdff7fb28fab5">fsPathToJuceFile()</a>, <a class="el" href="namespacescxt.html#af53046e180b6da989bf2ad018a2d7873">scxt::guaranteeExtension()</a>, and <a class="el" href="#acc5181bc32712831b347f466796a3880">juceFileToFSPath()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="structscxt_1_1ui_1_1app_1_1edit__screen_1_1LfoPane.html#af2e269ed4f27fcd56e0080fbffa538a8">LfoPane::doSavePreset()</a>, <a class="el" href="structscxt_1_1ui_1_1app_1_1SCXTEditor.html#aae5b9def162bf4a62f5d71b0744ea950">SCXTEditor::promptForSaveTheme()</a>, <a class="el" href="structscxt_1_1ui_1_1app_1_1edit__screen_1_1ProcessorPane.html#af8ad5805971d996ed630c997490bdbae">ProcessorPane::savePreset()</a>, <a class="el" href="structscxt_1_1ui_1_1app_1_1shared_1_1PartEffectsPane.html#af8ad5805971d996ed630c997490bdbae">PartEffectsPane&lt; forBus &gt;::savePreset()</a>, and <a class="el" href="structscxt_1_1ui_1_1app_1_1shared_1_1PartEffectsPane.html#a4dd1ec07e12b58027eff12506a34b798">PartEffectsPane&lt; forBus &gt;::saveVoicePreset()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="#a754c26dac91066b30c70a87c8852345e">chooseFxPresetToSave()</a>, <a class="el" href="structscxt_1_1ui_1_1app_1_1edit__screen_1_1LfoPane.html#af2e269ed4f27fcd56e0080fbffa538a8">LfoPane::doSavePreset()</a>, and <a class="el" href="structscxt_1_1ui_1_1app_1_1SCXTEditor.html#aae5b9def162bf4a62f5d71b0744ea950">SCXTEditor::promptForSaveTheme()</a>.</p>
 
 </div>
 </div>

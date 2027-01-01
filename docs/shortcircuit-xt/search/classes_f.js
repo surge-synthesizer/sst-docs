@@ -8,7 +8,7 @@ var searchData=
   ['released_5',['Released',['../structscxt_1_1engine_1_1HeldNotes_1_1Released.html',1,'scxt::engine::HeldNotes']]],
   ['releaserow_6',['ReleaseRow',['../structscxt_1_1ui_1_1app_1_1edit__screen_1_1GroupTriggersCard_1_1ReleaseRow.html',1,'scxt::ui::app::edit_screen::GroupTriggersCard']]],
   ['renameeditor_7',['RenameEditor',['../structscxt_1_1ui_1_1app_1_1edit__screen_1_1GroupZoneSidebarWidget_1_1RenameEditor.html',1,'scxt::ui::app::edit_screen::GroupZoneSidebarWidget']]],
-  ['result_8',['Result',['../structscxt_1_1engine_1_1automap_1_1Result.html',1,'scxt::engine::automap']]],
+  ['result_8',['Result',['../structscxt_1_1browser_1_1fx__presets_1_1Result.html',1,'Result'],['../structscxt_1_1engine_1_1automap_1_1Result.html',1,'Result']]],
   ['resultzone_9',['ResultZone',['../structscxt_1_1engine_1_1automap_1_1ResultZone.html',1,'scxt::engine::automap']]],
   ['retunetable_10',['RetuneTable',['../structscxt_1_1tuning_1_1MidikeyRetuner_1_1RetuneTable.html',1,'scxt::tuning::MidikeyRetuner']]],
   ['riffheader_11',['riffheader',['../structscxt_1_1sample_1_1loaders_1_1riffheader.html',1,'scxt::sample::loaders']]],
