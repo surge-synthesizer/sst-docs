@@ -19,12 +19,13 @@ var searchData=
   ['lfotriggerstate_16',['LFOTriggerState',['../structscxt_1_1modulation_1_1shared_1_1HasModulators_1_1LFOTriggerState.html',1,'scxt::modulation::shared::HasModulators']]],
   ['liftedinfo_17',['LiftedInfo',['../structscxt_1_1engine_1_1dtl_1_1LiftedInfo.html',1,'scxt::engine::dtl']]],
   ['liftedprocessoreffect_18',['LiftedProcessorEffect',['../structscxt_1_1engine_1_1LiftedProcessorEffect.html',1,'scxt::engine']]],
-  ['loadablefile_19',['LoadableFile',['../structscxt_1_1browser_1_1Browser_1_1LoadableFile.html',1,'scxt::browser::Browser']]],
-  ['loadresult_20',['LoadResult',['../structscxt_1_1perf_1_1LoadResult.html',1,'scxt::perf']]],
-  ['loadstep_21',['LoadStep',['../structscxt_1_1perf_1_1LoadStep.html',1,'scxt::perf']]],
-  ['lockedexception_22',['LockedException',['../structscxt_1_1browser_1_1SQL_1_1LockedException.html',1,'scxt::browser::SQL']]],
-  ['logscreen_23',['LogScreen',['../structscxt_1_1ui_1_1app_1_1other__screens_1_1LogScreen.html',1,'scxt::ui::app::other_screens']]],
-  ['loopargs_24',['LoopArgs',['../structscxt_1_1import__support_1_1LoopArgs.html',1,'scxt::import_support']]],
-  ['loopparse_25',['LoopParse',['../structscxt_1_1sfz__support_1_1LoopParse.html',1,'scxt::sfz_support']]],
-  ['lowhighlast_26',['LowHighLast',['../structscxt_1_1engine_1_1Group_1_1LowHighLast.html',1,'scxt::engine::Group']]]
+  ['line_19',['Line',['../structscxt_1_1ui_1_1app_1_1edit__screen_1_1EnvelopeTriggerLines_1_1Line.html',1,'scxt::ui::app::edit_screen::EnvelopeTriggerLines']]],
+  ['loadablefile_20',['LoadableFile',['../structscxt_1_1browser_1_1Browser_1_1LoadableFile.html',1,'scxt::browser::Browser']]],
+  ['loadresult_21',['LoadResult',['../structscxt_1_1perf_1_1LoadResult.html',1,'scxt::perf']]],
+  ['loadstep_22',['LoadStep',['../structscxt_1_1perf_1_1LoadStep.html',1,'scxt::perf']]],
+  ['lockedexception_23',['LockedException',['../structscxt_1_1browser_1_1SQL_1_1LockedException.html',1,'scxt::browser::SQL']]],
+  ['logscreen_24',['LogScreen',['../structscxt_1_1ui_1_1app_1_1other__screens_1_1LogScreen.html',1,'scxt::ui::app::other_screens']]],
+  ['loopargs_25',['LoopArgs',['../structscxt_1_1import__support_1_1LoopArgs.html',1,'scxt::import_support']]],
+  ['loopparse_26',['LoopParse',['../structscxt_1_1sfz__support_1_1LoopParse.html',1,'scxt::sfz_support']]],
+  ['lowhighlast_27',['LowHighLast',['../structscxt_1_1engine_1_1Group_1_1LowHighLast.html',1,'scxt::engine::Group']]]
 ];

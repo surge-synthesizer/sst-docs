@@ -173,6 +173,8 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:addb06af952675f731fbeb2eadf2c702e" id="r_addb06af952675f731fbeb2eadf2c702e"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#addb06af952675f731fbeb2eadf2c702e">DECLARE_ENUM_STRING</a> (<a class="el" href="#a5f378dce4af6d74ba80a6340fda12e4a">PlayMode</a>)</td></tr>
 <tr class="memitem:a282bdfcb35c72b919ecbe662aed8fb6d" id="r_a282bdfcb35c72b919ecbe662aed8fb6d"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a282bdfcb35c72b919ecbe662aed8fb6d">DECLARE_ENUM_STRING</a> (<a class="el" href="#ad5bb3254b9d07a988804d84d028ba691">NotePriority</a>)</td></tr>
 <tr class="memitem:a01dc2a3760986b62857b90b76a8d05ef" id="r_a01dc2a3760986b62857b90b76a8d05ef"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a01dc2a3760986b62857b90b76a8d05ef">DECLARE_ENUM_STRING</a> (<a class="el" href="#a53b4df794480ad9caf3df166922d951c">OversampleMode</a>)</td></tr>
+<tr class="memitem:a8bb7392a3d4c2bc4f51974af5c6f96af" id="r_a8bb7392a3d4c2bc4f51974af5c6f96af"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a8bb7392a3d4c2bc4f51974af5c6f96af">hasCustomEnvTriggers</a> () const</td></tr>
+<tr class="memitem:a923bb5e786b072b5f4228a0096448269" id="r_a923bb5e786b072b5f4228a0096448269"><td class="memItemLeft" align="right" valign="top">int32_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a923bb5e786b072b5f4228a0096448269">envTriggersFor</a> (const <a class="el" href="structscxt_1_1modulation_1_1modulators_1_1AdsrStorage.html">modulation::modulators::AdsrStorage</a> &amp;s, int egIndex) const</td></tr>
 <tr class="memitem:a9bc6c07ab843b041442db6c57e4954f3" id="r_a9bc6c07ab843b041442db6c57e4954f3"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a9bc6c07ab843b041442db6c57e4954f3">isSilencedByMuteOrSolo</a> () const</td></tr>
 <tr class="memitem:a8e9ff76af0be91e732db400ba764796c" id="r_a8e9ff76af0be91e732db400ba764796c"><td class="memItemLeft" align="right" valign="top"><a class="el" href="structscxt_1_1engine_1_1Engine.html">Engine</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a8e9ff76af0be91e732db400ba764796c">getEngine</a> ()</td></tr>
 <tr class="memitem:ab0e713df21e3796eacfb4d2fcabd16ef" id="r_ab0e713df21e3796eacfb4d2fcabd16ef"><td class="memItemLeft" align="right" valign="top">const <a class="el" href="structscxt_1_1engine_1_1Engine.html">Engine</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ab0e713df21e3796eacfb4d2fcabd16ef">getEngine</a> () const</td></tr>
@@ -252,6 +254,7 @@ Public Member Functions</h2></td></tr>
 Static Public Member Functions</h2></td></tr>
 <tr class="memitem:a273ee035024c5e753bf5d17be213541d" id="r_a273ee035024c5e753bf5d17be213541d"><td class="memItemLeft" align="right" valign="top">static bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a273ee035024c5e753bf5d17be213541d">isPolyphonic</a> (<a class="el" href="#a5f378dce4af6d74ba80a6340fda12e4a">PlayMode</a> pm)</td></tr>
 <tr class="memitem:a5365883c77b1ceef9c39911016c097a7" id="r_a5365883c77b1ceef9c39911016c097a7"><td class="memItemLeft" align="right" valign="top">static bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a5365883c77b1ceef9c39911016c097a7">isLegatoLike</a> (<a class="el" href="#a5f378dce4af6d74ba80a6340fda12e4a">PlayMode</a> pm)</td></tr>
+<tr class="memitem:ab03f21f34bcd21534dceb793c1f0941a" id="r_ab03f21f34bcd21534dceb793c1f0941a"><td class="memItemLeft" align="right" valign="top">static int32_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ab03f21f34bcd21534dceb793c1f0941a">defaultEnvTriggers</a> (<a class="el" href="#a5f378dce4af6d74ba80a6340fda12e4a">PlayMode</a> pm)</td></tr>
 <tr class="memitem:a68ced5630477a4ab7071ac47b9671e22" id="r_a68ced5630477a4ab7071ac47b9671e22"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a68ced5630477a4ab7071ac47b9671e22">outputInfoFieldEdited</a> (<a class="el" href="structscxt_1_1engine_1_1Engine.html">engine::Engine</a> &amp;, <a class="el" href="#a27f93532d523e66a79876266c7d5358f">Group</a> &amp;, ptrdiff_t, size_t)</td></tr>
 <tr class="inherit_header pub_static_methods_structscxt_1_1engine_1_1HasGroupZoneProcessors"><td colspan="2" onclick="javascript:dynsection.toggleInherit('pub_static_methods_structscxt_1_1engine_1_1HasGroupZoneProcessors')"><span class="dynarrow"><span class="arrowhead closed"></span></span>Static Public Member Functions inherited from <a class="el" href="structscxt_1_1engine_1_1HasGroupZoneProcessors.html">HasGroupZoneProcessors&lt; Group &gt;</a></td></tr>
 <tr class="memitem:a8d46af59ba3161018f0231021b8785b6 inherit pub_static_methods_structscxt_1_1engine_1_1HasGroupZoneProcessors" id="r_a8d46af59ba3161018f0231021b8785b6"><td class="memItemLeft" align="right" valign="top">static std::string&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structscxt_1_1engine_1_1HasGroupZoneProcessors.html#a8d46af59ba3161018f0231021b8785b6">getProcRoutingPathDisplayName</a> (<a class="el" href="structscxt_1_1engine_1_1HasGroupZoneProcessors.html#a6b5183d8441a96fd281de2262fc3b7b9">ProcRoutingPath</a> p)</td></tr>
@@ -624,7 +627,7 @@ Additional Inherited Members</h2></td></tr>
 
 <p class="reference">References <a class="el" href="#a5f378dce4af6d74ba80a6340fda12e4aab68ff9ef8f876c8bc080c746e5352575">AUTO_LEGATO</a>, and <a class="el" href="#a5f378dce4af6d74ba80a6340fda12e4aad59d7960b0c704f3ea1bdf5adcc63485">LEGATO</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="#ae8fa4fba751326442ae850a2d9c865a0">processWithOS()</a>, and <a class="el" href="structscxt_1_1voice_1_1Voice.html#a08603b59d62c582a778076b4af0bef6a">Voice::processWithOS()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="#ab03f21f34bcd21534dceb793c1f0941a">defaultEnvTriggers()</a>, <a class="el" href="#ae8fa4fba751326442ae850a2d9c865a0">processWithOS()</a>, and <a class="el" href="structscxt_1_1voice_1_1Voice.html#a08603b59d62c582a778076b4af0bef6a">Voice::processWithOS()</a>.</p>
 
 </div>
 </div>
@@ -659,6 +662,79 @@ Additional Inherited Members</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
+
+</div>
+</div>
+<a id="ab03f21f34bcd21534dceb793c1f0941a" name="ab03f21f34bcd21534dceb793c1f0941a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab03f21f34bcd21534dceb793c1f0941a">&#9670;&#160;</a></span>defaultEnvTriggers()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">int32_t defaultEnvTriggers </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="#a5f378dce4af6d74ba80a6340fda12e4a">PlayMode</a></td>          <td class="paramname"><span class="paramname"><em>pm</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="reference">References <a class="el" href="#a5365883c77b1ceef9c39911016c097a7">isLegatoLike()</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="#a923bb5e786b072b5f4228a0096448269">envTriggersFor()</a>, and <a class="el" href="structscxt_1_1selection_1_1SelectionManager.html#a55cbf37bc1480a43852b1abeea416f09">SelectionManager::sendEnvelopeTriggerContext()</a>.</p>
+
+</div>
+</div>
+<a id="a8bb7392a3d4c2bc4f51974af5c6f96af" name="a8bb7392a3d4c2bc4f51974af5c6f96af"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8bb7392a3d4c2bc4f51974af5c6f96af">&#9670;&#160;</a></span>hasCustomEnvTriggers()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool hasCustomEnvTriggers </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="reference">References <a class="el" href="#a427ed2fbbfee558084c2f89eb9a60932">outputInfo</a>, and <a class="el" href="#a5f378dce4af6d74ba80a6340fda12e4aa7d85766d041d397d096dcbc0d7c793fd">POLY</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="#a923bb5e786b072b5f4228a0096448269">envTriggersFor()</a>.</p>
+
+</div>
+</div>
+<a id="a923bb5e786b072b5f4228a0096448269" name="a923bb5e786b072b5f4228a0096448269"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a923bb5e786b072b5f4228a0096448269">&#9670;&#160;</a></span>envTriggersFor()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">int32_t envTriggersFor </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="structscxt_1_1modulation_1_1modulators_1_1AdsrStorage.html">modulation::modulators::AdsrStorage</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>s</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>egIndex</em></span>&#160;) const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="reference">References <a class="el" href="#ab03f21f34bcd21534dceb793c1f0941a">defaultEnvTriggers()</a>, <a class="el" href="#a8bb7392a3d4c2bc4f51974af5c6f96af">hasCustomEnvTriggers()</a>, <a class="el" href="#a427ed2fbbfee558084c2f89eb9a60932">outputInfo</a>, and <a class="el" href="structscxt_1_1modulation_1_1modulators_1_1AdsrStorage.html#ae495bdfa936cf4d9a95e80a6584f523f">AdsrStorage::triggerOn</a>.</p>
 
 </div>
 </div>
@@ -700,6 +776,8 @@ Additional Inherited Members</h2></td></tr>
 </div><div class="memdoc">
 
 <p class="reference">References <a class="el" href="#a27f93532d523e66a79876266c7d5358f">Group()</a>, <a class="el" href="#aea6e1ba9bf2cab82aa2f7011c127e781">onGroupMidiChannelSubscriptionChanged()</a>, and <a class="el" href="#a084d82345cf442920ae1aabf6c27523d">resetPolyAndPlaymode()</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="namespacescxt_1_1messaging_1_1client.html#a08b6f7778dbd81555ccb47281d0d1a77">scxt::messaging::client::CLIENT_TO_SERIAL_CONSTRAINED()</a>, <a class="el" href="namespacescxt_1_1messaging_1_1client.html#a0b51a1845b8d98dd66f8a5049b2c884b">scxt::messaging::client::CLIENT_TO_SERIAL_CONSTRAINED()</a>, <a class="el" href="namespacescxt_1_1messaging_1_1client.html#a1688ffc90cf150f6322d69bdaca52c0a">scxt::messaging::client::CLIENT_TO_SERIAL_CONSTRAINED()</a>, and <a class="el" href="namespacescxt_1_1messaging_1_1client.html#a53f8b454faab9b94560d2f85f8f00c9f">scxt::messaging::client::CLIENT_TO_SERIAL_CONSTRAINED()</a>.</p>
 
 </div>
 </div>
@@ -1644,7 +1722,7 @@ template&lt;bool OS&gt; </div>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="#a12cac3382532a82a02011368a7d5fefb">attack()</a>, <a class="el" href="structscxt_1_1modulation_1_1GroupMatrixEndpoints_1_1OutputTarget.html#ab60ebf452f81bf9ed6c2808ddc6c0b97">GroupMatrixEndpoints::OutputTarget::bind()</a>, <a class="el" href="structscxt_1_1engine_1_1Engine_1_1VoiceManagerResponder.html#a53fe862ecb4d22387192b8e2f15a92ff">Engine::VoiceManagerResponder::initializeMultipleVoices()</a>, <a class="el" href="#a9bc6c07ab843b041442db6c57e4954f3">isSilencedByMuteOrSolo()</a>, <a class="el" href="structscxt_1_1engine_1_1Engine_1_1VoiceManagerResponder.html#a50a723e3171783a4538ebf80b5a1ddac">Engine::VoiceManagerResponder::moveAndRetriggerVoice()</a>, <a class="el" href="structscxt_1_1engine_1_1Engine_1_1VoiceManagerResponder.html#a90ee470de9a13b66b96a9749fda244c8">Engine::VoiceManagerResponder::moveVoice()</a>, <a class="el" href="#a9ea5a4cf8758c2628df340c09c9f7465">onProcessorTypeChanged()</a>, <a class="el" href="#ab2fb9b3c06e2581c9bd45bac569964de">process()</a>, <a class="el" href="#ae8fa4fba751326442ae850a2d9c865a0">processWithOS()</a>, <a class="el" href="#a084d82345cf442920ae1aabf6c27523d">resetPolyAndPlaymode()</a>, <a class="el" href="#a83d34898f9120b101f2db51f66450fe6">respondsToChannelOrUsesPartChannel()</a>, <a class="el" href="#a6a4e7a0f170d7c292ebb55faf4493400">setupGroupPitch()</a>, and <a class="el" href="#a1f2eb844c63d2a88f88aea6630d459e1">setupOnUnstream()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="#a12cac3382532a82a02011368a7d5fefb">attack()</a>, <a class="el" href="structscxt_1_1modulation_1_1GroupMatrixEndpoints_1_1OutputTarget.html#ab60ebf452f81bf9ed6c2808ddc6c0b97">GroupMatrixEndpoints::OutputTarget::bind()</a>, <a class="el" href="namespacescxt_1_1messaging_1_1client.html#a08b6f7778dbd81555ccb47281d0d1a77">scxt::messaging::client::CLIENT_TO_SERIAL_CONSTRAINED()</a>, <a class="el" href="namespacescxt_1_1messaging_1_1client.html#a0b51a1845b8d98dd66f8a5049b2c884b">scxt::messaging::client::CLIENT_TO_SERIAL_CONSTRAINED()</a>, <a class="el" href="namespacescxt_1_1messaging_1_1client.html#a1688ffc90cf150f6322d69bdaca52c0a">scxt::messaging::client::CLIENT_TO_SERIAL_CONSTRAINED()</a>, <a class="el" href="namespacescxt_1_1messaging_1_1client.html#a53f8b454faab9b94560d2f85f8f00c9f">scxt::messaging::client::CLIENT_TO_SERIAL_CONSTRAINED()</a>, <a class="el" href="#a923bb5e786b072b5f4228a0096448269">envTriggersFor()</a>, <a class="el" href="#a8bb7392a3d4c2bc4f51974af5c6f96af">hasCustomEnvTriggers()</a>, <a class="el" href="structscxt_1_1engine_1_1Engine_1_1VoiceManagerResponder.html#a53fe862ecb4d22387192b8e2f15a92ff">Engine::VoiceManagerResponder::initializeMultipleVoices()</a>, <a class="el" href="#a9bc6c07ab843b041442db6c57e4954f3">isSilencedByMuteOrSolo()</a>, <a class="el" href="#a9ea5a4cf8758c2628df340c09c9f7465">onProcessorTypeChanged()</a>, <a class="el" href="#ab2fb9b3c06e2581c9bd45bac569964de">process()</a>, <a class="el" href="#ae8fa4fba751326442ae850a2d9c865a0">processWithOS()</a>, <a class="el" href="#a084d82345cf442920ae1aabf6c27523d">resetPolyAndPlaymode()</a>, <a class="el" href="#a83d34898f9120b101f2db51f66450fe6">respondsToChannelOrUsesPartChannel()</a>, <a class="el" href="#a6a4e7a0f170d7c292ebb55faf4493400">setupGroupPitch()</a>, and <a class="el" href="#a1f2eb844c63d2a88f88aea6630d459e1">setupOnUnstream()</a>.</p>
 
 </div>
 </div>
@@ -1800,7 +1878,7 @@ template&lt;bool OS&gt; </div>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="structscxt_1_1modulation_1_1GroupMatrixEndpoints_1_1EGTarget.html#a4787a49ed953e682af1f09f88222794a">GroupMatrixEndpoints::EGTarget::bind()</a>, <a class="el" href="namespacescxt_1_1messaging_1_1client.html#ab90f1c7287a67380999d6eb0bedd0770">scxt::messaging::client::CLIENT_TO_SERIAL_CONSTRAINED()</a>, <a class="el" href="namespacescxt_1_1messaging_1_1client.html#a12522c1bc75daeabef3986d28c3c6aef">scxt::messaging::client::CLIENT_TO_SERIAL_CONSTRAINED()</a>, and <a class="el" href="#ae8fa4fba751326442ae850a2d9c865a0">processWithOS()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="structscxt_1_1modulation_1_1GroupMatrixEndpoints_1_1EGTarget.html#a4787a49ed953e682af1f09f88222794a">GroupMatrixEndpoints::EGTarget::bind()</a>, <a class="el" href="namespacescxt_1_1messaging_1_1client.html#ab90f1c7287a67380999d6eb0bedd0770">scxt::messaging::client::CLIENT_TO_SERIAL_CONSTRAINED()</a>, <a class="el" href="namespacescxt_1_1messaging_1_1client.html#a12522c1bc75daeabef3986d28c3c6aef">scxt::messaging::client::CLIENT_TO_SERIAL_CONSTRAINED()</a>, <a class="el" href="namespacescxt_1_1messaging_1_1client.html#a48acee90de4c351eeeb031b89d3315f2">scxt::messaging::client::CLIENT_TO_SERIAL_CONSTRAINED()</a>, and <a class="el" href="#ae8fa4fba751326442ae850a2d9c865a0">processWithOS()</a>.</p>
 
 </div>
 </div>
@@ -2134,7 +2212,7 @@ template&lt;bool OS&gt; </div>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="#ae8fa4fba751326442ae850a2d9c865a0">processWithOS()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="structscxt_1_1engine_1_1Engine_1_1VoiceManagerResponder.html#a53fe862ecb4d22387192b8e2f15a92ff">Engine::VoiceManagerResponder::initializeMultipleVoices()</a>, and <a class="el" href="#ae8fa4fba751326442ae850a2d9c865a0">processWithOS()</a>.</p>
 
 </div>
 </div>
